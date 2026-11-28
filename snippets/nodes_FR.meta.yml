@@ -7,8 +7,20 @@ proxies:
   sni: vpn-fr-001.fastervpn.world
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: '[G] 🇫🇷 法国 02'
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
 - client-fingerprint: qq
-  name: '[I] 🇫🇷 法国 02'
+  name: '[H] 🇫🇷 法国 04'
   network: tcp
   port: 443
   server: 136.148.83.71

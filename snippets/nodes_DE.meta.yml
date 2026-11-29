@@ -1,33 +1,7 @@
 proxies:
-- name: '[C] 🇩🇪 德国 01'
-  password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
-  port: 443
-  server: pixelcast.wwwinternetvideo.click
-  skip-cert-verify: true
-  sni: pixelcast.wwwinternetvideo.click
-  tls: false
-  type: hysteria2
-- name: '[C] 🇩🇪 德国 02'
-  password: zhangyang
-  port: 6443
-  server: 130.61.50.75
-  skip-cert-verify: true
-  sni: 130.61.50.75
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇩🇪 德国 03'
-  network: raw
-  port: '443'
-  server: de.zhou-yufan.com
-  servername: de.zhou-yufan.com
-  tls: true
-  type: vmess
-  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
 - client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
-  name: '[G] 🇩🇪 德国 07'
+  name: '[H] 🇩🇪 德国 04'
   network: ws
   port: '42130'
   server: dl.zanjanphone.ir
@@ -43,14 +17,14 @@ proxies:
         like Gecko) Chrome/49.0.2623.87 Safari/537.36
     path: /
   xudp: true
-- name: '[G] 🇩🇪 德国 08'
+- name: '[H] 🇩🇪 德国 05'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[G] 🇩🇪 德国 09'
+- name: '[H] 🇩🇪 德国 06'
   password: None
   port: 443
   server: 149.36.50.1
@@ -61,7 +35,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: '[G] 🇩🇪 德国 10'
+  name: '[H] 🇩🇪 德国 07'
   network: tcp
   port: '8080'
   reality-opts:
@@ -75,7 +49,7 @@ proxies:
   uuid: a49844f1-3e0e-46b9-a156-d2343a001ece
   xudp: true
 - client-fingerprint: chrome
-  name: '[G] 🇩🇪 德国 11'
+  name: '[H] 🇩🇪 德国 08'
   network: ws
   port: '8443'
   server: 104.21.62.113
@@ -93,7 +67,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 14'
+  name: '[I] 🇩🇪 德国 11'
   network: tcp
   port: 8443
   reality-opts:
@@ -106,7 +80,7 @@ proxies:
   uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 15'
+  name: '[I] 🇩🇪 德国 12'
   network: tcp
   port: 443
   reality-opts:

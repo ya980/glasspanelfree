@@ -1,13 +1,38 @@
 proxies:
-- name: '[C] 🇬🇧 英国 01'
-  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
-  port: 443
-  server: de.1.22.washing.help
+- alpn:
+  - h3
+  name: '[E] 🇬🇧 英国 01'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
   skip-cert-verify: true
-  sni: germany1.h2corp.local
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[G] 🇬🇧 英国 02'
+- name: '[E] 🇬🇧 英国 02'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 03'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 04'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: uk-tube-01.stre4m.net
+  tls: false
+  type: hysteria2
+- name: '[H] 🇬🇧 英国 05'
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true

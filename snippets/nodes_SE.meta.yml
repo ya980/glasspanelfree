@@ -1,5 +1,5 @@
 proxies:
-- name: '[C] SE 01'
+- name: '[D] SE 01'
   password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   port: 443
   server: 212.34.137.105
@@ -7,7 +7,7 @@ proxies:
   tls: false
   type: hysteria2
 - fingerprint: chrome
-  name: '[C] SE 02'
+  name: '[D] SE 02'
   password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   port: 24403
   server: 94.183.164.119
@@ -15,7 +15,7 @@ proxies:
   sni: docs.blog-forme.ru
   tls: false
   type: hysteria2
-- name: '[C] SE 03'
+- name: '[D] SE 03'
   password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
   port: 443
   server: 136.148.83.69
@@ -23,36 +23,31 @@ proxies:
   sni: szqbx-ru-77dc.my-fade.cloud
   tls: false
   type: hysteria2
-- name: '[C] SE 04'
+- name: '[D] SE 04'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.57
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[C] SE 05'
+- name: '[D] SE 05'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[C] SE 06'
+- name: '[D] SE 06'
   password: a35c508f-4d5d-4531-842e-6e9d43c762c0
   port: 4444
   server: 179.254.191.251
   sni: bl1.nexfile.net
   tls: false
   type: hysteria2
-- name: '[C] SE 07'
-  password: b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01
-  port: 31443
-  server: 172.232.136.76
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[C] SE 08'
+  name: '[D] SE 07'
   password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf
   port: 443
   server: n42.neproxy.net

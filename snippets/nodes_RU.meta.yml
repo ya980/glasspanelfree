@@ -1,7 +1,25 @@
 proxies:
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[H] 🇷🇺 俄罗斯 01'
+  port: 8443
+  server: 196.240.125.12
+  servername: api-v2-6b09ce88.vmagnum.win
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: chrome
+  name: '[H] 🇷🇺 俄罗斯 02'
+  network: tcp
+  port: 443
+  server: 81.163.22.114
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[H] 🇷🇺 俄罗斯 03'
   network: tcp
   port: 443
   reality-opts:

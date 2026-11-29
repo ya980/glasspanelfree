@@ -2,30 +2,14 @@ proxies:
 - name: '[D] 🇸🇬 新加坡 01'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 18.143.147.38
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[D] 🇸🇬 新加坡 02'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
   server: 18.143.176.12
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[D] 🇸🇬 新加坡 03'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.179.237.144
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 04'
+  name: '[E] 🇸🇬 新加坡 02'
   network: tcp
   port: '10086'
   server: 195.133.135.238
@@ -33,8 +17,22 @@ proxies:
   tls: false
   type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 03'
+  network: ws
+  port: '443'
+  server: sg-vm.5577472.xyz
+  servername: sg-vm.5577472.xyz
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: sg-vm.5577472.xyz
+    path: /vmess-argo
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 05'
+  name: '[F] 🇸🇬 新加坡 04'
   network: ws
   port: 443
   reality-opts:
@@ -54,7 +52,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 06'
+  name: '[F] 🇸🇬 新加坡 05'
   network: ws
   port: 443
   reality-opts:
@@ -74,7 +72,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 07'
+  name: '[F] 🇸🇬 新加坡 06'
   network: ws
   port: 443
   reality-opts:
@@ -95,7 +93,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇸🇬 新加坡 08'
+  name: '[G] 🇸🇬 新加坡 07'
   network: ws
   port: 443
   reality-opts:
@@ -112,7 +110,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇸🇬 新加坡 09'
+  name: '[G] 🇸🇬 新加坡 08'
   network: ws
   port: 443
   reality-opts:
@@ -129,7 +127,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇸🇬 新加坡 10'
+  name: '[G] 🇸🇬 新加坡 09'
   network: ws
   port: 443
   reality-opts:

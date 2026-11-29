@@ -1,12 +1,26 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇭🇰 香港 02'
+  network: ws
+  port: '443'
+  server: boats-committed-surveys-monroe.trycloudflare.com
+  servername: boats-committed-surveys-monroe.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: boats-committed-surveys-monroe.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - cipher: chacha20-ietf-poly1305
-  name: '[I] 🇭🇰 香港 06'
+  name: '[I] 🇭🇰 香港 07'
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   port: 28014
   server: waic.pro.main.sys-metric-report.com
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '[I] 🇭🇰 香港 07'
+  name: '[I] 🇭🇰 香港 08'
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   port: 28014
   server: 143.20.71.68

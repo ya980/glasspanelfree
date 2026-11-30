@@ -1,25 +1,17 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 01'
-  port: 8443
-  server: 196.240.125.12
-  servername: api-v2-6b09ce88.vmagnum.win
-  tls: true
-  type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-- client-fingerprint: chrome
-  name: '[I] 🇷🇺 俄罗斯 02'
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇷🇺 俄罗斯 01'
   network: tcp
-  port: 443
-  server: 81.163.22.114
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  port: '2080'
+  server: Ir.wbzo.ir
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 03'
+  name: '[I] 🇷🇺 俄罗斯 02'
   network: tcp
   port: 443
   reality-opts:
@@ -30,3 +22,34 @@ proxies:
   tls: false
   type: vless
   uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 03'
+  port: 8443
+  server: 196.240.125.12
+  servername: api-v2-6b09ce88.vmagnum.win
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 04'
+  port: 8443
+  server: 196.240.125.245
+  servername: api-v1-6b09ce88.vmagnum.win
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '[I] 🇷🇺 俄罗斯 05'
+  port: 443
+  server: 176.114.83.142
+  servername: ybihyeyqnhgremzvnh.fcloudservices.site
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000

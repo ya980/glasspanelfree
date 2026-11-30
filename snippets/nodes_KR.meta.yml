@@ -1,5 +1,23 @@
 proxies:
-- name: '[D] 🇰🇷 韩国 01'
+- name: '[B] 🇰🇷 韩国 01'
+  network: ws
+  port: 8880
+  server: 108.162.196.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime59.workers.dev
+- name: '[B] 🇰🇷 韩国 02'
+  network: ws
+  port: 8880
+  server: 72.167.230.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime51.workers.dev
+- name: '[D] 🇰🇷 韩国 03'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 3.35.19.113
@@ -7,9 +25,51 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: '[E] 🇰🇷 韩国 04'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 152-69-231-175.liao.kdns.fr
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 05'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 152.69.231.175
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 06'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 07'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 08'
+  network: tcp
+  port: '21004'
+  server: dog-kr.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇰🇷 韩国 02'
+  name: '[G] 🇰🇷 韩国 09'
   network: ws
   port: 8443
   server: 140.245.78.119
@@ -21,8 +81,3 @@ proxies:
     headers:
       Host: senflarelink-node-4ov84o.pages.dev
     path: '%2F'
-- name: '[H] 🇰🇷 韩国 03'
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5

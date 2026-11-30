@@ -1,17 +1,20 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇳 台湾 01'
-  network: tcp
-  port: '21036'
-  server: dog-tw.kunlun01dns.com
-  servername: ''
-  tls: false
+  name: '[B] 🇨🇳 台湾 02'
+  network: ws
+  port: 33412
+  server: ct3.ainivp.com
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 9204afcd-026e-781f-1abc-c03efabd1344
+  ws-opts:
+    headers:
+      Host: ct3.ainivp.com
+    path: /ray
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇳 台湾 02'
+  name: '[E] 🇨🇳 台湾 03'
   network: tcp
   port: '21037'
   server: dog-tw.kunlun01dns.com

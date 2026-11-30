@@ -1,15 +1,42 @@
 proxies:
-- name: '[E] 🇨🇦 加拿大 01'
-  password: 68eb9113-416b-4ac9-8b10-4de023aec876
+- name: '[B] 🇨🇦 加拿大 01'
+  network: ws
+  port: 8880
+  server: 50.62.195.50
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime38.workers.dev
+    path: /?ed=2560
+- client-fingerprint: random
+  encryption: none
+  name: '[B] 🇨🇦 加拿大 02'
+  network: ws
   port: 443
-  server: 129.101.107.158
-  skip-cert-verify: true
-  sni: hysteria-gjrao4f1.concept7.ru
-  tls: false
-  type: hysteria2
+  security: tls
+  server: shopify.com
+  servername: misaka.cndyw.ggff.net
+  tls: true
+  type: vless
+  uuid: 04c808e2-0b59-47b0-a54b-32fc7ef1c902
+  ws-opts:
+    headers:
+      Host: misaka.cndyw.ggff.net
+    path: /?ed=2560
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 02'
+  name: '[E] 🇨🇦 加拿大 03'
+  network: raw
+  port: '18000'
+  server: 23.162.200.198
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: '[I] 🇨🇦 加拿大 04'
   network: ws
   port: '443'
   server: www.shopify.com
@@ -23,7 +50,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 03'
+  name: '[I] 🇨🇦 加拿大 05'
   network: ws
   port: '443'
   server: 104.18.42.163
@@ -37,7 +64,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 04'
+  name: '[I] 🇨🇦 加拿大 06'
   network: ws
   port: '443'
   server: 172.64.145.93
@@ -51,7 +78,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 05'
+  name: '[I] 🇨🇦 加拿大 07'
   network: ws
   port: '443'
   server: 172.67.190.164

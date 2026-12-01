@@ -1,79 +1,21 @@
 proxies:
-- encryption: none
-  name: '[B] 🇩🇪 德国 01'
-  network: tcp
-  port: 10443
-  server: 136.244.94.171
-  type: vless
-  uuid: a01e27df-a1f1-4b7f-a65b-50dd4b6ac10a
-- encryption: none
-  name: '[B] 🇩🇪 德国 02'
-  network: tcp
-  port: 443
-  server: 136.244.94.171
-  type: vless
-  uuid: 52516534-4986-4959-b30b-a89463eed9af
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: GrpcFuckRKN
-  name: '[B] 🇩🇪 德国 03'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cjCwI7alv-GUgef0TW7i-S7jNgnIoZ6aooGYH7Nopxs
-    short-id: '!!str deadbeef'
-  security: reality
-  server: 194.58.41.65
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  uuid: afc941a0-b6b4-42d1-b284-d59a42f083fd
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: GrpcFuckRKN
-  name: '[B] 🇩🇪 德国 04'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cjCwI7alv-GUgef0TW7i-S7jNgnIoZ6aooGYH7Nopxs
-    short-id: '!!str deadbeef'
-  security: reality
-  server: 194.58.41.65-uhe66vr6.nike77prime.ru
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  uuid: afc941a0-b6b4-42d1-b284-d59a42f083fd
-- name: '[B] 🇩🇪 德国 05'
-  network: ws
-  port: 8880
-  server: 45.80.111.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime52.workers.dev
-    path: /
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[B] 🇩🇪 德国 06'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: C1hW1bTA9WOacIK-fHHg-HLkDZ3FY7FhEhAyldMSUEA
-    short-id: '!!str a1b2c3d4e5f6'
-  security: reality
-  server: 84.21.189.197
-  servername: queuev4.vk.com
-  tls: true
-  type: vless
-  uuid: 3ea2d8f2-12c1-4189-8cc5-91d0ee9f5ca0
+- name: '[E] 🇩🇪 德国 01'
+  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
+  port: 8446
+  server: 5.59.206.76
+  sni: edge-ru8.dataload-cdn.ru
+  tls: false
+  type: hysteria2
+- name: '[E] 🇩🇪 德国 02'
+  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
+  port: 8446
+  server: edge-ru8.dataload-cdn.ru
+  sni: edge-ru8.dataload-cdn.ru
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 07'
+  name: '[E] 🇩🇪 德国 03'
   network: httpupgrade
   port: '80'
   server: 91.107.169.224
@@ -83,17 +25,7 @@ proxies:
   uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 08'
-  network: tcp
-  port: '4443'
-  server: 178.105.180.142
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 09'
+  name: '[E] 🇩🇪 德国 04'
   network: tcp
   port: '1270'
   server: 193.108.119.87
@@ -103,81 +35,70 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 10'
+  name: '[E] 🇩🇪 德国 05'
   network: tcp
   port: '1270'
-  server: 138.199.55.230
-  servername: xmfhlpy.com
+  server: 62.93.166.184
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- encryption: none
-  name: '[H] 🇩🇪 德国 11'
-  network: ws
-  port: '80'
-  server: 104.27.88.172
-  servername: web-app-nr6wpa.app-tp57xz.workers.dev
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-52108a2d5224
-  ws-opts:
-    headers:
-      Host: web-app-nr6wpa.app-tp57xz.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.162 Safari/537.36
-    path: /api/ws
-  xudp: true
-- name: '[H] 🇩🇪 德国 12'
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 06'
+  network: tcp
+  port: '1270'
+  server: 138.199.55.230
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇩🇪 德国 07'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 13'
+- name: '[H] 🇩🇪 德国 08'
   password: 'null'
-  port: '443'
+  port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- name: '[H] 🇩🇪 德国 14'
+- name: '[H] 🇩🇪 德国 09'
   password: 'null'
-  port: '443'
+  port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
+- name: '[H] 🇩🇪 德国 10'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 16'
+  name: '[I] 🇩🇪 德国 13'
   network: tcp
   port: 443
   reality-opts:
-    public-key: PmoNrv5LLpq-_paCNpZi7SzpebOHfCo0eKhGryi-hyw
-    short-id: '!!str ad689b917ae65620'
-  server: 200.96.108.89
-  servername: static.lantri.buzz
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
   tls: false
   type: vless
-  uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 17'
-  network: tcp
-  port: 6789
-  reality-opts:
-    public-key: 45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw
-  server: 5.175.138.181
-  servername: orvexe.app
-  tls: false
-  type: vless
-  uuid: 4748fc40-2026-4d6a-a64d-5dba4f7f6ef8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 18'
+  name: '[I] 🇩🇪 德国 14'
   network: tcp
   port: 443
   reality-opts:

@@ -1,11 +1,17 @@
 proxies:
-- name: '[B] EE 01'
-  network: ws
-  port: 8880
-  server: 45.80.110.50
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
-    path: /?ed=2560
+- alpn:
+  - h3
+  name: '[E] EE 01'
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: 94.183.170.54
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2
+- name: '[E] EE 02'
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: w2y31bt.codyone.ru
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2

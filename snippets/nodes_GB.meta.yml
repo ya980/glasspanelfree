@@ -1,61 +1,116 @@
 proxies:
-- name: '[B] 🇬🇧 英国 01'
-  network: ws
-  port: 8880
-  server: 185.193.30.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime09.workers.dev
-- name: '[B] 🇬🇧 英国 02'
-  network: ws
-  port: 8880
-  server: 45.40.146.50
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime36.workers.dev
-    path: /?ed=2560
-- name: '[B] 🇬🇧 英国 03'
-  network: ws
-  port: 8880
-  server: 45.80.110.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
-- name: '[B] 🇬🇧 英国 04'
-  network: ws
-  port: 8880
-  server: 185.159.247.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-    path: /
-- name: '[B] 🇬🇧 英国 05'
-  network: ws
-  port: 8880
-  server: 77.75.199.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-- name: '[E] 🇬🇧 英国 06'
+- name: '[E] 🇬🇧 英国 01'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.113
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 02'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 03'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  skip-cert-verify: true
+  sni: 128.254.186.163
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 04'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 05'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇬🇧 英国 06'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 07'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 08'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 09'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.80
+  skip-cert-verify: true
+  sni: uk-tube-01.stre4m.net
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 10'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇬🇧 英国 11'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 12'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 13'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: uk-tube-01.stre4m.net
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 14'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 07'
+  name: '[E] 🇬🇧 英国 15'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -65,7 +120,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 08'
+  name: '[E] 🇬🇧 英国 16'
   network: tcp
   port: '1270'
   server: 142.202.51.42
@@ -73,29 +128,47 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇬🇧 英国 17'
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 09'
+  encryption: none
+  name: '[H] 🇬🇧 英国 18'
   network: tcp
-  port: 8443
+  port: '443'
   reality-opts:
-    public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
-    short-id: '!!str 7da3ba09a037e956'
-  server: 45.131.184.173
-  servername: de8.devtalks.pro
-  tls: false
+    public-key: zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M
+    short-id: '!!str 1ed136481e0ede74'
+  server: eu121.cdn77.icu
+  servername: 127.0.0.1
+  tls: true
   type: vless
-  uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
+  udp: true
+  uuid: 327487f5-8665-48df-9e76-f1bee6d16557
+  xudp: true
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 10'
+  encryption: none
+  name: '[H] 🇬🇧 英国 19'
   network: tcp
-  port: 8444
+  port: '443'
   reality-opts:
-    public-key: kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY
-    short-id: '!!str ae8011590fe847fa'
-  server: 143.246.219.3
-  servername: www.bt.com
-  tls: false
+    public-key: zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M
+    short-id: '!!str 1ed136481e0ede74'
+  server: 201.58.133.77
+  servername: 127.0.0.1
+  tls: true
   type: vless
-  uuid: 240cb330-efc6-4d06-b5de-eb5fa8c7cc47
+  udp: true
+  uuid: 327487f5-8665-48df-9e76-f1bee6d16557
+  xudp: true
+- name: '[H] 🇬🇧 英国 20'
+  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  port: 443
+  server: 5b33bfe4-tdups0-tf8z9r-1pr35.uk.oshuawei.com
+  tls: true
+  type: http
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b

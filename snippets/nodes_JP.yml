@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 08'
+  name: '[E] 🇯🇵 日本 11'
   network: tcp
   port: '21016'
   server: dog-jp.kunlun01dns.com
@@ -9,48 +9,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 09'
-  network: ws
-  port: '8081'
-  server: 168.110.63.247
-  servername: 168.110.63.247
-  tls: false
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    headers:
-      Host: 168.110.63.247
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 10'
-  network: ws
-  port: '8081'
-  server: 168.110.63.247
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    headers:
-      Host: ''
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 11'
-  network: ws
-  port: '80'
-  server: 168.138.43.75
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: None
-    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
   name: '[E] 🇯🇵 日本 12'
@@ -71,87 +29,25 @@ proxies:
   network: ws
   port: '8880'
   server: 161.33.20.255
-  servername: ''
+  servername: 161.33.20.255
   tls: false
   type: vmess
   uuid: e0856508-d693-450a-a099-455091dc4f25
   ws-opts:
     headers:
-      Host: ''
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
+      Host: 161.33.20.255
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
   name: '[E] 🇯🇵 日本 14'
   network: ws
-  port: '80'
-  server: 168.138.43.75
-  servername: ''
+  port: '8880'
+  server: 161.33.20.255
+  servername: 161.33.20.255
   tls: false
   type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   ws-opts:
     headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 15'
-  network: ws
-  port: '80'
-  server: 168.138.43.75
-  servername: 168.138.43.75
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: ''
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 16'
-  network: ws
-  port: '80'
-  server: 168.138.43.75
-  servername: jp01.a0a.xyz
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: jp01.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 17'
-  network: ws
-  port: '80'
-  server: 168.138.43.75
-  servername: none
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: none
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 18'
-  network: tcp
-  port: '21014'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 19'
-  network: tcp
-  port: '21015'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+      Host: 161.33.20.255
+    path: e0856508-d693-450a-a099-455091dc4f25-vm

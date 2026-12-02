@@ -1,14 +1,31 @@
 proxies:
-- client-fingerprint: edge
+- alpn:
+  - h2
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '[I] 🇷🇺 俄罗斯 01'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: '!!str d05a120d3506d2cc'
-  server: 178.248.236.229
-  servername: 144.hexdey.com
-  tls: false
+  port: 8443
+  server: nl.alpheratzz.org
+  servername: api-v1-6b09ce88.vmagnum.win
+  tls: true
   type: vless
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 02'
+  port: 8443
+  server: 165.231.157.178
+  servername: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 03'
+  network: tcp
+  port: 8443
+  server: one.alpheratzz.org
+  servername: usr-6b09ce88-api-v3.alcors.net
+  tls: true
+  type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5

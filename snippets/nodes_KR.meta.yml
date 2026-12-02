@@ -1,58 +1,12 @@
 proxies:
-- name: '[D] 🇰🇷 韩国 01'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 3.35.19.113
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 02'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 03'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 152-69-231-175.liao.kdns.fr
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 04'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 05'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 152.69.231.175
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 06'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 07'
+- name: '[E] 🇰🇷 韩国 01'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 08'
+- name: '[E] 🇰🇷 韩国 02'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -60,7 +14,7 @@ proxies:
   sni: 132.226.226.189
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 09'
+- name: '[E] 🇰🇷 韩国 03'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -68,14 +22,14 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 10'
+- name: '[E] 🇰🇷 韩国 04'
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 11'
+- name: '[E] 🇰🇷 韩国 05'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -83,7 +37,7 @@ proxies:
   sni: 152.70.237.123
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 12'
+- name: '[E] 🇰🇷 韩国 06'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -91,7 +45,7 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 13'
+- name: '[E] 🇰🇷 韩国 07'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -99,7 +53,7 @@ proxies:
   sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 14'
+- name: '[E] 🇰🇷 韩国 08'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -107,72 +61,8 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 15'
-  network: tcp
-  port: '800'
-  server: 129.154.61.196
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 16'
-  network: ws
-  port: '80'
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: ''
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 17'
-  network: tcp
-  port: '443'
-  server: 140.238.2.250
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 18'
-  network: ws
-  port: '80'
-  server: 132.145.80.230
-  servername: 'null'
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 'null'
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 19'
-  network: ws
-  port: '80'
-  server: 132.145.80.230
-  servername: 132.145.80.230
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /cctv13.m3u8
-- name: '[H] 🇰🇷 韩国 20'
-  password: ''
-  port: '1080'
+- name: '[H] 🇰🇷 韩国 09'
+  port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
-  username: ''

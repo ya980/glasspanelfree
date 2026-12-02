@@ -67,20 +67,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] CH 09'
-  network: ws
-  port: '40708'
-  server: 170.239.86.176
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /arki?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] CH 10'
   network: tcp
   port: '1270'
   server: 186.190.215.4
@@ -88,3 +74,18 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[H] CH 10'
+  port: 443
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: '!!str 8b8dd8a1c0c468d3'
+  server: 83.141.70.167
+  servername: ch.primarymaster.online
+  skip-cert-verify: true
+  sni: ch.primarymaster.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704

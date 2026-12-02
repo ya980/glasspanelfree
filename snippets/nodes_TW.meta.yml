@@ -2,35 +2,15 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇨🇳 台湾 01'
-  network: raw
+  network: tcp
   port: '21035'
   server: dog-tw.kunlun01dns.com
   servername: ''
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇨🇳 台湾 02'
-  network: raw
-  port: '21036'
-  server: dog-tw.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇨🇳 台湾 03'
-  network: tcp
-  port: '21037'
-  server: dog-tw.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - client-fingerprint: chrome
-  name: '[F] 🇨🇳 台湾 04'
+  name: '[F] 🇨🇳 台湾 02'
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -38,7 +18,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: '[F] 🇨🇳 台湾 05'
+- name: '[F] 🇨🇳 台湾 03'
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -47,26 +27,36 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '[F] 🇨🇳 台湾 06'
+  name: '[F] 🇨🇳 台湾 04'
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
-  tls: true
   type: anytls
   udp: true
-- client-fingerprint: ios
+- fingerprint: ''
+  name: '[H] 🇨🇳 台湾 05'
+  password: 2902c46c8493
+  port: '443'
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+  username: 2902c46c8493
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇨🇳 台湾 07'
+  name: '[H] 🇨🇳 台湾 06'
   network: tcp
-  port: 62015
+  port: '38006'
   reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  tls: false
+    public-key: 42OVsEgJaBSQelo5v7QuTmtc8gU1qYLIUV0_q6zMdG8
+    short-id: '!!str c8ec6ffb'
+  server: vl-x1.qz10086.top
+  servername: www.apple.com
+  tls: true
   type: vless
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  udp: true
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+  xudp: true

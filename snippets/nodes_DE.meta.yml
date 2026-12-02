@@ -1,28 +1,27 @@
 proxies:
-- name: '[E] 🇩🇪 德国 01'
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  port: 8446
-  server: 5.59.206.76
-  sni: edge-ru8.dataload-cdn.ru
+- name: '[D] 🇩🇪 德国 01'
+  password: 2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f
+  port: 443
+  server: 144.31.148.87
+  skip-cert-verify: true
+  sni: replay.wwwinternetvideo.click
   tls: false
   type: hysteria2
-- name: '[E] 🇩🇪 德国 02'
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  port: 8446
-  server: edge-ru8.dataload-cdn.ru
-  sni: edge-ru8.dataload-cdn.ru
+- name: '[D] 🇩🇪 德国 02'
+  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
+  port: 443
+  server: 94.249.225.71
+  skip-cert-verify: true
+  sni: nl2.nuvoryxdata.com
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 03'
-  network: httpupgrade
-  port: '80'
-  server: 91.107.169.224
-  servername: ''
+- name: '[E] 🇩🇪 德国 03'
+  password: eac84acd-2fd2-4c61-8ed7-05c008f00d25
+  port: 8443
+  server: 150.251.142.35
+  sni: speedtestmark.com
   tls: false
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  type: hysteria2
 - alterId: 0
   cipher: auto
   name: '[E] 🇩🇪 德国 04'
@@ -53,14 +52,30 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇩🇪 德国 07'
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 08'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '!!str 6976d670818644cc'
+  server: 196.196.149.18
+  servername: 4935e4t.de25.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  xudp: true
+- name: '[H] 🇩🇪 德国 09'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 08'
+- name: '[H] 🇩🇪 德国 10'
   password: 'null'
   port: 443
   server: 172.64.68.89
@@ -68,37 +83,55 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: '[H] 🇩🇪 德国 09'
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[H] 🇩🇪 德国 10'
-  password: None
-  port: 443
-  server: 149.36.50.1
+- name: '[H] 🇩🇪 德国 12'
+  port: 9002
+  server: 158.173.154.5
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 13'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
-  tls: false
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  encryption: none
+  name: '[H] 🇩🇪 德国 13'
+  network: ws
+  port: '443'
+  server: 172.67.67.89
+  servername: 1.proxy2.us.ci.
+  tls: true
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /?ed=2560
+  xudp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 14'
+  encryption: none
+  name: '[H] 🇩🇪 德国 15'
+  network: ws
+  port: '2083'
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+- flow: xtls-rprx-vision
+  name: '[I] 🇩🇪 德国 16'
   network: tcp
   port: 443
   reality-opts:
@@ -109,3 +142,15 @@ proxies:
   tls: false
   type: vless
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[I] 🇩🇪 德国 17'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: false
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f

@@ -1,10 +1,9 @@
 proxies:
-- name: '[E] CH 01'
-  password: gf1:gfhysteria2024
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
+- name: '[D] CH 01'
+  password: 2394e300-ebf5-11f1-b313-1b16cabe5eff
+  port: 8444
+  server: 50.7.196.235
+  sni: apkaz-2.bosx.net
   tls: false
   type: hysteria2
 - name: '[E] CH 02'
@@ -12,6 +11,7 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
+  sni: css.rbxcdn.com
   tls: false
   type: hysteria2
 - name: '[E] CH 03'
@@ -19,7 +19,6 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] CH 04'
@@ -27,7 +26,7 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] CH 05'
@@ -35,10 +34,18 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: whatsapp.com
+  sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
 - name: '[E] CH 06'
+  password: gf1:gfhysteria2024
+  port: 443
+  server: 185.156.44.99
+  skip-cert-verify: true
+  sni: whatsapp.com
+  tls: false
+  type: hysteria2
+- name: '[E] CH 07'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -48,7 +55,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] CH 07'
+  name: '[E] CH 08'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -56,7 +63,7 @@ proxies:
   sni: css.rbxcdn.com
   tls: false
   type: hysteria2
-- name: '[E] CH 08'
+- name: '[E] CH 09'
   password: gf1
   port: 443
   server: 185.156.44.99
@@ -66,7 +73,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] CH 09'
+  name: '[E] CH 10'
   network: tcp
   port: '1270'
   server: 186.190.215.4
@@ -74,18 +81,11 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[H] CH 10'
-  port: 443
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: '!!str 8b8dd8a1c0c468d3'
-  server: 83.141.70.167
-  servername: ch.primarymaster.online
+- name: '[H] CH 11'
+  password: ''
+  port: '9443'
+  server: 149.88.27.46
   skip-cert-verify: true
-  sni: ch.primarymaster.online
   tls: true
-  type: vless
-  udp: true
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  type: http
+  username: ''

@@ -1,12 +1,43 @@
 proxies:
 - name: '[E] 🇰🇷 韩国 01'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 02'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 03'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 150-230-252-217.liao.kdns.fr
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 04'
+  password: 9cfc9458e48c028ec03ff86ebc71c744
+  port: 50160
+  server: 150-230-252-217.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 05'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 02'
+- name: '[E] 🇰🇷 韩国 06'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -14,7 +45,7 @@ proxies:
   sni: 132.226.226.189
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 03'
+- name: '[E] 🇰🇷 韩国 07'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -22,14 +53,14 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 04'
+- name: '[E] 🇰🇷 韩国 08'
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 05'
+- name: '[E] 🇰🇷 韩国 09'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -37,7 +68,7 @@ proxies:
   sni: 152.70.237.123
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 06'
+- name: '[E] 🇰🇷 韩国 10'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -45,7 +76,7 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 07'
+- name: '[E] 🇰🇷 韩国 11'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -53,7 +84,7 @@ proxies:
   sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 08'
+- name: '[E] 🇰🇷 韩国 12'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -61,7 +92,33 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[H] 🇰🇷 韩国 09'
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 13'
+  network: tcp
+  port: '21004'
+  server: dog-kr.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[F] 🇰🇷 韩国 14'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.16
+  servername: www.52pk.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
+- name: '[H] 🇰🇷 韩国 15'
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true

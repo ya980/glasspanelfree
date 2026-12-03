@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 10'
+  name: '[E] 🇬🇧 英国 13'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -11,7 +11,35 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 11'
+  name: '[E] 🇬🇧 英国 14'
+  network: ws
+  port: '443'
+  server: uk01a.anyco.vip
+  servername: uk01a.anyco.vip
+  tls: true
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ccLS/fsldse_192.m3u8
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇬🇧 英国 15'
+  network: ws
+  port: '443'
+  server: 172.237.110.54
+  servername: uk01a.anyco.vip
+  tls: true
+  type: vmess
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ccLS/fsldse_192.m3u8
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇬🇧 英国 16'
   network: tcp
   port: '1270'
   server: 142.202.51.42

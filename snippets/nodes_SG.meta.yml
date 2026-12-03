@@ -8,10 +8,11 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 02'
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-sg-001.fastervpn.world
   skip-cert-verify: true
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 03'
@@ -19,10 +20,17 @@ proxies:
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
-  sni: 138.2.73.238
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 04'
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: 138.2.73.238
+  tls: false
+  type: hysteria2
+- name: '[E] 🇸🇬 新加坡 05'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -32,21 +40,11 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 05'
-  network: tcp
-  port: '10086'
-  server: 195.133.135.238
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-- alterId: 0
-  cipher: auto
   name: '[E] 🇸🇬 新加坡 06'
   network: tcp
   port: '18000'
   server: ww11.levikogjgfdd.ir
-  servername: telegram-leviko_v2ray
+  servername: ''
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -66,27 +64,13 @@ proxies:
   network: tcp
   port: '18000'
   server: 149.88.23.207
-  servername: ''
+  servername: 149.88.23.207
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
   name: '[E] 🇸🇬 新加坡 09'
-  network: ws
-  port: '54327'
-  server: 8.222.172.146
-  servername: 8.222.172.146
-  tls: false
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: 8.222.172.146
-    path: /pages
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 10'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -97,6 +81,20 @@ proxies:
   ws-opts:
     headers:
       Host: ''
+    path: /pages
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 10'
+  network: ws
+  port: '54327'
+  server: 8.222.172.146
+  servername: 8.222.172.146
+  tls: false
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
     path: /pages
 - alterId: 0
   cipher: auto
@@ -134,33 +132,13 @@ proxies:
   network: raw
   port: '18000'
   server: ww11.levikogjgfdd.ir
-  servername: ww11.levikogjgfdd.ir
+  servername: ''
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
   name: '[E] 🇸🇬 新加坡 15'
-  network: tcp
-  port: '21027'
-  server: dog-sg.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 16'
-  network: tcp
-  port: '21028'
-  server: dog-sg.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 17'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
@@ -174,11 +152,11 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 18'
+  name: '[E] 🇸🇬 新加坡 16'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
-  servername: ''
+  servername: sg-vm.5577472.xyz
   tls: true
   type: vmess
   uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
@@ -188,7 +166,21 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 19'
+  name: '[E] 🇸🇬 新加坡 17'
+  network: ws
+  port: '443'
+  server: sg-vm.5577472.xyz
+  servername: sg-vm.5577472.xyz
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: sg-vm.5577472.xyz
+    path: /vmess-argo?ed=2560
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 18'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -202,11 +194,11 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 20'
+  name: '[E] 🇸🇬 新加坡 19'
   network: ws
   port: '8443'
   server: 141.193.213.21
-  servername: matrix.phonicsindia.mobi
+  servername: ''
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
@@ -216,7 +208,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 21'
+  name: '[E] 🇸🇬 新加坡 20'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -230,7 +222,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 22'
+  name: '[E] 🇸🇬 新加坡 21'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -243,133 +235,58 @@ proxies:
       Host: ''
     path: /
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 23'
-  network: ws
+  flow: xtls-rprx-vision
+  name: '[F] 🇸🇬 新加坡 22'
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: '!!str 9360f0d0'
-  server: 172.104.48.162
-  servername: itunes.apple.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.186
+  servername: www.52pk.com
   skip-cert-verify: true
   tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+- client-fingerprint: chrome
+  name: '[H] 🇸🇬 新加坡 23'
+  network: tcp
+  port: 443
+  server: 172.104.55.246
+  servername: free.server.darknetlk.com
   tls: true
   type: vless
   udp: true
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 24'
-  network: ws
-  port: 443
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇸🇬 新加坡 24'
+  network: tcp
+  port: '51283'
   reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: '!!str b0af872e'
-  server: 172.104.48.194
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 25'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: '!!str b29516da'
-  server: 172.104.186.185
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: ''
-  name: '[G] 🇸🇬 新加坡 26'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: '!!str 9360f0d0'
-  server: 172.104.48.162
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: '[G] 🇸🇬 新加坡 27'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: '!!str b0af872e'
-  server: 172.104.48.194
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: '[G] 🇸🇬 新加坡 28'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: '!!str b29516da'
-  server: 172.104.186.185
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- name: '[H] 🇸🇬 新加坡 29'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: jiangjc.pages.dev
-    path: /
-- name: '[H] 🇸🇬 新加坡 30'
+  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+  xudp: true
+- name: '[H] 🇸🇬 新加坡 25'
   password: ''
   port: '9090'
-  server: 159.223.41.216
+  server: 128.199.113.85
+  skip-cert-verify: true
+  type: http
+  username: ''
+- name: '[H] 🇸🇬 新加坡 26'
+  password: ''
+  port: '9090'
+  server: 152.42.170.187
   skip-cert-verify: true
   type: http
   username: ''

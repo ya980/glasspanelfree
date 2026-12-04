@@ -8,10 +8,11 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 02'
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-sg-001.fastervpn.world
   skip-cert-verify: true
+  sni: vpn-sg-001.fastervpn.world
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 03'
@@ -19,10 +20,17 @@ proxies:
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
-  sni: 138.2.73.238
   tls: false
   type: hysteria2
 - name: '[E] 🇸🇬 新加坡 04'
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: 138.2.73.238
+  tls: false
+  type: hysteria2
+- name: '[E] 🇸🇬 新加坡 05'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -32,7 +40,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 05'
+  name: '[E] 🇸🇬 新加坡 06'
   network: tcp
   port: '1270'
   server: 149.88.107.51
@@ -42,7 +50,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 06'
+  name: '[E] 🇸🇬 新加坡 07'
+  network: tcp
+  port: '18000'
+  server: 149.88.23.202
+  servername: 149.88.23.202
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 08'
   network: tcp
   port: '18000'
   server: 149.88.23.207
@@ -52,21 +70,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 07'
-  network: ws
-  port: '54327'
-  server: 8.222.172.146
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: ''
-    path: /pages
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 08'
+  name: '[E] 🇸🇬 新加坡 09'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -80,7 +84,31 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 09'
+  name: '[E] 🇸🇬 新加坡 10'
+  network: ws
+  port: '54327'
+  server: 8.222.172.146
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: ''
+    path: /pages
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 11'
+  network: tcp
+  port: '21028'
+  server: dog-sg.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 12'
   network: raw
   port: '18000'
   server: 149.88.23.207
@@ -90,17 +118,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 10'
-  network: tcp
-  port: '18000'
-  server: 149.88.23.202
-  servername: 149.88.23.202
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 11'
+  name: '[E] 🇸🇬 新加坡 13'
   network: raw
   port: '18000'
   server: 149.88.23.202
@@ -110,21 +128,17 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 12'
-  network: ws
-  port: '443'
-  server: sg-vm.5577472.xyz
-  servername: sg-vm.5577472.xyz
-  tls: true
+  name: '[E] 🇸🇬 新加坡 14'
+  network: tcp
+  port: '21027'
+  server: dog-sg.kunlun01dns.com
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  ws-opts:
-    headers:
-      Host: ''
-    path: /vmess-argo
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 13'
+  name: '[E] 🇸🇬 新加坡 15'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
@@ -138,7 +152,7 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 14'
+  name: '[E] 🇸🇬 新加坡 16'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
@@ -152,7 +166,21 @@ proxies:
     path: /vmess-argo?ed=2560
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 15'
+  name: '[E] 🇸🇬 新加坡 17'
+  network: ws
+  port: '443'
+  server: sg-vm.5577472.xyz
+  servername: sg-vm.5577472.xyz
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: ''
+    path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 18'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -166,7 +194,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 16'
+  name: '[E] 🇸🇬 新加坡 19'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -180,7 +208,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 17'
+  name: '[E] 🇸🇬 新加坡 20'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -194,7 +222,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 18'
+  name: '[E] 🇸🇬 新加坡 21'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -208,7 +236,7 @@ proxies:
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 19'
+  name: '[F] 🇸🇬 新加坡 22'
   network: tcp
   port: 443
   reality-opts:

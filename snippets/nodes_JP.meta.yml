@@ -1,9 +1,9 @@
 proxies:
 - name: '[E] 🇯🇵 日本 01'
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
+  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+  port: 443
+  server: 209.33.171.73
+  sni: counterorder.newbuzideas.org
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 02'
@@ -11,7 +11,6 @@ proxies:
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: 129.225.181.46
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 03'
@@ -19,7 +18,7 @@ proxies:
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com
+  sni: 129.225.181.46
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 04'
@@ -27,12 +26,20 @@ proxies:
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 05'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
   sni: 'off'
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇯🇵 日本 05'
+  name: '[E] 🇯🇵 日本 06'
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
@@ -40,19 +47,11 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇯🇵 日本 06'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
 - name: '[E] 🇯🇵 日本 07'
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
   skip-cert-verify: true
-  sni: 8.211.175.236
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 08'
@@ -60,10 +59,18 @@ proxies:
   port: 8443
   server: 8.211.175.236
   skip-cert-verify: true
-  sni: bing.com
+  sni: 8.211.175.236
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 09'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 10'
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
@@ -73,7 +80,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇯🇵 日本 10'
+  name: '[E] 🇯🇵 日本 11'
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
@@ -83,27 +90,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 11'
-  network: tcp
-  port: '21017'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
   name: '[E] 🇯🇵 日本 12'
-  network: tcp
-  port: '21016'
-  server: dog-jp.kunlun01dns.com
-  servername: dog-jp.kunlun01dns.com
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 13'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -117,7 +104,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 14'
+  name: '[E] 🇯🇵 日本 13'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -131,7 +118,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 15'
+  name: '[E] 🇯🇵 日本 14'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -143,18 +130,8 @@ proxies:
     headers:
       Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 16'
-  network: tcp
-  port: '21015'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 17'
+  name: '[F] 🇯🇵 日本 15'
   network: ws
   port: 443
   reality-opts:
@@ -175,7 +152,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 18'
+  name: '[F] 🇯🇵 日本 16'
   network: tcp
   port: 443
   reality-opts:
@@ -191,7 +168,7 @@ proxies:
   uuid: dcbed588-dbd7-4d93-b529-4eea00aaf6cd
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 19'
+  name: '[F] 🇯🇵 日本 17'
   network: tcp
   port: 443
   reality-opts:
@@ -206,7 +183,7 @@ proxies:
   udp: true
   uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 20'
+  name: '[F] 🇯🇵 日本 18'
   network: ws
   port: 443
   reality-opts:
@@ -226,7 +203,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 21'
+  name: '[F] 🇯🇵 日本 19'
   network: ws
   port: 443
   reality-opts:
@@ -247,7 +224,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 22'
+  name: '[G] 🇯🇵 日本 20'
   network: ws
   port: 443
   reality-opts:
@@ -264,7 +241,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 23'
+  name: '[G] 🇯🇵 日本 21'
   network: ws
   port: 443
   reality-opts:
@@ -281,7 +258,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 24'
+  name: '[G] 🇯🇵 日本 22'
   network: ws
   port: 443
   reality-opts:
@@ -297,13 +274,13 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 25'
+  name: '[I] 🇯🇵 日本 23'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
 - cipher: aes-128-gcm
-  name: '[I] 🇯🇵 日本 26'
+  name: '[I] 🇯🇵 日本 24'
   password: nz5ZH0UdJ3ETvoF48hSwtxbp
   port: 443
   server: a.xstupid.com

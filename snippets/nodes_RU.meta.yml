@@ -1,1 +1,27 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: '!!str 165001f96060b6bd'
+  server: 168.113.143.80
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 02'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+    short-id: '!!str 165001f96060b6bd'
+  server: 168.113.141.103
+  servername: charts.larchstatic.com
+  tls: false
+  type: vless
+  uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173

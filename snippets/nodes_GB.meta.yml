@@ -1,88 +1,66 @@
 proxies:
-- name: '[E] 🇬🇧 英国 01'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 02'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  sni: 128.254.186.163
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 03'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇬🇧 英国 04'
+  name: '[E] 🇬🇧 英国 01'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.190
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 05'
+- name: '[E] 🇬🇧 英国 02'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.213
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 06'
+- name: '[E] 🇬🇧 英国 03'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: 128.254.186.213
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 04'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 05'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.213
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 07'
+- name: '[E] 🇬🇧 英国 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.222
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
+- name: '[E] 🇬🇧 英国 07'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 128.254.186.82
+  tls: false
+  type: hysteria2
 - name: '[E] 🇬🇧 英国 08'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.80
-  skip-cert-verify: true
-  sni: uk-tube-01.stre4m.net
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 09'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 10'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 11'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 12'
+- name: '[E] 🇬🇧 英国 09'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -92,7 +70,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 13'
+  name: '[E] 🇬🇧 英国 10'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -102,35 +80,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 14'
-  network: ws
-  port: '443'
-  server: uk01a.anyco.vip
-  servername: uk01a.anyco.vip
-  tls: true
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇬🇧 英国 15'
-  network: ws
-  port: '443'
-  server: 172.237.110.54
-  servername: uk01a.anyco.vip
-  tls: true
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇬🇧 英国 16'
+  name: '[E] 🇬🇧 英国 11'
   network: tcp
   port: '1270'
   server: 142.202.51.42
@@ -138,39 +88,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇬🇧 英国 17'
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇬🇧 英国 18'
-  password: ''
-  port: '443'
-  server: 37.120.233.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '[H] 🇬🇧 英国 19'
-  password: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-  port: '443'
-  server: b7342ec0-t9zts0-tnkuks-wujn.uk.oshuawei.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 51362ab6-b5e6-11ea-ad28-f23c913c8d2b
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 20'
-  network: tcp
-  port: 20116
-  reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: '!!str c8ac2d3510a3907b'
-  server: 194.147.88.91
-  servername: betmenvpn.store
-  tls: false
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3

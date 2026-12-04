@@ -29,59 +29,43 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇩🇪 德国 04'
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
+  name: '[H] 🇩🇪 德国 04'
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: main.novaencrypt.com
+  servername: main.novaencrypt.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  xudp: true
+- name: '[H] 🇩🇪 德国 05'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 05'
-  password: 'null'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  name: '[H] 🇩🇪 德国 06'
+  network: grpc
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: 88.216.211.210
+  servername: main.novaencrypt.com
   tls: true
-  type: http
-  username: 'null'
-- name: '[H] 🇩🇪 德国 06'
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: vless
   udp: true
-- name: '[H] 🇩🇪 德国 07'
-  password: 'null'
-  port: '9002'
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 10'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: '!!str e8ad90b7cad2ed75'
-  server: 21fe89t.de35.h1clayd.shop
-  servername: 21fe89t.de35.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 11'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-    short-id: '!!str 92aee92130b46fe2'
-  server: 153.56.231.163
-  servername: 6bf329t.nl22.h1clayd.shop
-  tls: false
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834

@@ -92,19 +92,9 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 13'
-  network: tcp
-  port: '21004'
-  server: dog-kr.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 14'
+  name: '[F] 🇰🇷 韩国 13'
   network: tcp
   port: 443
   reality-opts:
@@ -118,8 +108,3 @@ proxies:
   type: vless
   udp: true
   uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
-- name: '[H] 🇰🇷 韩国 15'
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5

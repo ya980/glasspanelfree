@@ -1,27 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 12'
-  network: tcp
-  port: '21014'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 13'
-  network: tcp
-  port: '21015'
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 14'
+  name: '[E] 🇯🇵 日本 11'
   network: tcp
   port: '21017'
   server: dog-jp.kunlun01dns.com
@@ -31,7 +11,17 @@ proxies:
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 15'
+  name: '[E] 🇯🇵 日本 12'
+  network: tcp
+  port: '21016'
+  server: dog-jp.kunlun01dns.com
+  servername: dog-jp.kunlun01dns.com
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 13'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -45,7 +35,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 16'
+  name: '[E] 🇯🇵 日本 14'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -59,7 +49,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 17'
+  name: '[E] 🇯🇵 日本 15'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -71,3 +61,25 @@ proxies:
     headers:
       Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 16'
+  network: tcp
+  port: '21015'
+  server: dog-jp.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- cipher: aes-256-gcm
+  name: '[I] 🇯🇵 日本 25'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+- cipher: aes-128-gcm
+  name: '[I] 🇯🇵 日本 26'
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  port: 443
+  server: a.xstupid.com
+  type: ss

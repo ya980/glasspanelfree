@@ -1,9 +1,19 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇳 台湾 01'
+  name: '[D] 🇨🇳 台湾 01'
+  network: tcp
+  port: '21037'
+  server: dog-tw.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇨🇳 台湾 02'
   network: raw
-  port: '21034'
+  port: '21036'
   server: dog-tw.kunlun01dns.com
   servername: ''
   tls: false

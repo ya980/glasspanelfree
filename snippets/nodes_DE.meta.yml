@@ -1,7 +1,59 @@
 proxies:
+- alpn:
+  - h2
+  name: '[D] 🇩🇪 德国 01'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.26.101.147
+  sni: se.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- name: '[D] 🇩🇪 德国 02'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.23.242
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[D] 🇩🇪 德国 03'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.23.242
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[D] 🇩🇪 德国 04'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- name: '[D] 🇩🇪 德国 05'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: se-reserv.alderfield.apruxdomain.xyz
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  name: '[D] 🇩🇪 德国 06'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: se.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  sni: se.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 01'
+  name: '[D] 🇩🇪 德国 07'
   network: tcp
   port: '1270'
   server: 193.108.119.87
@@ -11,7 +63,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 02'
+  name: '[D] 🇩🇪 德国 08'
   network: tcp
   port: '1270'
   server: 138.199.55.230
@@ -21,7 +73,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 03'
+  name: '[D] 🇩🇪 德国 09'
   network: tcp
   port: '1270'
   server: 62.93.166.184
@@ -29,43 +81,110 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: '[H] 🇩🇪 德国 04'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: main.novaencrypt.com
-  servername: main.novaencrypt.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  xudp: true
-- name: '[H] 🇩🇪 德国 05'
+- name: '[G] 🇩🇪 德国 11'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  name: '[H] 🇩🇪 德国 06'
-  network: grpc
+- name: '[G] 🇩🇪 德国 12'
+  password: None
   port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[G] 🇩🇪 德国 13'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[G] 🇩🇪 德国 14'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: '[G] 🇩🇪 德国 15'
+  network: xhttp
+  port: '443'
   reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: '!!str a2c90a606765ae2f'
-  server: 88.216.211.210
-  servername: main.novaencrypt.com
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str '
+  server: r9.pythonmakemigreat.wiki
+  servername: assets.study.golangwikito.cfd
   tls: true
   type: vless
   udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: '[G] 🇩🇪 德国 16'
+  network: ws
+  port: '443'
+  server: 204.12.225.226
+  servername: avgobeat.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[G] 🇩🇪 德国 17'
+  network: xhttp
+  port: '443'
+  server: render.com
+  servername: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ecffe5b3-14b2-4ecf-9fb5-98b9de1bcffd
+  xhttp-opts:
+    host: germ2-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+    mode: stream-one
+    path: /
+  xudp: true
+- name: '[G] 🇩🇪 德国 18'
+  password: ''
+  port: '443'
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  name: '[I] 🇩🇪 德国 23'
+  network: ws
+  port: 443
+  server: xray-bzvhnc.cranl.net
+  servername: xray-bzvhnc.cranl.net
+  tls: true
+  type: vless
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  ws-opts:
+    headers:
+      Host: xray-bzvhnc.cranl.net
+    path: '%2Fvless'

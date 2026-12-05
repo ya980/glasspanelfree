@@ -1,82 +1,24 @@
 proxies:
 - alpn:
-  - h2
-  fingerprint: firefox
+  - h3
   name: '[E] 🇩🇪 德国 01'
-  password: 26a4d668-904e-4fe9-874c-66860c593549
+  password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
-  server: 2.26.101.147
-  sni: se.alderfield.apruxdomain.xyz
+  server: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  sni: se-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - name: '[E] 🇩🇪 德国 02'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
-  server: 2.26.101.147
-  sni: se.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  name: '[E] 🇩🇪 德国 03'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 2.26.101.147
-  sni: se.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇩🇪 德国 04'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 2.27.23.242
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇩🇪 德国 05'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[E] 🇩🇪 德国 06'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se-reserv.alderfield.apruxdomain.xyz
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[E] 🇩🇪 德国 07'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
   server: se.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[E] 🇩🇪 德国 08'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se.alderfield.apruxdomain.xyz
-  sni: se.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  name: '[E] 🇩🇪 德国 09'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
   sni: se.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 10'
+  name: '[E] 🇩🇪 德国 03'
   network: tcp
   port: '1270'
   server: 193.108.119.87
@@ -86,7 +28,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 11'
+  name: '[E] 🇩🇪 德国 04'
   network: tcp
   port: '1270'
   server: 138.199.55.230
@@ -96,7 +38,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 12'
+  name: '[E] 🇩🇪 德国 05'
   network: tcp
   port: '1270'
   server: 62.93.166.184
@@ -104,10 +46,116 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇩🇪 德国 06'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 07'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: '!!str 7a0120ca0e48b68d'
+  server: ger10.starmy.store
+  servername: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  xudp: true
+- alpn:
+  - http/1.1
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇩🇪 德国 08'
+  network: ws
+  port: '2053'
+  server: ger.dimoby.ir
+  servername: ger.dimoby.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97e0173a-04cd-4854-ba6c-38e20556c5c3
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+- name: '[H] 🇩🇪 德国 09'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 10'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 11'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 12'
+  password: 'null'
+  port: '443'
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '[H] 🇩🇪 德国 13'
+  password: 'null'
+  port: '9002'
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '[H] 🇩🇪 德国 14'
+  password: 'null'
+  port: '443'
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: firefox
+  name: '[I] 🇩🇪 德国 18'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '!!str 8e80a263986b5eac'
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    headers:
+      Host: db66aft.ch1.h1clayd.click
 - alpn:
   - http/1.1
   client-fingerprint: edge
-  name: '[I] 🇩🇪 德国 18'
+  name: '[I] 🇩🇪 德国 19'
   network: grpc
   port: 443
   server: 45.145.56.45

@@ -1,6 +1,26 @@
 proxies:
 - name: '[D] CH 01'
   obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 29571
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: '[D] CH 02'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 52819
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: '[D] CH 03'
+  obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
   port: 36264
@@ -9,14 +29,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '[E] CH 02'
-  password: 2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5
-  port: 8443
-  server: 89.105.219.106
-  sni: speedtestmark.com
-  tls: false
-  type: hysteria2
-- name: '[E] CH 03'
+- name: '[E] CH 04'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -24,19 +37,11 @@ proxies:
   sni: css.rbxcdn.com
   tls: false
   type: hysteria2
-- name: '[E] CH 04'
-  password: gf1:gfhysteria2024
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
 - name: '[E] CH 05'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] CH 06'
@@ -44,7 +49,7 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] CH 07'
@@ -52,10 +57,18 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: whatsapp.com
+  sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
 - name: '[E] CH 08'
+  password: gf1:gfhysteria2024
+  port: 443
+  server: 185.156.44.99
+  skip-cert-verify: true
+  sni: whatsapp.com
+  tls: false
+  type: hysteria2
+- name: '[E] CH 09'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -65,7 +78,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] CH 09'
+  name: '[E] CH 10'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -73,7 +86,7 @@ proxies:
   sni: css.rbxcdn.com
   tls: false
   type: hysteria2
-- name: '[E] CH 10'
+- name: '[E] CH 11'
   password: gf1
   port: 443
   server: 185.156.44.99
@@ -81,24 +94,9 @@ proxies:
   sni: 185.156.44.99
   tls: false
   type: hysteria2
-- name: '[E] CH 11'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 132.243.167.204
-  skip-cert-verify: true
-  sni: ch.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[E] CH 12'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: ch.alderfield.apruxdomain.xyz
-  sni: ch.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[E] CH 13'
+  name: '[E] CH 12'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: ch.alderfield.apruxdomain.xyz
@@ -108,7 +106,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] CH 14'
+  name: '[E] CH 13'
   network: tcp
   port: '1270'
   server: 186.190.215.4
@@ -116,3 +114,17 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: '[H] CH 14'
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '!!str 8e80a263986b5eac'
+  server: db66aft.ch1.h1clayd.click
+  servername: db66aft.ch1.h1clayd.click
+  skip-cert-verify: false
+  sni: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b

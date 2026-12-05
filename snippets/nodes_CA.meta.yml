@@ -1,12 +1,37 @@
 proxies:
 - name: '[E] 🇨🇦 加拿大 01'
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  port: 443
+  server: 138.124.241.81
+  sni: media.embrofree.org
+  tls: false
+  type: hysteria2
+- fingerprint: firefox
+  name: '[E] 🇨🇦 加拿大 02'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.56.187.52
+  sni: ex.physics.rest
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[E] 🇨🇦 加拿大 03'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.56.187.52
+  sni: ex.physics.rest
+  tls: false
+  type: hysteria2
+- name: '[E] 🇨🇦 加拿大 04'
   password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
   port: 40000
   server: genshin-v4-italy.damaoooo.com
   sni: genshin-v4-italy.damaoooo.com
   tls: false
   type: hysteria2
-- name: '[E] 🇨🇦 加拿大 02'
+- name: '[E] 🇨🇦 加拿大 05'
   password: 2408982813-20251210
   port: 443
   server: 152.89.168.51
@@ -15,7 +40,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 03'
+  name: '[E] 🇨🇦 加拿大 06'
   network: tcp
   port: '18000'
   server: 134.195.196.211
@@ -25,7 +50,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 04'
+  name: '[E] 🇨🇦 加拿大 07'
   network: tcp
   port: '18000'
   server: 23.162.200.198
@@ -35,7 +60,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 06'
+  name: '[E] 🇨🇦 加拿大 09'
   network: raw
   port: '18000'
   server: 23.162.200.198

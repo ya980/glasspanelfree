@@ -1,52 +1,24 @@
 proxies:
 - alpn:
   - h2
-  client-fingerprint: chrome
-  name: '[H] 🇷🇺 俄罗斯 01'
-  network: xhttp
-  port: 443
-  server: ru1.meowcat.me
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-- flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 02'
-  network: tcp
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 01'
   port: 8443
   server: nl.alpheratzz.org
   servername: api-v1-6b10251e.vmagnum.win
   tls: true
   type: vless
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- client-fingerprint: safari
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 03'
+  name: '[I] 🇷🇺 俄罗斯 02'
   network: tcp
   port: 443
   reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: '!!str 165001f96060b6bd'
-  server: 168.113.141.103
-  servername: charts.larchstatic.com
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
   tls: false
   type: vless
-  uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 04'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: '!!str 165001f96060b6bd'
-  server: 168.113.143.80
-  servername: charts.larchstatic.com
-  tls: false
-  type: vless
-  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f

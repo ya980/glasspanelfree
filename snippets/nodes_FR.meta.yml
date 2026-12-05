@@ -1,25 +1,45 @@
 proxies:
-- name: '[D] 🇫🇷 法国 01'
-  password: FmoplBoHE6V4ecQNLuvjAOpsNUQGt26_
-  port: 17181
-  server: 13.143.137.21
+- fingerprint: firefox
+  name: '[E] 🇫🇷 法国 01'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 177.3.221.167
   skip-cert-verify: true
-  sni: birch64.gazette.help
+  sni: de-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] 🇫🇷 法国 02'
-  password: FmoplBoHE6V4ecQNLuvjAOpsNUQGt26_
-  port: 17181
-  server: 13.143.137.21
-  skip-cert-verify: false
-  sni: birch64.gazette.help
+  fingerprint: firefox
+  name: '[E] 🇫🇷 法国 02'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 177.3.221.167
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- fingerprint: firefox
+  name: '[E] 🇫🇷 法国 03'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.41.111
+  skip-cert-verify: true
+  sni: de.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[E] 🇫🇷 法国 04'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 2.27.41.111
+  sni: de.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[D] 🇫🇷 法国 03'
+  name: '[E] 🇫🇷 法国 05'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -29,17 +49,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇫🇷 法国 04'
-  network: tcp
-  port: '1270'
-  server: 23.162.152.127
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇫🇷 法国 05'
+  name: '[E] 🇫🇷 法国 06'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -49,7 +59,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇫🇷 法国 06'
+  name: '[E] 🇫🇷 法国 07'
   network: tcp
   port: '1270'
   server: 193.108.117.61
@@ -57,28 +67,9 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: '[G] 🇫🇷 法国 07'
-  port: 24667
-  protocol: udp
-  server: 62.210.124.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: '[G] 🇫🇷 法国 08'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇫🇷 法国 09'
+  name: '[I] 🇫🇷 法国 08'
   network: tcp
   port: 443
   reality-opts:
@@ -89,7 +80,7 @@ proxies:
   type: vless
   uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
 - client-fingerprint: chrome
-  name: '[I] 🇫🇷 法国 10'
+  name: '[I] 🇫🇷 法国 09'
   network: tcp
   port: 443
   reality-opts:

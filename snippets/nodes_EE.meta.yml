@@ -1,1 +1,25 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] EE 01'
+  network: tcp
+  port: '11928'
+  server: board-01.ddnskunlun.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: '[H] EE 02'
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  port: '443'
+  server: 31.77.138.33
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
+  udp: true

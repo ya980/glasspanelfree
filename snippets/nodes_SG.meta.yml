@@ -1,5 +1,5 @@
 proxies:
-- name: '[C] 🇸🇬 新加坡 01'
+- name: '[D] 🇸🇬 新加坡 01'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 18.143.176.12
@@ -7,14 +7,14 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[D] 🇸🇬 新加坡 02'
+- name: '[E] 🇸🇬 新加坡 02'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] 🇸🇬 新加坡 03'
+- name: '[E] 🇸🇬 新加坡 03'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -22,7 +22,7 @@ proxies:
   sni: 138.2.73.238
   tls: false
   type: hysteria2
-- name: '[D] 🇸🇬 新加坡 04'
+- name: '[E] 🇸🇬 新加坡 04'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -30,9 +30,25 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: '[E] 🇸🇬 新加坡 05'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇸🇬 新加坡 06'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 05'
+  name: '[E] 🇸🇬 新加坡 07'
   network: tcp
   port: '1270'
   server: 149.88.107.51
@@ -42,7 +58,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 06'
+  name: '[E] 🇸🇬 新加坡 08'
   network: tcp
   port: '18000'
   server: 149.88.23.202
@@ -52,7 +68,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 07'
+  name: '[E] 🇸🇬 新加坡 09'
   network: tcp
   port: '18000'
   server: 149.88.23.207
@@ -62,21 +78,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 08'
-  network: ws
-  port: '54327'
-  server: 8.222.172.146
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: ''
-    path: /pages
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇸🇬 新加坡 09'
+  name: '[E] 🇸🇬 新加坡 10'
   network: raw
   port: '18000'
   server: 149.88.23.207
@@ -86,7 +88,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 10'
+  name: '[E] 🇸🇬 新加坡 11'
   network: raw
   port: '18000'
   server: 149.88.23.202
@@ -96,21 +98,37 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 11'
-  network: ws
-  port: '443'
-  server: sg-vm.5577472.xyz
+  name: '[E] 🇸🇬 新加坡 12'
+  network: tcp
+  port: '21028'
+  server: dog-sg.kunlun01dns.com
   servername: ''
-  tls: true
+  tls: false
   type: vmess
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  ws-opts:
-    headers:
-      Host: sg-vm.5577472.xyz
-    path: /vmess-argo
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 12'
+  name: '[E] 🇸🇬 新加坡 13'
+  network: tcp
+  port: '21029'
+  server: dog-sg.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 14'
+  network: tcp
+  port: '21026'
+  server: dog-sg.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 15'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
@@ -124,11 +142,11 @@ proxies:
     path: /vmess-argo?ed=2560
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 13'
+  name: '[E] 🇸🇬 新加坡 16'
   network: ws
   port: '443'
   server: sg-vm.5577472.xyz
-  servername: sg-vm.5577472.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
@@ -138,35 +156,35 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 14'
+  name: '[E] 🇸🇬 新加坡 17'
+  network: ws
+  port: '443'
+  server: sg-vm.5577472.xyz
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: sg-vm.5577472.xyz
+    path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 18'
   network: ws
   port: '8443'
-  server: 141.193.213.20
+  server: news.zoom.us
   servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
-      Host: matrix.phonicsindia.mobi
+      Host: ''
     path: /
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 15'
-  network: ws
-  port: '8443'
-  server: 141.193.213.21
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇸🇬 新加坡 16'
+  name: '[E] 🇸🇬 新加坡 19'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -180,7 +198,21 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[D] 🇸🇬 新加坡 17'
+  name: '[E] 🇸🇬 新加坡 20'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 21'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -192,34 +224,71 @@ proxies:
     headers:
       Host: ''
     path: /
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 22'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 23'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: ''
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 24'
+  network: ws
+  port: '8443'
+  server: 141.193.213.21
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[E] 🇸🇬 新加坡 18'
+  name: '[F] 🇸🇬 新加坡 25'
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.186
-  servername: www.52pk.com
+    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
+    short-id: '!!str d52e40c2a77db5ce'
+  server: 156.59.254.122
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[G] 🇸🇬 新加坡 19'
-  port: 51283
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: false
-  sni: swdist.apple.com
-  tls: true
-  type: vless
+  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: '[F] 🇸🇬 新加坡 26'
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  tls: false
+  type: hysteria2
   udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7

@@ -29,79 +29,32 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇩🇪 德国 04'
+- client-fingerprint: chrome
+  name: '[H] 🇩🇪 德国 04'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  servername: hk.catxstar.com
+  skip-cert-verify: false
   sni: hk.catxstar.com
+  tls: true
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 05'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: '[H] 🇩🇪 德国 06'
+- name: '[H] 🇩🇪 德国 05'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 07'
+- name: '[H] 🇩🇪 德国 06'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- down: ''
-  fingerprint: ''
-  name: '[H] 🇩🇪 德国 08'
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: '443'
-  server: 177.3.221.167
-  skip-cert-verify: false
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  type: hysteria2
-  up: ''
 - client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 09'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: '!!str c47eebaddf019503'
-  server: 179.254.148.55
-  servername: ger4.nfnpx.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-- name: '[H] 🇩🇪 德国 10'
-  password: ''
-  port: '443'
-  server: 54.93.37.151
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 14'
+  name: '[I] 🇩🇪 德国 10'
   network: tcp
   port: 443
   reality-opts:
@@ -118,7 +71,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: edge
-  name: '[I] 🇩🇪 德国 15'
+  name: '[I] 🇩🇪 德国 11'
   network: grpc
   port: 443
   server: 45.145.56.45

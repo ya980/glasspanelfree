@@ -29,11 +29,14 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇩🇪 德国 04'
+- client-fingerprint: chrome
+  name: '[H] 🇩🇪 德国 04'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  servername: hk.catxstar.com
+  skip-cert-verify: false
   sni: hk.catxstar.com
+  tls: true
   type: trojan
   udp: true

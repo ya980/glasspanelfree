@@ -40,16 +40,16 @@ proxies:
 - name: '[E] 🇬🇧 英国 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.190
-  sni: mother-earth.fyi
+  server: 128.254.186.163
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 07'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.213
-  skip-cert-verify: true
-  sni: 128.254.186.213
+  server: 128.254.186.190
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 08'
@@ -57,24 +57,46 @@ proxies:
   port: 13337
   server: 128.254.186.213
   skip-cert-verify: true
-  sni: mother-earth.fyi%23
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 09'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.213
-  sni: mother-earth.fyi
+  skip-cert-verify: true
+  sni: 128.254.186.213
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 10'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 11'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 12'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.222
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 13'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.57
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 11'
+- name: '[E] 🇬🇧 英国 14'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
@@ -82,37 +104,29 @@ proxies:
   sni: uk-tube-01.stre4m.net
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 12'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 13'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 14'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
 - name: '[E] 🇬🇧 英国 15'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: uk-tube-01.stre4m.net
+  server: 128.254.186.82
   skip-cert-verify: true
-  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 16'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 128.254.186.82
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 17'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇬🇧 英国 18'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -120,19 +134,27 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
+- name: '[E] 🇬🇧 英国 19'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: uk-tube-01.stre4m.net
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 17'
+  name: '[E] 🇬🇧 英国 20'
   network: tcp
   port: '1270'
   server: 149.7.16.228
-  servername: ''
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 18'
+  name: '[E] 🇬🇧 英国 21'
   network: tcp
   port: '1270'
   server: 142.202.51.42
@@ -140,20 +162,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇬🇧 英国 19'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: '[H] 🇬🇧 英国 20'
+- name: '[H] 🇬🇧 英国 22'
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true

@@ -1,10 +1,8 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: chrome
+- client-fingerprint: chrome
   name: '[H] 🇷🇺 俄罗斯 01'
   network: xhttp
-  port: 443
+  port: '443'
   server: ru1.meowcat.me
   servername: ru1.meowcat.me
   tls: true
@@ -12,9 +10,8 @@ proxies:
   udp: true
   uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
   xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
     path: /3d1dff6cb6b2
+  xudp: true
 - alpn:
   - h2
   client-fingerprint: firefox

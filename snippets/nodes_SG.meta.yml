@@ -1,30 +1,19 @@
 proxies:
-- name: '[D] 🇸🇬 新加坡 01'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 18.143.176.12
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  name: '[E] 🇸🇬 新加坡 02'
+- name: '[E] 🇸🇬 新加坡 01'
   password: UTMHi2CdZDhmWKEeBcdL9r3q
   port: 443
   server: 156.59.254.122
-  skip-cert-verify: true
   sni: sg.zen.fastline0927.com
   tls: false
   type: hysteria2
-  udp: true
-- name: '[E] 🇸🇬 新加坡 03'
+- name: '[E] 🇸🇬 新加坡 02'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇸🇬 新加坡 04'
+- name: '[E] 🇸🇬 新加坡 03'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -32,7 +21,7 @@ proxies:
   sni: 138.2.73.238
   tls: false
   type: hysteria2
-- name: '[E] 🇸🇬 新加坡 05'
+- name: '[E] 🇸🇬 新加坡 04'
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
@@ -40,9 +29,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇸🇬 新加坡 06'
+- name: '[E] 🇸🇬 新加坡 05'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -51,7 +38,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 07'
+  name: '[E] 🇸🇬 新加坡 06'
   network: tcp
   port: '1270'
   server: 149.88.107.51
@@ -61,7 +48,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 08'
+  name: '[E] 🇸🇬 新加坡 07'
   network: tcp
   port: '18000'
   server: 149.88.23.202
@@ -71,7 +58,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 09'
+  name: '[E] 🇸🇬 新加坡 08'
   network: tcp
   port: '18000'
   server: 149.88.23.207
@@ -81,7 +68,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 10'
+  name: '[E] 🇸🇬 新加坡 09'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -95,7 +82,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 11'
+  name: '[E] 🇸🇬 新加坡 10'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -109,7 +96,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 12'
+  name: '[E] 🇸🇬 新加坡 11'
   network: raw
   port: '18000'
   server: 149.88.23.207
@@ -119,7 +106,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 13'
+  name: '[E] 🇸🇬 新加坡 12'
   network: raw
   port: '18000'
   server: 149.88.23.202
@@ -127,6 +114,20 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 13'
+  network: ws
+  port: '8443'
+  server: 141.193.213.21
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
 - alterId: 0
   cipher: auto
   name: '[E] 🇸🇬 新加坡 14'
@@ -217,7 +218,7 @@ proxies:
   network: ws
   port: '8443'
   server: 141.193.213.21
-  servername: matrix.phonicsindia.mobi
+  servername: ''
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
@@ -239,39 +240,10 @@ proxies:
     headers:
       Host: ''
     path: ''
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 22'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
-    short-id: '!!str d52e40c2a77db5ce'
-  server: 156.59.254.122
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
-- name: '[H] 🇸🇬 新加坡 23'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '[H] 🇸🇬 新加坡 24'
+  name: '[H] 🇸🇬 新加坡 22'
   network: xhttp
   port: 443
   server: cdn-genshin-v4-sg.damaoooo.com
@@ -284,16 +256,3 @@ proxies:
     host: cdn-genshin-v4-sg.damaoooo.com
     mode: auto
     path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-- name: '[H] 🇸🇬 新加坡 25'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images

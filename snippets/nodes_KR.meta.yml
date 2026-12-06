@@ -19,7 +19,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: css.rbxcdn.com
+  sni: 152.67.200.82
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 04'
@@ -27,7 +27,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: css.rbxcdn.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 05'
@@ -35,7 +35,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 06'
@@ -43,7 +43,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: t.me
+  sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 07'
@@ -51,7 +51,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: vk.com
+  sni: t.me
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 08'
@@ -59,31 +59,29 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: vk.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 09'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 10'
   password: LYJ3SvPxkqdHy1HvgeJcPfFU
   port: 443
   server: 27.102.129.91
   sni: kd1.kr.fastline0927.com
   tls: false
   type: hysteria2
-- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: '[E] 🇰🇷 韩国 10'
+- name: '[E] 🇰🇷 韩国 11'
   password: LYJ3SvPxkqdHy1HvgeJcPfFU
   port: 443
   server: kd1.kr.fastline0927.com
-  skip-cert-verify: true
   sni: kd1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: '[E] 🇰🇷 韩国 11'
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 12'
@@ -91,7 +89,6 @@ proxies:
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
-  sni: 132.226.226.189
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 13'
@@ -99,14 +96,15 @@ proxies:
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: 132.226.226.189
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 14'
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
   skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 15'
@@ -114,7 +112,6 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: 152.70.237.123
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 16'
@@ -122,7 +119,7 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.com
+  sni: 152.70.237.123
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 17'
@@ -130,10 +127,18 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
+  sni: bing.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 18'
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 19'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -143,17 +148,27 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 19'
+  name: '[F] 🇰🇷 韩国 20'
   network: tcp
   port: 443
   reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: '!!str 0a8811f9c2090394'
-  server: kd1.kr.fastline0927.com
-  servername: erp.earsheen.com
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: '!!str eae565feb749662c'
+  server: se1.kr.fastline0927.com
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+- auth: N9kW-AdFjlHU9gmKKqGa0bxN
+  name: '[F] 🇰🇷 韩国 21'
+  password: N9kW-AdFjlHU9gmKKqGa0bxN
+  port: 443
+  server: se1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: se1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true

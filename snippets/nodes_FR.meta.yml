@@ -1,24 +1,54 @@
 proxies:
-- fingerprint: firefox
-  name: '[E] 🇫🇷 法国 01'
-  password: 26a4d668-904e-4fe9-874c-66860c593549
+- name: '[D] 🇫🇷 法国 01'
+  obfs: salamander
+  obfs-password: dh3z8n838utg9hi7
+  password: k2y7esks2d8om6bf
   port: 443
-  server: 2.27.41.111
-  sni: de.alderfield.apruxdomain.xyz
+  server: 130.49.179.132
+  skip-cert-verify: false
+  sni: 130.49.179.132
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 02'
-  password: 26a4d668-904e-4fe9-874c-66860c593549
+- name: '[E] 🇫🇷 法国 02'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 2.27.41.111
-  sni: de.alderfield.apruxdomain.xyz
+  server: 13.36.234.11
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 03'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
+  sni: vpn-fr-001.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 04'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
+  sni: 13.36.234.11
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 05'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 06'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - fingerprint: firefox
-  name: '[E] 🇫🇷 法国 03'
+  name: '[E] 🇫🇷 法国 07'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: 2.27.41.111
@@ -29,34 +59,16 @@ proxies:
 - alpn:
   - h3
   fingerprint: firefox
-  name: '[E] 🇫🇷 法国 04'
+  name: '[E] 🇫🇷 法国 08'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: 2.27.41.111
   sni: de.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 05'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: de.alderfield.apruxdomain.xyz
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- fingerprint: firefox
-  name: '[E] 🇫🇷 法国 06'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: de.alderfield.apruxdomain.xyz
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 07'
+  name: '[E] 🇫🇷 法国 09'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -66,7 +78,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 08'
+  name: '[E] 🇫🇷 法国 10'
   network: tcp
   port: '1270'
   server: 23.162.152.127
@@ -76,7 +88,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 09'
+  name: '[E] 🇫🇷 法国 11'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -86,7 +98,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 10'
+  name: '[E] 🇫🇷 法国 12'
   network: tcp
   port: '1270'
   server: 193.108.117.61
@@ -94,3 +106,83 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇫🇷 法国 13'
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[H] 🇫🇷 法国 14'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.81
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇫🇷 法国 15'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+  server: us-tube-01.kolhoz.fuck-rkn.xyz
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇫🇷 法国 16'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: '!!str 4a6efd81'
+  server: 46.8.220.11
+  servername: tvsportslive.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: '[H] 🇫🇷 法国 17'
+  port: 24667
+  protocol: udp
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- name: '[H] 🇫🇷 法国 18'
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: '[H] 🇫🇷 法国 19'
+  password: 5GLNLmNZFM
+  port: '2083'
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true

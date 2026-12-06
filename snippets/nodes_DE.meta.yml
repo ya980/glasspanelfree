@@ -30,31 +30,103 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
+  encryption: none
   name: '[H] 🇩🇪 德国 04'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: '!!str 8c69d2534718cd95'
+  server: 3e043ex.de40.hopnode.icu
+  servername: 3e043ex.de40.hopnode.icu
   tls: true
-  type: trojan
+  type: vless
   udp: true
-- name: '[H] 🇩🇪 德国 05'
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xhttp-opts:
+    mode: auto
+    path: /9af41b71538f
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 05'
+  network: tcp
+  port: '9543'
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: '!!str 123abcdf'
+  server: vde.b.qaz.it.com
+  servername: storage.yandexcloud.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  xudp: true
+- name: '[H] 🇩🇪 德国 06'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 06'
+- name: '[H] 🇩🇪 德国 07'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- name: '[H] 🇩🇪 德国 08'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 09'
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 10'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 11'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
+    short-id: '!!str '
+  server: 92.243.74.21
+  servername: gm2.omgcloud.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: '[H] 🇩🇪 德国 12'
+  obfs: ''
+  obfs-password: ''
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  port: '443'
+  server: 177.3.221.167
+  skip-cert-verify: true
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  type: hysteria2
+  up: ''
 - client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 10'
+  name: '[I] 🇩🇪 德国 16'
   network: tcp
   port: 443
   reality-opts:
@@ -68,14 +140,52 @@ proxies:
   ws-opts:
     headers:
       Host: db66aft.ch1.h1clayd.click
-- alpn:
-  - http/1.1
-  client-fingerprint: edge
-  name: '[I] 🇩🇪 德国 11'
-  network: grpc
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] 🇩🇪 德国 17'
+  network: tcp
   port: 443
-  server: 45.145.56.45
-  servername: 45.145.56.78
-  tls: true
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: '!!str 7a0120ca0e48b68d'
+  server: 212.17.225.65
+  servername: ger10.starmy.store
+  tls: false
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: firefox
+  name: '[I] 🇩🇪 德国 18'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+    short-id: '!!str 2e09998233273745'
+  server: a7dc6bg.pl2.safetunn.shop
+  servername: a7dc6bg.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: firefox
+  name: '[I] 🇩🇪 德国 19'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: '!!str e28362d4f89cc20d'
+  server: e60764t.pl2.safetunn.shop
+  servername: e60764t.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: firefox
+  name: '[I] 🇩🇪 德国 20'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
+    short-id: '!!str 46ec3354b646c793'
+  server: 666c5ax.pl2.safetunn.shop
+  servername: 666c5ax.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d

@@ -13,23 +13,16 @@ proxies:
   sni: der.substituteme.space
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  port: 443
-  server: 94.183.170.54
-  sni: w2y31bt.codyone.ru
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 04'
+  name: '[D] SE 03'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.190
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
+- name: '[D] SE 04'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
@@ -38,15 +31,15 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 06'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
+  name: '[D] SE 05'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  sni: se-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: '[D] SE 07'
+- name: '[D] SE 06'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -54,16 +47,49 @@ proxies:
   tls: false
   type: hysteria2
 - fingerprint: chrome
-  name: '[D] SE 08'
+  name: '[D] SE 07'
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
   port: 443
   server: 5.35.89.180
   sni: 5-35-89-180.sslip.io
   tls: false
   type: hysteria2
+- client-fingerprint: firefox
+  name: '[H] SE 08'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '!!str 5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '[H] SE 09'
+  network: ws
+  port: '443'
+  server: 177.3.209.36
+  servername: se3.mmgse.dynv6.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  ws-opts:
+    headers:
+      Host: se3.mmgse.dynv6.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.84 Safari/537.36
+    path: /ws-direct-se3
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 09'
+  name: '[I] SE 10'
   network: tcp
   port: 443
   reality-opts:

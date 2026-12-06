@@ -1,6 +1,5 @@
 proxies:
-- auth: Hy2@66.154.102.29#Secure
-  name: '[E] 🇨🇦 加拿大 01'
+- name: '[E] 🇨🇦 加拿大 01'
   password: Hy2@66.154.102.29#Secure
   port: 8444
   server: 66.154.102.29
@@ -8,32 +7,28 @@ proxies:
   sni: www.microsoft.com
   tls: false
   type: hysteria2
-- fingerprint: firefox
+- alpn:
+  - h3
+  fingerprint: firefox
   name: '[E] 🇨🇦 加拿大 02'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.56.187.52
-  sni: ex.physics.rest
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇨🇦 加拿大 03'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.56.187.52
-  sni: ex.physics.rest
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇨🇦 加拿大 04'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: ex.physics.rest
   sni: ex.physics.rest
+  tls: false
+  type: hysteria2
+- name: '[E] 🇨🇦 加拿大 03'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: ex.physics.rest
+  sni: ex.physics.rest
+  tls: false
+  type: hysteria2
+- name: '[E] 🇨🇦 加拿大 04'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '[E] 🇨🇦 加拿大 05'
@@ -41,59 +36,41 @@ proxies:
   port: 13337
   server: 128.254.186.213
   skip-cert-verify: true
-  sni: mother-earth.fyi%23
+  sni: 128.254.186.213
   tls: false
   type: hysteria2
 - name: '[E] 🇨🇦 加拿大 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.82
+  server: 128.254.186.213
   skip-cert-verify: true
-  sni: uk-tube-01.stre4m.net
+  sni: mother-earth.fyi%23
   tls: false
   type: hysteria2
 - name: '[E] 🇨🇦 加拿大 07'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.213
-  skip-cert-verify: true
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: '[E] 🇨🇦 加拿大 08'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.213
-  skip-cert-verify: true
-  sni: 128.254.186.213
-  tls: false
-  type: hysteria2
-- name: '[E] 🇨🇦 加拿大 09'
   password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
   port: 40000
   server: genshin-v4-italy.damaoooo.com
   sni: genshin-v4-italy.damaoooo.com
   tls: false
   type: hysteria2
-- name: '[E] 🇨🇦 加拿大 10'
+- name: '[E] 🇨🇦 加拿大 09'
   password: 2408982813-20251210
   port: 443
   server: 152.89.168.51
-  sni: genshin-v4-italy.damaoooo.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇨🇦 加拿大 11'
-  password: 2408982813-20251210
-  port: 443
-  server: 152.89.168.51
-  skip-cert-verify: true
   sni: genshin-v4-italy.damaoooo.com
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 12'
+  name: '[E] 🇨🇦 加拿大 10'
   network: tcp
   port: '18000'
   server: 134.195.196.211
@@ -103,7 +80,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 13'
+  name: '[E] 🇨🇦 加拿大 11'
   network: tcp
   port: '18000'
   server: 23.162.200.198
@@ -113,7 +90,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 15'
+  name: '[E] 🇨🇦 加拿大 13'
   network: raw
   port: '18000'
   server: 23.162.200.198
@@ -121,3 +98,17 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇨🇦 加拿大 14'
+  network: ws
+  port: '443'
+  server: 192.9.250.241
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: ''
+    path: /linkvws

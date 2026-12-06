@@ -1,8 +1,8 @@
 proxies:
-- name: '[D] 🇯🇵 日本 01'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+- name: '[E] 🇯🇵 日本 01'
+  password: oracle_hy2_pass_2026
   port: 8443
-  server: 8.211.175.236
+  server: 129.225.181.46
   skip-cert-verify: true
   tls: false
   type: hysteria2
@@ -11,6 +11,7 @@ proxies:
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
+  sni: 129.225.181.46
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 03'
@@ -18,18 +19,10 @@ proxies:
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: 129.225.181.46
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 04'
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇯🇵 日本 05'
+- name: '[E] 🇯🇵 日本 04'
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
@@ -39,12 +32,19 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇯🇵 日本 06'
+  name: '[E] 🇯🇵 日本 05'
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
   sni: bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 06'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '[E] 🇯🇵 日本 07'
@@ -60,12 +60,20 @@ proxies:
   port: 8443
   server: 8.211.175.236
   skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 09'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
   sni: 'off'
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇯🇵 日本 09'
+  name: '[E] 🇯🇵 日本 10'
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
@@ -75,7 +83,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 10'
+  name: '[E] 🇯🇵 日本 11'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -89,7 +97,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 11'
+  name: '[E] 🇯🇵 日本 12'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -103,7 +111,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 12'
+  name: '[E] 🇯🇵 日本 13'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -117,7 +125,7 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 13'
+  name: '[E] 🇯🇵 日本 14'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -130,7 +138,7 @@ proxies:
       Host: ''
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 14'
+  name: '[F] 🇯🇵 日本 15'
   network: ws
   port: 443
   reality-opts:
@@ -144,26 +152,6 @@ proxies:
   type: vless
   udp: true
   uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 15'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: '!!str 772bef67'
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -174,6 +162,26 @@ proxies:
   network: ws
   port: 443
   reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: '!!str 772bef67'
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 17'
+  network: ws
+  port: 443
+  reality-opts:
     public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
     short-id: '!!str 536d7739'
   server: 139.162.91.247
@@ -191,7 +199,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 17'
+  name: '[G] 🇯🇵 日本 18'
   network: ws
   port: 443
   reality-opts:
@@ -208,7 +216,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 18'
+  name: '[G] 🇯🇵 日本 19'
   network: ws
   port: 443
   reality-opts:
@@ -225,7 +233,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 19'
+  name: '[G] 🇯🇵 日本 20'
   network: ws
   port: 443
   reality-opts:
@@ -240,9 +248,34 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 20'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
+- client-fingerprint: chrome
+  name: '[H] 🇯🇵 日本 21'
+  network: ws
+  port: '443'
+  server: 104.18.32.1
+  servername: vless.kingdudu.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  ws-opts:
+    headers:
+      Host: vless.kingdudu.top
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/52.0.2743.116 Safari/537.36
+    path: /vless-cf-ws
+  xudp: true
+- name: '[H] 🇯🇵 日本 22'
+  password: J5rM2xL9
+  port: '42000'
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- name: '[H] 🇯🇵 日本 23'
+  password: EGJDy5Kg
+  port: '42000'
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA

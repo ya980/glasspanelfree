@@ -29,9 +29,16 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
+- name: '[D] SE 05'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: pl.alderfield.apruxdomain.xyz
+  sni: pl.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 05'
+  name: '[D] SE 06'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: se-reserv.alderfield.apruxdomain.xyz
@@ -39,40 +46,31 @@ proxies:
   sni: se-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: '[D] SE 06'
+- name: '[D] SE 07'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: dc1.evilnet.lat
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '[D] SE 08'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: 50.7.38.243
+  skip-cert-verify: false
+  sni: promo.betust.net
+  tls: false
+  type: hysteria2
+- name: '[D] SE 09'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- fingerprint: chrome
-  name: '[D] SE 07'
-  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  port: 443
-  server: 5.35.89.180
-  sni: 5-35-89-180.sslip.io
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cc7ad600b3af
-  name: '[H] SE 08'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
-    short-id: '!!str 95f0026670f74aee'
-  server: 136.148.213.89
-  servername: 0ec80ag.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 09'
+  name: '[I] SE 10'
   network: tcp
   port: 443
   reality-opts:

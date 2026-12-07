@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 12'
+  name: '[E] 🇯🇵 日本 08'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -15,7 +15,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 13'
+  name: '[E] 🇯🇵 日本 09'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -29,21 +29,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 14'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 15'
+  name: '[E] 🇯🇵 日本 10'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -53,5 +39,11 @@ proxies:
   uuid: e0856508-d693-450a-a099-455091dc4f25
   ws-opts:
     headers:
-      Host: ''
+      Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
+- cipher: aes-256-gcm
+  name: '[I] 🇯🇵 日本 17'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss

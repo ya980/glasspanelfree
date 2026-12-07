@@ -1,46 +1,9 @@
 proxies:
 - alpn:
   - h2
-  client-fingerprint: chrome
-  name: '[H] 🇷🇺 俄罗斯 01'
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-- client-fingerprint: chrome
-  name: '[H] 🇷🇺 俄罗斯 02'
-  network: xhttp
-  port: '443'
-  server: ru1.meowcat.me
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    path: /3d1dff6cb6b2
-  xudp: true
-- name: '[H] 🇷🇺 俄罗斯 03'
-  password: ''
-  port: '443'
-  server: 135.106.161.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- alpn:
-  - h2
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 04'
+  name: '[I] 🇷🇺 俄罗斯 01'
   port: 8443
   server: nl.alpheratzz.org
   servername: api-v1-6b10251e.vmagnum.win
@@ -51,7 +14,7 @@ proxies:
   - h2
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 05'
+  name: '[I] 🇷🇺 俄罗斯 02'
   port: 8443
   server: 196.240.125.230
   servername: api-v1-6b10251e.vmagnum.win
@@ -59,7 +22,7 @@ proxies:
   type: vless
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 06'
+  name: '[I] 🇷🇺 俄罗斯 03'
   network: tcp
   port: 8443
   reality-opts:
@@ -72,7 +35,7 @@ proxies:
   uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 07'
+  name: '[I] 🇷🇺 俄罗斯 04'
   network: tcp
   port: 443
   reality-opts:

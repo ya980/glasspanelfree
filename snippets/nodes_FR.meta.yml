@@ -10,18 +10,20 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[E] 🇫🇷 法国 02'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: 13.36.234.11
+  server: 84.32.54.215
   skip-cert-verify: true
+  sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- name: '[E] 🇫🇷 法国 03'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- alpn:
+  - h3
+  name: '[E] 🇫🇷 法国 03'
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: 13.36.234.11
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
+  server: 84.32.54.215
+  sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
 - name: '[E] 🇫🇷 法国 04'
@@ -29,7 +31,6 @@ proxies:
   port: 443
   server: 13.36.234.11
   skip-cert-verify: true
-  sni: 13.36.234.11
   tls: false
   type: hysteria2
 - name: '[E] 🇫🇷 法国 05'
@@ -37,12 +38,27 @@ proxies:
   port: 443
   server: 13.36.234.11
   skip-cert-verify: true
+  sni: vpn-fr-001.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 06'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
   sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[E] 🇫🇷 法国 07'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 06'
+  name: '[E] 🇫🇷 法国 08'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -52,7 +68,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 07'
+  name: '[E] 🇫🇷 法国 09'
   network: tcp
   port: '1270'
   server: 23.162.152.127
@@ -62,17 +78,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 08'
-  network: tcp
-  port: '1270'
-  server: 46.105.222.157
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇫🇷 法国 09'
+  name: '[E] 🇫🇷 法国 10'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -82,7 +88,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 10'
+  name: '[E] 🇫🇷 法国 11'
   network: tcp
   port: '1270'
   server: 193.108.117.61
@@ -90,52 +96,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[H] 🇫🇷 法国 11'
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[H] 🇫🇷 法国 12'
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.81
-  servername: crops-video.download
-  skip-cert-verify: false
-  sni: crops-video.download
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] 🇫🇷 法国 13'
-  network: xhttp
-  port: '443'
-  server: 45.67.215.217
-  servername: mama544.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 151c6952-3285-4e29-9c8f-88e4c9b8eb5b
-  xhttp-opts:
-    host: mama544.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: '0'
-      max-connections: '4'
-  xudp: true

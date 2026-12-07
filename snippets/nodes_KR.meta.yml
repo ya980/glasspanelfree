@@ -30,11 +30,11 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 05'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  password: 1beb216e3f60aea9555dae60d219a5ca
   port: 50160
-  server: 152.67.200.82
+  server: 152.69.231.175
   skip-cert-verify: true
-  sni: 152.67.200.82
+  sni: 'off'
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 06'
@@ -42,26 +42,16 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 07'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  password: 9cfc9458e48c028ec03ff86ebc71c744
   port: 50160
-  server: 152.67.200.82
+  server: 150-230-252-217.liao.kdns.fr
   skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 08'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: vk.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 09'
   password: 9cfc9458e48c028ec03ff86ebc71c744
   port: 50160
   server: 150-230-252-217.liao.kdns.fr
@@ -69,15 +59,7 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 10'
-  password: 9cfc9458e48c028ec03ff86ebc71c744
-  port: 50160
-  server: 150-230-252-217.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 150-230-252-217.liao.kdns.fr
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 11'
+- name: '[E] 🇰🇷 韩国 09'
   password: 9cfc9458e48c028ec03ff86ebc71c744
   port: 50160
   server: 150-230-252-217.liao.kdns.fr
@@ -85,14 +67,14 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 12'
+- name: '[E] 🇰🇷 韩国 10'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 13'
+- name: '[E] 🇰🇷 韩国 11'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -100,7 +82,7 @@ proxies:
   sni: 132.226.226.189
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 14'
+- name: '[E] 🇰🇷 韩国 12'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -108,14 +90,14 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 15'
+- name: '[E] 🇰🇷 韩国 13'
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 16'
+- name: '[E] 🇰🇷 韩国 14'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -123,7 +105,7 @@ proxies:
   sni: 152.70.237.123
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 17'
+- name: '[E] 🇰🇷 韩国 15'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -131,7 +113,7 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 18'
+- name: '[E] 🇰🇷 韩国 16'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -139,7 +121,7 @@ proxies:
   sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
   tls: false
   type: hysteria2
-- name: '[E] 🇰🇷 韩国 19'
+- name: '[E] 🇰🇷 韩国 17'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -147,29 +129,44 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 20'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: '!!str eae565feb749662c'
-  server: se1.kr.fastline0927.com
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 18'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: ''
   tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 19'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: ''
+    path: ''
+- client-fingerprint: firefox
+  name: '[H] 🇰🇷 韩国 20'
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: '!!str c78cf8492031bfb0'
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
   type: vless
   udp: true
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: '[F] 🇰🇷 韩国 21'
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7

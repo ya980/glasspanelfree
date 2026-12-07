@@ -55,41 +55,24 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: cc7ad600b3af
   name: '[H] SE 08'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] SE 09'
-  network: ws
+  network: grpc
   port: '443'
-  server: 177.3.209.36
-  servername: se3.mmgse.dynv6.net
+  reality-opts:
+    public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
+    short-id: '!!str 95f0026670f74aee'
+  server: 136.148.213.89
+  servername: 0ec80ag.se-p1.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  ws-opts:
-    headers:
-      Host: se3.mmgse.dynv6.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.84 Safari/537.36
-    path: /ws-direct-se3
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
   xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 10'
+  name: '[I] SE 09'
   network: tcp
   port: 443
   reality-opts:

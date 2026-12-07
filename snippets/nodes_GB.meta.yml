@@ -18,63 +18,33 @@ proxies:
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.146
-  skip-cert-verify: true
-  sni: 'off'
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 04'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.146
-  sni: mother-earth.fyi
+  server: 128.254.186.163
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 05'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.213
   skip-cert-verify: true
-  sni: 'off'
+  sni: 128.254.186.213
   tls: false
   type: hysteria2
 - name: '[E] 🇬🇧 英国 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.190
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 07'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.57
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 08'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.80
+  server: 128.254.186.82
   skip-cert-verify: true
   sni: uk-tube-01.stre4m.net
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 09'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 10'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- name: '[E] 🇬🇧 英国 11'
+- name: '[E] 🇬🇧 英国 07'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
@@ -82,14 +52,25 @@ proxies:
   sni: 128.254.186.82
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 12'
+- name: '[E] 🇬🇧 英国 08'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇬🇧 英国 09'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
   skip-cert-verify: true
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[E] 🇬🇧 英国 13'
+- name: '[E] 🇬🇧 英国 10'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -99,7 +80,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇬🇧 英国 14'
+  name: '[E] 🇬🇧 英国 11'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -107,43 +88,51 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇬🇧 英国 15'
-  network: tcp
-  port: '1270'
-  server: 142.202.51.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '[H] 🇬🇧 英国 16'
-  password: 5GLNLmNZFM
-  port: '2095'
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
+- name: '[F] 🇬🇧 英国 12'
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: gb002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- name: '[H] 🇬🇧 英国 17'
-  password: ''
-  port: '443'
+- name: '[F] 🇬🇧 英国 13'
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: gb011.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: '[H] 🇬🇧 英国 14'
+  port: 443
   server: 37.120.233.18
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- name: '[H] 🇬🇧 英国 18'
+- name: '[H] 🇬🇧 英国 15'
+  port: 443
+  server: 212.102.63.61
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[H] 🇬🇧 英国 16'
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇬🇧 英国 17'
   password: ''
   port: '443'
-  server: 212.102.63.61
+  server: 84.17.50.193
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
 - flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 19'
+  name: '[I] 🇬🇧 英国 18'
   network: tcp
   port: 443
   reality-opts:

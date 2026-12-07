@@ -1,7 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 07'
+  name: '[E] 🇸🇬 新加坡 08'
+  network: tcp
+  port: '10086'
+  server: 195.133.135.238
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 09'
   network: tcp
   port: '1270'
   server: 149.88.107.51
@@ -11,7 +21,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 08'
+  name: '[E] 🇸🇬 新加坡 10'
   network: tcp
   port: '18000'
   server: 149.88.23.202
@@ -21,7 +31,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 09'
+  name: '[E] 🇸🇬 新加坡 11'
   network: tcp
   port: '18000'
   server: 149.88.23.207
@@ -31,7 +41,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 10'
+  name: '[E] 🇸🇬 新加坡 12'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -45,7 +55,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 11'
+  name: '[E] 🇸🇬 新加坡 13'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -59,7 +69,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 12'
+  name: '[E] 🇸🇬 新加坡 14'
   network: raw
   port: '18000'
   server: 149.88.23.207
@@ -69,7 +79,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 13'
+  name: '[E] 🇸🇬 新加坡 15'
   network: raw
   port: '18000'
   server: 149.88.23.202
@@ -79,7 +89,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 14'
+  name: '[E] 🇸🇬 新加坡 16'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -93,7 +103,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 15'
+  name: '[E] 🇸🇬 新加坡 17'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -107,7 +117,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 16'
+  name: '[E] 🇸🇬 新加坡 18'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -118,34 +128,6 @@ proxies:
   ws-opts:
     headers:
       Host: matrix.phonicsindia.mobi
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 17'
-  network: ws
-  port: '8443'
-  server: 141.193.213.20
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇸🇬 新加坡 18'
-  network: ws
-  port: '8443'
-  server: 141.193.213.20
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: ''
     path: /
 - alterId: 0
   cipher: auto
@@ -160,7 +142,7 @@ proxies:
   ws-opts:
     headers:
       Host: matrix.phonicsindia.mobi
-    path: ''
+    path: /
 - alterId: 0
   cipher: auto
   name: '[E] 🇸🇬 新加坡 20'
@@ -174,10 +156,38 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: ''
+    path: /
 - alterId: 0
   cipher: auto
   name: '[E] 🇸🇬 新加坡 21'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 22'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: ''
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇸🇬 新加坡 23'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -191,7 +201,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[E] 🇸🇬 新加坡 22'
+  name: '[E] 🇸🇬 新加坡 24'
   network: ws
   port: '8443'
   server: news.zoom.us

@@ -1,51 +1,15 @@
 proxies:
-- name: '[E] 🇩🇪 德国 01'
-  password: e535b1c0-d33f-4238-b408-36b343d0fe9d
-  port: 5441
-  server: 135.126.41.75
-  sni: se.stopurban.ru
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇩🇪 德国 02'
-  password: e535b1c0-d33f-4238-b408-36b343d0fe9d
-  port: 5441
-  server: 135.126.41.75
-  sni: se.stopurban.ru
+  fingerprint: randomized
+  name: '[E] 🇩🇪 德国 01'
+  password: df8f4fdc-995f-4415-a005-b7e988e271c6
+  port: 443
+  server: 31.77.18.12
+  sni: mega-game-main.duckdns.org
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 03'
-  network: tcp
-  port: '1270'
-  server: 193.108.119.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 04'
-  network: tcp
-  port: '1270'
-  server: 138.199.55.230
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 05'
-  network: tcp
-  port: '1270'
-  server: 62.93.166.184
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[F] 🇩🇪 德国 06'
+- name: '[F] 🇩🇪 德国 02'
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -53,91 +17,135 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 07'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: ger10.starmy.store
-  servername: ger10.starmy.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  xudp: true
-- name: '[H] 🇩🇪 德国 08'
-  password: ''
-  port: '443'
-  server: 63.180.250.201
+- name: '[H] 🇩🇪 德国 04'
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 12'
-  network: tcp
+- name: '[H] 🇩🇪 德国 05'
   port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 06'
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 14'
+  network: tcp
+  port: '39001'
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: '!!str 8e80a263986b5eac'
-  server: db66aft.ch1.h1clayd.click
-  servername: db66aft.ch1.h1clayd.click
+    public-key: 3wBQ5oS6QqWG_MJ3uDxJGUuHOSSKyLd3cLCFnVr5jx0
+    short-id: '!!str 8bdca155'
+  server: 37.114.46.218
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 953e54bf-45a9-416c-9496-ae0e352ccac6
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇩🇪 德国 15'
+  network: tcp
+  port: '2425'
+  reality-opts:
+    public-key: MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o
+    short-id: '!!str 9b60d3'
+  server: areal1.greewebservices.ir
+  servername: play.googleapis.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 805176fb-9aef-4dd9-88de-ffa8d66d7b83
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: '[H] 🇩🇪 德国 16'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: Qt68JsmV5VpQWVVkzNVXb5PgcaEFqYJyiSRLAbuASG0
+    short-id: '!!str e95d9a548e7fd7a2'
+  server: 136.148.208.116
+  servername: 2bddc3t.de31.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: 618f55cd-951d-411e-aa0f-ef8adc64930b
+  xudp: true
+- name: '[H] 🇩🇪 德国 17'
+  password: 'null'
+  port: '443'
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  name: '[I] 🇩🇪 德国 18'
+  network: ws
+  port: 443
+  server: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  tls: true
+  type: vless
+  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
+  ws-opts:
+    path: '%2Fvless'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[I] 🇩🇪 德国 19'
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: '!!str 3cbc3d737fb9c4af'
+  server: durov.sky-vault.top
+  servername: durov.sky-vault.top
   tls: false
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  ws-opts:
-    headers:
-      Host: db66aft.ch1.h1clayd.click
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 13'
+  name: '[I] 🇩🇪 德国 20'
   network: tcp
   port: 443
   reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: '!!str 7a0120ca0e48b68d'
-  server: 212.17.225.65
-  servername: ger10.starmy.store
+    public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
+    short-id: '!!str 9f1abc4b96082001'
+  server: 153.56.231.249
+  servername: 3dbd67t.pl11.hopnode.icu
   tls: false
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 14'
+  flow: xtls-rprx-vision
+  name: '[I] 🇩🇪 德国 21'
   network: tcp
   port: 443
   reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: '!!str 2e09998233273745'
-  server: a7dc6bg.pl2.safetunn.shop
-  servername: a7dc6bg.pl2.safetunn.shop
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: '!!str db04ce8bdb8900f1'
+  server: 185.134.203.106
+  servername: 1.3.3.7
   tls: false
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 15'
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  ws-opts:
+    headers:
+      Host: 1.3.3.7
+- name: '[I] 🇩🇪 德国 22'
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: '!!str e28362d4f89cc20d'
-  server: e60764t.pl2.safetunn.shop
-  servername: e60764t.pl2.safetunn.shop
-  tls: false
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- client-fingerprint: firefox
-  name: '[I] 🇩🇪 德国 16'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
-    short-id: '!!str 46ec3354b646c793'
-  server: 666c5ax.pl2.safetunn.shop
-  servername: 666c5ax.pl2.safetunn.shop
-  tls: false
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan

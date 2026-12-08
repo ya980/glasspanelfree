@@ -1,47 +1,80 @@
 proxies:
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 01'
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v1-6b10251e.vmagnum.win
+- client-fingerprint: chrome
+  name: '[H] 🇷🇺 俄罗斯 01'
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
   tls: true
   type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 02'
-  port: 8443
-  server: 196.240.125.230
-  servername: api-v1-6b10251e.vmagnum.win
-  tls: true
-  type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 03'
-  network: tcp
-  port: 8443
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+  name: '[H] 🇷🇺 俄罗斯 02'
+  network: grpc
+  port: '443'
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: '!!str 11fabcaec9235f38'
-  server: 95.81.123.150
-  servername: make-academy.ru
-  tls: false
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: '!!str 36042356472229fd'
+  server: 3ac64dg.msk5.hopnode.icu
+  servername: 3ac64dg.msk5.hopnode.icu
+  tls: true
   type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇷🇺 俄罗斯 03'
+  network: xhttp
+  port: '443'
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+- name: '[H] 🇷🇺 俄罗斯 04'
+  port: 443
+  server: 82.147.71.46
+  skip-cert-verify: true
+  tls: true
+  type: http
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 04'
+  name: '[I] 🇷🇺 俄罗斯 05'
   network: tcp
   port: 443
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
+    public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
+    short-id: '!!str 02'
+  server: 155.212.190.83
+  servername: amd.com
   tls: false
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: 88888888-8888-8888-8888-888888888888
+- client-fingerprint: chrome
+  name: '[I] 🇷🇺 俄罗斯 06'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '!!str 0b7a02ad3ef5b4e3'
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: false
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64

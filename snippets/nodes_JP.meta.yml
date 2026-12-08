@@ -1,105 +1,6 @@
 proxies:
-- name: '[E] 🇯🇵 日本 01'
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 02'
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 03'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 04'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: 8.211.175.236
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 05'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇯🇵 日本 06'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: 'off'
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇯🇵 日本 07'
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 08'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 09'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: ''
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 10'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 11'
+  name: '[F] 🇯🇵 日本 01'
   network: ws
   port: 443
   reality-opts:
@@ -119,7 +20,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 12'
+  name: '[F] 🇯🇵 日本 02'
   network: ws
   port: 443
   reality-opts:
@@ -139,7 +40,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 13'
+  name: '[F] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -159,8 +60,25 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 04'
+  network: ws
+  port: 443
+  server: 52.197.247.0
+  servername: senflarelink-node-4ov84o.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 14'
+  name: '[G] 🇯🇵 日本 05'
   network: ws
   port: 443
   reality-opts:
@@ -177,7 +95,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 15'
+  name: '[G] 🇯🇵 日本 06'
   network: ws
   port: 443
   reality-opts:
@@ -194,7 +112,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 16'
+  name: '[G] 🇯🇵 日本 07'
   network: ws
   port: 443
   reality-opts:
@@ -209,9 +127,44 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 17'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇯🇵 日本 08'
+  network: ws
+  port: 443
+  server: 52.197.247.0
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: '%2F'
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: '[H] 🇯🇵 日本 09'
+  port: 24519
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+- alterId: 0
+  cipher: auto
+  name: '[I] 🇯🇵 日本 10'
+  network: ws
+  port: '443'
+  server: 204.12.225.226
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws

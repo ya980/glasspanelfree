@@ -1,107 +1,32 @@
 proxies:
-- name: '[E] 🇰🇷 韩国 01'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 02'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 03'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 152.69.231.175
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 04'
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 'off'
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 05'
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 06'
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 07'
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 08'
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 152.70.237.123
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 09'
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
-  tls: false
-  type: hysteria2
-- name: '[E] 🇰🇷 韩国 10'
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 'off'
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇰🇷 韩国 11'
-  network: ws
-  port: '23620'
-  server: 161.118.136.62
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[H] 🇰🇷 韩国 12'
-  network: tcp
-  port: '20105'
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: '!!str c6c33208'
-  server: rwrs76xye.zf-node.552213.xyz
-  servername: makona.is
+  name: '[F] 🇰🇷 韩国 01'
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  xudp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇰🇷 韩国 02'
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: '%2F'

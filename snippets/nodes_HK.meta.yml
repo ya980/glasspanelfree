@@ -22,11 +22,44 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: '[F] 🇭🇰 香港 03'
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: hk002.fjolskylduoryggisverndar.com
+- client-fingerprint: chrome
+  name: '[F] 🇭🇰 香港 03'
+  network: ws
+  port: 1891
+  server: 216.236.51.62
+  servername: senflarelink-node-ze0qm5.pages.dev
   skip-cert-verify: true
-  sni: hk002.fjolskylduoryggisverndar.com
-  type: anytls
+  tfo: false
+  tls: true
+  type: vless
   udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇭🇰 香港 04'
+  network: ws
+  port: 1891
+  server: 216.236.51.62
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '[H] 🇭🇰 香港 05'
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls

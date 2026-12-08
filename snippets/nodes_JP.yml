@@ -1,49 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[E] 🇯🇵 日本 08'
+  name: '[I] 🇯🇵 日本 10'
   network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
+  port: '443'
+  server: 204.12.225.226
+  servername: avgobeat.org
+  tls: true
   type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 09'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: ''
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 10'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 17'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
+      Host: avgobeat.org
+    path: /linkvws

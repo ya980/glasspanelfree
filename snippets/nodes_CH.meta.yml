@@ -19,52 +19,17 @@ proxies:
   sni: mahan.drag0n.ir
   tls: false
   type: hysteria2
-- name: '[E] CH 03'
-  password: gf1:gfhysteria2024
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] CH 04'
-  password: gf1:gfhysteria2024
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[E] CH 05'
-  password: gf1:gfhysteria2024
+  fingerprint: randomized
+  name: '[E] CH 03'
+  password: df8f4fdc-995f-4415-a005-b7e988e271c6
   port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
+  server: 179.255.191.126
+  sni: shw-conn.duckdns.org
   tls: false
   type: hysteria2
-- name: '[E] CH 06'
-  password: gf1
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: 185.156.44.99
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] CH 07'
-  network: tcp
-  port: '1270'
-  server: 186.190.215.4
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '[I] CH 08'
+- name: '[I] CH 04'
   network: ws
   port: 443
   server: 194.147.173.117

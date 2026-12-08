@@ -1,1 +1,35 @@
-proxies: []
+proxies:
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[E] EE 01'
+  password: ffd1e61f-f959-4507-89f0-4efd7568de8c
+  port: 443
+  server: 94.183.170.100
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2
+- client-fingerprint: firefox
+  name: '[I] EE 02'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: '!!str 755b0495328ac861'
+  server: c3c488t.de27.hopnode.icu
+  servername: c3c488t.de27.hopnode.icu
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  name: '[I] EE 03'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '!!str 1463e3da6fb051f8'
+  server: 95e489t.pl17.hopnode.icu
+  servername: 95e489t.pl17.hopnode.icu
+  tls: false
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b

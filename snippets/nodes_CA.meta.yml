@@ -2,13 +2,27 @@ proxies:
 - name: '[E] 🇨🇦 加拿大 01'
   password: 8f25ca56-090e-4a74-b7cd-89222a0bdfb0
   port: 443
+  server: 141.98.164.171
+  sni: media.embrofree.org
+  tls: false
+  type: hysteria2
+- name: '[E] 🇨🇦 加拿大 02'
+  password: 8f25ca56-090e-4a74-b7cd-89222a0bdfb0
+  port: 443
   server: 141.98.164.131
+  sni: media.embrofree.org
+  tls: false
+  type: hysteria2
+- name: '[E] 🇨🇦 加拿大 03'
+  password: 8f25ca56-090e-4a74-b7cd-89222a0bdfb0
+  port: 443
+  server: 141.98.164.138
   sni: media.embrofree.org
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 02'
+  name: '[E] 🇨🇦 加拿大 04'
   network: ws
   port: '443'
   server: 158.51.123.34
@@ -22,7 +36,21 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 03'
+  name: '[E] 🇨🇦 加拿大 05'
+  network: ws
+  port: '443'
+  server: avgobeat.org
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇨🇦 加拿大 06'
   network: ws
   port: '443'
   server: avgobeat.org
@@ -36,15 +64,15 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 04'
+  name: '[E] 🇨🇦 加拿大 07'
   network: ws
   port: '443'
-  server: avgobeat.org
-  servername: ''
+  server: 192.9.250.241
+  servername: avgobeat.org
   tls: true
   type: vmess
   uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: avgobeat.org
+      Host: ''
     path: /linkvws

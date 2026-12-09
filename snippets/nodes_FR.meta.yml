@@ -9,42 +9,9 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- name: '[E] 🇫🇷 法国 02'
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  port: 443
-  server: 201.58.184.209
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 03'
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  port: 443
-  server: 201.58.184.209
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[E] 🇫🇷 法国 04'
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  port: 443
-  server: 201.58.184.209
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇫🇷 法国 05'
-  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
-  port: 443
-  server: 201.58.184.209
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 06'
+  name: '[E] 🇫🇷 法国 02'
   network: ws
   port: '443'
   server: 216.106.187.137
@@ -58,21 +25,7 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇫🇷 法国 07'
-  network: ws
-  port: '7777'
-  server: 62.60.217.179
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  ws-opts:
-    headers:
-      Host: ''
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇫🇷 法国 08'
+  name: '[E] 🇫🇷 法国 03'
   network: ws
   port: '443'
   server: 216.106.187.137
@@ -84,14 +37,35 @@ proxies:
     headers:
       Host: ''
     path: /linkvws
-- name: '[I] 🇫🇷 法国 09'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: '!!str 81aa48dc17a132ee'
-  server: 196.242.3.9
-  servername: c12d96t.es7.h1clayd.click
-  tls: false
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇫🇷 法国 04'
+  network: xhttp
+  port: '443'
+  server: 78.17.109.174
+  servername: newmama.baklajann.ru
+  tls: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+  xhttp-opts:
+    host: newmama.baklajann.ru
+    mode: auto
+    path: /
+  xudp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: '[H] 🇫🇷 法国 05'
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: '!!str 5bdc33e6167b1475'
+  server: 196.196.149.4
+  servername: ec5a2bg.es2.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  xudp: true

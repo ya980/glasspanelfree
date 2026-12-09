@@ -7,10 +7,10 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 02'
-  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
-  port: 443
-  server: 48.102.229.114
-  sni: der.substituteme.space
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  sni: 91.211.27.231
   tls: false
   type: hysteria2
 - name: '[D] SE 03'
@@ -54,13 +54,20 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 08'
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  port: 443
+  server: 48.102.130.17
+  sni: de2.substituteme.space
+  tls: false
+  type: hysteria2
+- name: '[D] SE 09'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 09'
+- name: '[D] SE 10'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
@@ -68,3 +75,53 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: api.v1.StreamService
+  name: '[H] SE 11'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+    short-id: '!!str d1a124bd123d6fd6'
+  server: 88.216.130.52
+  servername: cloud.on3ok.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+  name: '[H] SE 12'
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: '!!str 1ffa7edc68cbee82'
+  server: 88.216.130.35
+  servername: store.shiftsforge.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
+  xudp: true
+- client-fingerprint: chrome
+  name: '[H] SE 13'
+  network: ws
+  port: '2087'
+  server: cdn2.misagh.my.id
+  servername: cdn2.misagh.my.id
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0da4d54c-89b4-4566-b564-dcf5e5d60777
+  ws-opts:
+    headers:
+      Host: cdn2.misagh.my.id
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /ws
+  xudp: true

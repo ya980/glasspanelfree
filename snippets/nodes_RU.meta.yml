@@ -1,44 +1,13 @@
 proxies:
-- name: '[D] 🇷🇺 俄罗斯 01'
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  port: 25443
-  server: hy2.u-xo.ru
-  sni: hy2.u-xo.ru
+- client-fingerprint: chrome
+  name: '[I] 🇷🇺 俄罗斯 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: '!!str 0b7a02ad3ef5b4e3'
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
   tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] 🇷🇺 俄罗斯 02'
-  network: xhttp
-  port: '443'
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
   type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: '[H] 🇷🇺 俄罗斯 03'
-  network: ws
-  port: '443'
-  server: 178.170.197.156
-  servername: spetsmashlo.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 286f916f-684b-4308-8550-7f53634b6e53
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/65.0.3325.181 Safari/537.36
-    path: /media/stream/App9iDhytmdg
-  xudp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64

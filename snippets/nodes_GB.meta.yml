@@ -1,14 +1,7 @@
 proxies:
-- name: '[H] 🇬🇧 英国 01'
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 02'
+  name: '[I] 🇬🇧 英国 01'
   network: tcp
   port: 8443
   reality-opts:
@@ -21,7 +14,7 @@ proxies:
   uuid: 655be710-3419-4bd8-8e74-27636bb9f041
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 03'
+  name: '[I] 🇬🇧 英国 02'
   network: tcp
   port: 8443
   reality-opts:
@@ -34,7 +27,7 @@ proxies:
   uuid: 57f04d25-ae16-465d-ae51-317eef24f89d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 04'
+  name: '[I] 🇬🇧 英国 03'
   network: tcp
   port: 8443
   reality-opts:

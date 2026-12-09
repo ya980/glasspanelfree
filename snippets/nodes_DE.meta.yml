@@ -1,5 +1,14 @@
 proxies:
-- name: '[F] 🇩🇪 德国 01'
+- name: '[D] 🇩🇪 德国 01'
+  obfs: salamander
+  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+  port: 8444
+  server: 82.27.2.201
+  sni: n-eu-oidh.amberfieldtech.com
+  tls: false
+  type: hysteria2
+- name: '[F] 🇩🇪 德国 02'
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -7,56 +16,8 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 02'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: '!!str 10e6b484e4ec'
-  server: leviko-de2021.shopingggg.ir
-  servername: www.github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: '[H] 🇩🇪 德国 03'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: '!!str 54a479e84023e8c0'
-  server: 89.150.40.253
-  servername: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  sni: c2a3fcg.de27.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 90732bd0dee6
-  name: '[H] 🇩🇪 德国 04'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: FOELi4JGyapB-VdrqkHfuhTBVK6sU_zprtlebSy2klo
-    short-id: '!!str 6b8523f2adffa1ee'
-  server: 91fa65g.de-p1.hopnode.icu
-  servername: 91fa65g.de-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  xudp: true
 - flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 07'
+  name: '[I] 🇩🇪 德国 05'
   network: tcp
   port: 443
   reality-opts:
@@ -68,7 +29,7 @@ proxies:
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - client-fingerprint: chrome
-  name: '[I] 🇩🇪 德国 08'
+  name: '[I] 🇩🇪 德国 06'
   network: tcp
   port: 3393
   reality-opts:

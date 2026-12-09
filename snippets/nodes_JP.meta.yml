@@ -147,3 +147,17 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: '[H] 🇯🇵 日本 09'
+  network: tcp
+  port: 54321
+  reality-opts:
+    public-key: lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs
+    short-id: '!!str 28b45d31'
+  server: aws-hk.nekocloud.pw
+  servername: download-porter.hoyoverse.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc

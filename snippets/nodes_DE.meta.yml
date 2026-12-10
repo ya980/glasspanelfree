@@ -1,21 +1,17 @@
 proxies:
-- name: '[D] 🇩🇪 德国 01'
-  obfs: salamander
-  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
-  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
-  port: 8444
-  server: 82.27.2.201
-  sni: n-eu-oidh.amberfieldtech.com
-  tls: false
-  type: hysteria2
-- name: '[F] 🇩🇪 德国 02'
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: '[H] 🇩🇪 德国 01'
   port: 443
-  server: de004.fjolskylduoryggisverndar.com
+  server: 172.64.68.89
   skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
+  tls: true
+  type: http
+- name: '[I] 🇩🇪 德国 02'
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
 - flow: xtls-rprx-vision
   name: '[I] 🇩🇪 德国 05'
   network: tcp
@@ -28,15 +24,16 @@ proxies:
   tls: false
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: '[I] 🇩🇪 德国 06'
   network: tcp
-  port: 3393
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: '!!str 9791feaccc1ca4d8'
-  server: 4263735de24626gem.garluma.ir
-  servername: www.hetzner.com
-  tls: false
+  port: 443
+  server: 24c-48cf-8-de-d.vitaminp.ir
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  tls: true
   type: vless
-  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464

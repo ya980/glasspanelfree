@@ -1,5 +1,5 @@
 proxies:
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   name: '[I] 🇷🇺 俄罗斯 01'
   network: tcp
   port: 443
@@ -11,3 +11,12 @@ proxies:
   tls: false
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[I] 🇷🇺 俄罗斯 02'
+  port: 8443
+  server: nl.alpheratzz.org
+  servername: api-v2-6b128932.vmagnum.win
+  tls: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25

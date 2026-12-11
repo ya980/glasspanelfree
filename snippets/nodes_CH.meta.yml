@@ -1,5 +1,29 @@
 proxies:
-- name: '[I] CH 01'
+- client-fingerprint: firefox
+  name: '[H] CH 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '!!str 8e80a263986b5eac'
+  server: 153.56.229.45
+  servername: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: '[H] CH 02'
+  password: ''
+  port: 9443
+  server: 149.88.27.33
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[I] CH 03'
   network: ws
   port: 443
   server: 194.147.173.117

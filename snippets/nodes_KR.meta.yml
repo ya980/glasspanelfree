@@ -1,5 +1,23 @@
 proxies:
-- name: '[D] 🇰🇷 韩国 01'
+- name: '[B] 🇰🇷 韩国 01'
+  network: ws
+  port: 8880
+  server: 108.162.196.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime59.workers.dev
+- name: '[B] 🇰🇷 韩国 02'
+  network: ws
+  port: 8880
+  server: 72.167.230.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime51.workers.dev
+- name: '[D] 🇰🇷 韩国 03'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 54.180.202.251
@@ -9,17 +27,17 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 02'
+  name: '[F] 🇰🇷 韩国 04'
   network: tcp
   port: 443
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.46
+  server: 107.149.126.52
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75

@@ -1,6 +1,24 @@
 proxies:
+- name: '[B] 🇷🇺 俄罗斯 01'
+  network: ws
+  port: 8880
+  server: 45.67.215.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime48.workers.dev
+    path: /
+- auth: 41edb44c8e
+  name: '[H] 🇷🇺 俄罗斯 02'
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  type: hysteria2
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 01'
+  name: '[I] 🇷🇺 俄罗斯 03'
   network: tcp
   port: 443
   reality-opts:
@@ -12,11 +30,17 @@ proxies:
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 02'
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v2-6b128932.vmagnum.win
-  tls: true
+  name: '[I] 🇷🇺 俄罗斯 04'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '!!str 1463e3da6fb051f8'
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
+  tls: false
   type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    headers:
+      Host: 95e489t.pl17.hopnode.icu

@@ -1,20 +1,10 @@
 proxies:
-- name: '[B] EE 01'
-  network: ws
-  port: 8880
-  server: 45.80.110.50
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
-    path: /?ed=2560
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: '[H] EE 02'
+  name: '[H] EE 01'
   network: grpc
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   port: '443'
@@ -25,7 +15,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] EE 03'
+  name: '[I] EE 02'
   network: tcp
   port: 443
   reality-opts:

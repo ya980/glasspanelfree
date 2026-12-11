@@ -1,23 +1,5 @@
 proxies:
-- name: '[B] 🇰🇷 韩国 01'
-  network: ws
-  port: 8880
-  server: 108.162.196.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-- name: '[B] 🇰🇷 韩国 02'
-  network: ws
-  port: 8880
-  server: 72.167.230.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
-- name: '[D] 🇰🇷 韩国 03'
+- name: '[D] 🇰🇷 韩国 01'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 54.180.202.251
@@ -27,7 +9,7 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 04'
+  name: '[F] 🇰🇷 韩国 02'
   network: tcp
   port: 443
   reality-opts:

@@ -3,41 +3,17 @@ proxies:
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
-  skip-cert-verify: false
-  tls: false
-  type: hysteria2
-- name: '[D] SE 02'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[D] SE 02'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: pl.alderfield.apruxdomain.xyz
-  sni: pl.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[D] SE 05'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[D] SE 06'
+- name: '[D] SE 03'
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
@@ -45,21 +21,35 @@ proxies:
   sni: buch-3.turbo-tunnel.com
   tls: false
   type: hysteria2
-- name: '[D] SE 07'
+- name: '[D] SE 04'
+  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
+  port: 443
+  server: 31.76.21.209
+  sni: pine60.gazette.help
+  tls: false
+  type: hysteria2
+- name: '[D] SE 05'
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   port: 443
   server: 48.102.130.17
   sni: de2.substituteme.space
   tls: false
   type: hysteria2
-- name: '[D] SE 08'
+- name: '[D] SE 06'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 217.60.94.247
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '[D] SE 07'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 09'
+- name: '[D] SE 08'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
@@ -69,7 +59,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 10'
+  name: '[D] SE 09'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -79,7 +69,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 11'
+  name: '[H] SE 10'
   network: tcp
   port: '443'
   reality-opts:

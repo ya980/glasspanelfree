@@ -1,10 +1,20 @@
 proxies:
+- name: '[B] EE 01'
+  network: ws
+  port: 8880
+  server: 45.80.110.50
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime51.workers.dev
+    path: /?ed=2560
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: '[H] EE 01'
+  name: '[H] EE 02'
   network: grpc
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   port: '443'
@@ -15,14 +25,14 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] EE 02'
+  name: '[I] EE 03'
   network: tcp
   port: 443
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: '!!str a712c20c9ae9fc24'
-  server: 212.2.36.103
-  servername: e9cc2et.se-p1.hopnode.icu
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: '!!str 35743ad235e9b7aa'
+  server: 6eceedt.tr2.safetunn.shop
+  servername: 6eceedt.tr2.safetunn.shop
   tls: false
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989

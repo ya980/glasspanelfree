@@ -1,15 +1,5 @@
 proxies:
-- name: '[B] 🇷🇺 俄罗斯 01'
-  network: ws
-  port: 8880
-  server: 45.67.215.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime48.workers.dev
-    path: /
-- name: '[D] 🇷🇺 俄罗斯 02'
+- name: '[D] 🇷🇺 俄罗斯 01'
   password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
   server: 188.225.38.181
@@ -18,7 +8,7 @@ proxies:
   tls: false
   type: hysteria2
 - auth: 41edb44c8e
-  name: '[H] 🇷🇺 俄罗斯 03'
+  name: '[H] 🇷🇺 俄罗斯 02'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -26,7 +16,7 @@ proxies:
   sni: srv-17e124.21freedom.net
   type: hysteria2
 - client-fingerprint: chrome
-  name: '[I] 🇷🇺 俄罗斯 04'
+  name: '[I] 🇷🇺 俄罗斯 03'
   network: tcp
   port: 443
   reality-opts:
@@ -42,7 +32,7 @@ proxies:
       Host: 95e489t.pl17.hopnode.icu
 - alpn:
   - http/1.1
-  name: '[I] 🇷🇺 俄罗斯 05'
+  name: '[I] 🇷🇺 俄罗斯 04'
   network: ws
   port: 2053
   server: 46.243.234.230
@@ -55,7 +45,7 @@ proxies:
       Host: burstwe.net
     path: '%2Fapi%2Fv2%2Fevents'
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 06'
+  name: '[I] 🇷🇺 俄罗斯 05'
   network: tcp
   port: 443
   reality-opts:
@@ -68,7 +58,7 @@ proxies:
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 07'
+  name: '[I] 🇷🇺 俄罗斯 06'
   network: tcp
   port: 443
   reality-opts:
@@ -80,7 +70,7 @@ proxies:
   type: vless
   uuid: 5c44c7a4-327d-45d3-8dc1-d9a1c0da993b
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 08'
+  name: '[I] 🇷🇺 俄罗斯 07'
   network: tcp
   port: 555
   reality-opts:
@@ -93,7 +83,7 @@ proxies:
   uuid: 688af678-b53f-4759-ac5f-d97b2371527d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 09'
+  name: '[I] 🇷🇺 俄罗斯 08'
   network: tcp
   port: 443
   reality-opts:
@@ -105,7 +95,7 @@ proxies:
   uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 10'
+  name: '[I] 🇷🇺 俄罗斯 09'
   network: tcp
   port: 443
   reality-opts:
@@ -117,7 +107,7 @@ proxies:
   type: vless
   uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 11'
+  name: '[I] 🇷🇺 俄罗斯 10'
   network: tcp
   port: 443
   reality-opts:
@@ -129,7 +119,7 @@ proxies:
   type: vless
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 12'
+  name: '[I] 🇷🇺 俄罗斯 11'
   network: tcp
   port: 443
   reality-opts:

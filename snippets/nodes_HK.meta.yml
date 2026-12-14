@@ -1,6 +1,34 @@
 proxies:
+- name: '[E] 🇭🇰 香港 01'
+  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
+  port: 24249
+  server: 42.200.173.250
+  sni: www.78778m.cn
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 02'
+  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
+  port: 25009
+  server: 42.200.173.250
+  sni: www.78778m.cn
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇭🇰 香港 03'
+  network: ws
+  port: '443'
+  server: exams-behavior-salaries-dance.trycloudflare.com
+  servername: exams-behavior-salaries-dance.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: exams-behavior-salaries-dance.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
-  name: '[F] 🇭🇰 香港 01'
+  name: '[F] 🇭🇰 香港 04'
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -9,7 +37,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '[F] 🇭🇰 香港 02'
+  name: '[F] 🇭🇰 香港 05'
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -19,24 +47,24 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇭🇰 香港 03'
+  name: '[F] 🇭🇰 香港 06'
   network: tcp
   port: 443
   reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.246
+  server: 191.223.39.187
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
 - client-fingerprint: ios
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] 🇭🇰 香港 04'
+  name: '[H] 🇭🇰 香港 07'
   network: tcp
   port: '47396'
   reality-opts:

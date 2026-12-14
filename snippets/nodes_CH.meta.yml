@@ -1,15 +1,6 @@
 proxies:
-- name: '[D] CH 01'
-  obfs: salamander
-  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
-  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
-  port: 8444
-  server: 82.27.2.201
-  sni: n-eu-oidh.amberfieldtech.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: firefox
-  name: '[H] CH 02'
+  name: '[H] CH 01'
   network: tcp
   port: 443
   reality-opts:
@@ -21,7 +12,7 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: '[H] CH 03'
+- name: '[H] CH 02'
   password: ''
   port: 9443
   server: 149.88.27.33
@@ -32,7 +23,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: '[I] CH 04'
+- name: '[I] CH 03'
   network: ws
   port: 443
   server: 194.147.173.117

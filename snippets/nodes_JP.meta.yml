@@ -1,10 +1,12 @@
 proxies:
-- name: '[D] 🇯🇵 日本 01'
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
+- alpn:
+  - h3
+  name: '[E] 🇯🇵 日本 01'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
   skip-cert-verify: true
-  sni: 8.209.253.145
+  sni: bing.com
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -68,24 +70,37 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '[F] 🇯🇵 日本 05'
-  network: tcp
+  network: ws
   port: 443
   reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '!!str 8cba9f8699227340'
-  server: 107.148.2.129
-  servername: www.17173.com
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: '!!str 0c0c806b'
+  server: 139.162.91.137
+  servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
-  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- name: '[F] 🇯🇵 日本 06'
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 06'
+  name: '[G] 🇯🇵 日本 07'
   network: ws
   port: 443
   reality-opts:
@@ -102,7 +117,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 07'
+  name: '[G] 🇯🇵 日本 08'
   network: ws
   port: 443
   reality-opts:
@@ -119,7 +134,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 08'
+  name: '[G] 🇯🇵 日本 09'
   network: ws
   port: 443
   reality-opts:
@@ -134,3 +149,26 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇯🇵 日本 10'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: '!!str 0c0c806b'
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- cipher: aes-256-gcm
+  name: '[I] 🇯🇵 日本 11'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss

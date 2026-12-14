@@ -6,3 +6,31 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  name: '[I] 🇬🇧 英国 02'
+  network: xhttp
+  port: 443
+  server: k7.huangshang.hidns.co
+  servername: k7.huangshang.hidns.co
+  tls: true
+  type: vless
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  ws-opts:
+    headers:
+      Host: k7.huangshang.hidns.co
+    path: '%2FkF81GTyEIKl5kCFh9lbczbn'
+- alpn:
+  - h3
+  name: '[I] 🇬🇧 英国 03'
+  network: xhttp
+  port: 443
+  server: hh.1xu.ccwu.cc
+  servername: hh.1xu.ccwu.cc
+  tls: true
+  type: vless
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  ws-opts:
+    headers:
+      Host: hh.1xu.ccwu.cc
+    path: '%2FkF81GTyEIKl5kCFh9lbczbn'

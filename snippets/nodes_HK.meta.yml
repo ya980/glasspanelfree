@@ -1,70 +1,84 @@
 proxies:
 - name: '[E] 🇭🇰 香港 01'
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  port: 24249
-  server: 42.200.173.250
-  sni: www.78778m.cn
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 192.253.229.199
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
   tls: false
   type: hysteria2
 - name: '[E] 🇭🇰 香港 02'
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  port: 25009
-  server: 42.200.173.250
-  sni: www.78778m.cn
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇭🇰 香港 03'
-  network: ws
-  port: '443'
-  server: exams-behavior-salaries-dance.trycloudflare.com
-  servername: exams-behavior-salaries-dance.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: exams-behavior-salaries-dance.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
-  name: '[F] 🇭🇰 香港 04'
+  name: '[F] 🇭🇰 香港 03'
   password: 2902c46c8493
   port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: '[F] 🇭🇰 香港 05'
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
+  server: 56481.df6h451rh.xin
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇭🇰 香港 06'
+- name: '[F] 🇭🇰 香港 04'
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.187
-  servername: www.17173.com
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27120
+  server: f01.fzvip1.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+- alterId: 0
+  cipher: auto
+  name: '[F] 🇭🇰 香港 05'
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[F] 🇭🇰 香港 06'
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇭🇰 香港 07'
+  network: tcp
+  port: '11371'
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇭🇰 香港 08'
+  network: tcp
+  port: '1270'
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: ios
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] 🇭🇰 香港 07'
+  name: '[H] 🇭🇰 香港 09'
   network: tcp
   port: '47396'
   reality-opts:
@@ -77,3 +91,27 @@ proxies:
   udp: true
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
   xudp: true
+- client-fingerprint: firefox
+  name: '[I] 🇭🇰 香港 10'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: '!!str e1fe01eaac657173'
+  server: 55661dt.nl9.hopnode.icu
+  servername: 55661dt.nl9.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- client-fingerprint: firefox
+  name: '[I] 🇭🇰 香港 11'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: '!!str 1fd40b10222db7e5'
+  server: 3642abt.pl4.hopnode.icu
+  servername: 3642abt.pl4.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722

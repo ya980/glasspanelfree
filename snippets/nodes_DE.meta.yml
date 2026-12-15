@@ -1,12 +1,74 @@
 proxies:
-- name: '[H] 🇩🇪 德国 01'
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 01'
+  network: tcp
+  port: '1270'
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 02'
+  network: tcp
+  port: '1270'
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 03'
+  network: tcp
+  port: '1270'
+  server: 62.93.166.184
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[F] 🇩🇪 德国 04'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: '!!str a7eaa85e1caf87f3'
+  server: 78.47.57.251
+  servername: www.asus.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[F] 🇩🇪 德国 05'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: '!!str 158e0d07275f5969'
+  server: 91.98.98.152
+  servername: www.asus.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+- name: '[H] 🇩🇪 德国 06'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 02'
+- name: '[H] 🇩🇪 德国 07'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -14,7 +76,7 @@ proxies:
   type: http
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 03'
+  name: '[I] 🇩🇪 德国 08'
   network: tcp
   port: 443
   reality-opts:

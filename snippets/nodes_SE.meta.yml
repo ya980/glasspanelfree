@@ -38,6 +38,14 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 06'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.58.118.183
+  skip-cert-verify: false
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '[D] SE 07'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -47,14 +55,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 07'
+  name: '[D] SE 08'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[D] SE 08'
+- name: '[D] SE 09'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -65,7 +73,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 09'
+  name: '[H] SE 10'
   network: tcp
   port: '443'
   reality-opts:
@@ -80,7 +88,7 @@ proxies:
   xudp: true
 - client-fingerprint: qq
   flow: xtls-rprx-vision
-  name: '[I] SE 10'
+  name: '[I] SE 11'
   network: tcp
   port: 443
   reality-opts:

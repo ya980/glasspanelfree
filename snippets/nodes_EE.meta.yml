@@ -14,8 +14,24 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
   name: '[I] EE 02'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: '!!str e8295d03424ff37a'
+  server: 79.182.72.1
+  servername: 4d4f0et.ee5.safetunn.shop
+  tls: false
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  ws-opts:
+    headers:
+      Host: 4d4f0et.ee5.safetunn.shop
+    path: '%2F'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[I] EE 03'
   network: tcp
   port: 443
   reality-opts:

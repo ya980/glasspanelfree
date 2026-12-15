@@ -1,7 +1,20 @@
 proxies:
-- alpn:
-  - h3
-  name: '[E] 🇯🇵 日本 01'
+- name: '[E] 🇯🇵 日本 01'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 02'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 03'
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
@@ -9,8 +22,145 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
+- name: '[E] 🇯🇵 日本 04'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%2Cjp
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 05'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 06'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%2Cjp
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇯🇵 日本 07'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 08'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 09'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: bing.com%2Cjp
+  tls: false
+  type: hysteria2
+- name: '[E] 🇯🇵 日本 10'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: off%2Cjp
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🇯🇵 日本 11'
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: bing.com
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 12'
+  network: ws
+  port: '80'
+  server: saas.sin.fan
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  ws-opts:
+    headers:
+      Host: cf5.634193.xyz
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 13'
+  network: ws
+  port: '12356'
+  server: 168.110.21.56
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
+  ws-opts:
+    headers:
+      Host: ''
+    path: /1e13233d-cffb-4674-b691-31e27e9a50b4-vm
+- alterId: 0
+  cipher: none
+  name: '[E] 🇯🇵 日本 14'
+  network: ws
+  port: '8880'
+  server: 161.33.20.255
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: ''
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 15'
+  network: ws
+  port: '8880'
+  server: 161.33.20.255
+  servername: 161.33.20.255
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 16'
+  network: ws
+  port: '8880'
+  server: 161.33.20.255
+  servername: 161.33.20.255
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 02'
+  name: '[F] 🇯🇵 日本 17'
   network: ws
   port: 443
   reality-opts:
@@ -30,7 +180,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 03'
+  name: '[F] 🇯🇵 日本 18'
   network: ws
   port: 443
   reality-opts:
@@ -50,7 +200,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 04'
+  name: '[F] 🇯🇵 日本 19'
   network: ws
   port: 443
   reality-opts:
@@ -70,7 +220,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 05'
+  name: '[F] 🇯🇵 日本 20'
   network: ws
   port: 443
   reality-opts:
@@ -89,18 +239,45 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[F] 🇯🇵 日本 06'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[F] 🇯🇵 日本 21'
   network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27160
-  server: f01.fzvip1.com
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '!!str 8cba9f8699227340'
+  server: 107.148.1.36
+  servername: www.17173.com
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tfo: false
+  tls: false
+  type: vless
   udp: true
+  uuid: d965e537-4647-4861-8e1e-186c8361c78d
+- client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 22'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: '!!str 83fcd6d1'
+  server: 139.162.91.209
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 07'
+  name: '[G] 🇯🇵 日本 23'
   network: ws
   port: 443
   reality-opts:
@@ -117,7 +294,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 08'
+  name: '[G] 🇯🇵 日本 24'
   network: ws
   port: 443
   reality-opts:
@@ -134,7 +311,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 09'
+  name: '[G] 🇯🇵 日本 25'
   network: ws
   port: 443
   reality-opts:
@@ -151,7 +328,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 10'
+  name: '[G] 🇯🇵 日本 26'
   network: ws
   port: 443
   reality-opts:
@@ -166,9 +343,20 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 11'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
-  type: ss
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇯🇵 日本 27'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: '!!str 83fcd6d1'
+  server: 139.162.91.209
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'

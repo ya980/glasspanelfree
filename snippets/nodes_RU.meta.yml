@@ -7,20 +7,8 @@ proxies:
   skip-cert-verify: true
   sni: srv-17e124.21freedom.net
   type: hysteria2
-- client-fingerprint: chrome
-  name: '[I] 🇷🇺 俄罗斯 02'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '!!str 1463e3da6fb051f8'
-  server: 45.92.143.22
-  servername: 95e489t.pl17.hopnode.icu
-  tls: false
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 03'
+  name: '[I] 🇷🇺 俄罗斯 02'
   network: tcp
   port: 443
   reality-opts:
@@ -31,8 +19,8 @@ proxies:
   tls: false
   type: vless
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-- client-fingerprint: chrome
-  name: '[I] 🇷🇺 俄罗斯 04'
+- client-fingerprint: firefox
+  name: '[I] 🇷🇺 俄罗斯 03'
   network: tcp
   port: 443
   reality-opts:
@@ -43,23 +31,25 @@ proxies:
   tls: false
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- alpn:
-  - http/1.1
-  name: '[I] 🇷🇺 俄罗斯 05'
-  network: ws
-  port: 2053
-  server: 46.243.234.230
-  servername: burstwe.net
-  tls: true
+- client-fingerprint: chrome
+  name: '[I] 🇷🇺 俄罗斯 04'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '!!str 1463e3da6fb051f8'
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
+  tls: false
   type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   ws-opts:
     headers:
-      Host: burstwe.net
-    path: '%2Fapi%2Fv2%2Fevents'
+      Host: 95e489t.pl17.hopnode.icu
+    path: '%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 06'
+  name: '[I] 🇷🇺 俄罗斯 05'
   network: tcp
   port: 443
   reality-opts:
@@ -69,16 +59,3 @@ proxies:
   tls: false
   type: vless
   uuid: 88888888-8888-8888-8888-888888888888
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] 🇷🇺 俄罗斯 07'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE
-    short-id: '!!str 0ce2fa2646efd228'
-  server: 37.228.117.66
-  servername: city-notes.ru
-  tls: false
-  type: vless
-  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19

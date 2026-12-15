@@ -1,1 +1,38 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 13'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 14'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: 161.118.136.62
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: 161.118.136.62
+    path: /
+- name: '[F] 🇰🇷 韩国 16'
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true

@@ -1,5 +1,5 @@
 proxies:
-- name: '[D] SE 01'
+- name: '[C] SE 01'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
@@ -7,7 +7,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] SE 02'
+- name: '[C] SE 02'
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -15,14 +15,14 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[C] SE 03'
   password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
   port: 443
   server: 31.76.21.209
   sni: pine60.gazette.help
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[C] SE 04'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -30,29 +30,36 @@ proxies:
   sni: sync.lvregina.top
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
+- name: '[C] SE 05'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 217.60.94.247
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 06'
+- name: '[C] SE 06'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 07'
+- name: '[C] SE 07'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   skip-cert-verify: false
   tls: false
   type: hysteria2
-- name: '[D] SE 08'
+- name: '[C] SE 08'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[C] SE 09'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -60,16 +67,7 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '[D] SE 09'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: '[D] SE 10'
+- name: '[C] SE 10'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -80,7 +78,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 11'
+  name: '[G] SE 11'
   network: tcp
   port: '443'
   reality-opts:
@@ -94,14 +92,14 @@ proxies:
   uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   xudp: true
 - cipher: aes-256-gcm
-  name: '[I] SE 12'
+  name: '[H] SE 12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 45.159.13.9
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 13'
+  name: '[H] SE 13'
   network: tcp
   port: 443
   reality-opts:

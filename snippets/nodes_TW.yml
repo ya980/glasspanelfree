@@ -1,5 +1,28 @@
 proxies:
-- name: '[F] 🇨🇳 台湾 04'
+- alterId: 0
+  cipher: auto
+  name: '[A] 🇨🇳 台湾 02'
+  network: ws
+  port: 33412
+  server: ct3.ainivp.com
+  tls: true
+  type: vmess
+  uuid: 9204afcd-026e-781f-1abc-c03efabd1344
+  ws-opts:
+    headers:
+      Host: ct3.ainivp.com
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇨🇳 台湾 03'
+  network: tcp
+  port: '11371'
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[E] 🇨🇳 台湾 07'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -11,7 +34,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: '[F] 🇨🇳 台湾 05'
+  name: '[E] 🇨🇳 台湾 08'
   port: 11371
   server: 136.176.200.6
   servername: xmfhlpy.com
@@ -20,18 +43,8 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇨🇳 台湾 06'
-  network: tcp
-  port: '11371'
-  server: 136.176.200.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[I] 🇨🇳 台湾 07'
+  name: '[H] 🇨🇳 台湾 09'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.9

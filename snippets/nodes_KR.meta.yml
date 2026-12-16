@@ -66,7 +66,7 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.com
+  sni: 152.70.237.123%2Ckr%2Ckr
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 10'
@@ -74,7 +74,7 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
+  sni: bing.com
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 11'
@@ -82,10 +82,18 @@ proxies:
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
-  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128%2Ckr
+  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
   tls: false
   type: hysteria2
 - name: '[E] 🇰🇷 韩国 12'
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128%2Ckr
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 13'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -95,21 +103,17 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇰🇷 韩国 13'
-  network: ws
-  port: '23620'
-  server: 161.118.136.62
-  servername: ''
-  tls: false
+  name: '[E] 🇰🇷 韩国 14'
+  network: tcp
+  port: '1270'
+  server: 217.216.246.8
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇰🇷 韩国 14'
+  name: '[E] 🇰🇷 韩国 15'
   network: ws
   port: '23620'
   server: 161.118.136.62
@@ -121,28 +125,31 @@ proxies:
     headers:
       Host: 161.118.136.62
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 15'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.53
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 16'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: ''
   tls: false
-  type: vless
-  udp: true
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
-- name: '[F] 🇰🇷 韩国 16'
-  network: tcp
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: ''
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 17'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: ''
+    path: /

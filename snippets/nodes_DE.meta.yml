@@ -1,7 +1,23 @@
 proxies:
+- name: '[D] 🇩🇪 德国 01'
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  port: 443
+  server: hhhhh.apruxdomain.lol
+  sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
+- name: '[E] 🇩🇪 德国 02'
+  password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
+  port: 3478
+  server: 143.246.139.172
+  sni: germanone.lahey.one
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 01'
+  name: '[E] 🇩🇪 德国 03'
   network: tcp
   port: '1270'
   server: 193.108.119.87
@@ -11,7 +27,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 02'
+  name: '[E] 🇩🇪 德国 04'
   network: tcp
   port: '1270'
   server: 138.199.55.230
@@ -21,7 +37,37 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇩🇪 德国 03'
+  name: '[E] 🇩🇪 德国 05'
+  network: tcp
+  port: '1270'
+  server: 151.247.88.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 06'
+  network: tcp
+  port: '1270'
+  server: 151.247.88.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 07'
+  network: tcp
+  port: '11371'
+  server: 151.247.88.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 08'
   network: tcp
   port: '1270'
   server: 62.93.166.184
@@ -29,61 +75,28 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[F] 🇩🇪 德国 04'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: '!!str a7eaa85e1caf87f3'
-  server: 78.47.57.251
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[F] 🇩🇪 德国 05'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: '!!str 158e0d07275f5969'
-  server: 91.98.98.152
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- name: '[H] 🇩🇪 德国 06'
+- name: '[H] 🇩🇪 德国 09'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇩🇪 德国 07'
+- name: '[H] 🇩🇪 德国 10'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇩🇪 德国 08'
+- client-fingerprint: chrome
+  name: '[I] 🇩🇪 德国 11'
   network: tcp
-  port: 443
+  port: 9053
   reality-opts:
-    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
-    short-id: '!!str f7d0420b8ab26060'
-  server: 130.78.23.12
-  servername: de3.global-cdn.org
+    public-key: sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY
+    short-id: '!!str 9ef61e7bb420a318'
+  server: xn-free.onlinernet.ir
+  servername: www.hetzner.com
   tls: false
   type: vless
-  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+  uuid: 16079c57-b94d-4e4a-b974-538acdb8f23a

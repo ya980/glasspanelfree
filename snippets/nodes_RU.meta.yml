@@ -1,6 +1,20 @@
 proxies:
+- name: '[D] 🇷🇺 俄罗斯 01'
+  password: 956be5ef-acf8-4597-8277-f503293df5be
+  port: 54183
+  server: 189.74.114.170
+  sni: api.willowferry.top
+  tls: false
+  type: hysteria2
+- name: '[D] 🇷🇺 俄罗斯 02'
+  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
+  port: 54183
+  server: 189.74.114.201
+  sni: api.willowferry.top
+  tls: false
+  type: hysteria2
 - auth: 41edb44c8e
-  name: '[H] 🇷🇺 俄罗斯 01'
+  name: '[H] 🇷🇺 俄罗斯 03'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -8,19 +22,7 @@ proxies:
   sni: srv-17e124.21freedom.net
   type: hysteria2
 - client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 02'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: '!!str ec25ece1e3a2ca63'
-  server: 80.66.79.158
-  servername: 90ac46t.msk1.safetunn.shop
-  tls: false
-  type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-- client-fingerprint: firefox
-  name: '[I] 🇷🇺 俄罗斯 03'
+  name: '[I] 🇷🇺 俄罗斯 04'
   network: tcp
   port: 443
   reality-opts:
@@ -31,22 +33,6 @@ proxies:
   tls: false
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- client-fingerprint: chrome
-  name: '[I] 🇷🇺 俄罗斯 04'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: '!!str 1463e3da6fb051f8'
-  server: 45.92.143.22
-  servername: 95e489t.pl17.hopnode.icu
-  tls: false
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  ws-opts:
-    headers:
-      Host: 95e489t.pl17.hopnode.icu
-    path: '%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[I] 🇷🇺 俄罗斯 05'

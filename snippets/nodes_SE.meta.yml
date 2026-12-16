@@ -8,11 +8,11 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 02'
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+  password: FuxeHy2_2026Pass
   port: 443
-  server: 72.5.43.195
+  server: 38.207.136.9
   skip-cert-verify: true
-  sni: buch-3.turbo-tunnel.com
+  sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
 - name: '[D] SE 03'
@@ -46,6 +46,13 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 07'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: dc1.evilnet.lat
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
+- name: '[D] SE 08'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -55,14 +62,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 08'
+  name: '[D] SE 09'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[D] SE 09'
+- name: '[D] SE 10'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -73,7 +80,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 10'
+  name: '[H] SE 11'
   network: tcp
   port: '443'
   reality-opts:
@@ -86,9 +93,15 @@ proxies:
   udp: true
   uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   xudp: true
-- client-fingerprint: qq
+- cipher: aes-256-gcm
+  name: '[I] SE 12'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  type: ss
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 11'
+  name: '[I] SE 13'
   network: tcp
   port: 443
   reality-opts:

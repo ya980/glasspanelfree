@@ -1,52 +1,5 @@
 proxies:
-- name: '[A] 🇬🇧 英国 01'
-  network: ws
-  port: 8880
-  server: 185.193.30.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime09.workers.dev
-- name: '[A] 🇬🇧 英国 02'
-  network: ws
-  port: 8880
-  server: 45.40.146.50
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime36.workers.dev
-    path: /?ed=2560
-- name: '[A] 🇬🇧 英国 03'
-  network: ws
-  port: 8880
-  server: 45.80.110.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
-- name: '[A] 🇬🇧 英国 04'
-  network: ws
-  port: 8880
-  server: 185.159.247.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-    path: /
-- name: '[A] 🇬🇧 英国 05'
-  network: ws
-  port: 8880
-  server: 77.75.199.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-- name: '[D] 🇬🇧 英国 06'
+- name: '[D] 🇬🇧 英国 01'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.113
@@ -54,14 +7,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 07'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.146
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: '[D] 🇬🇧 英国 08'
+- name: '[D] 🇬🇧 英国 02'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.146
@@ -69,7 +15,7 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 09'
+- name: '[D] 🇬🇧 英国 03'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.146
@@ -77,7 +23,7 @@ proxies:
   sni: 128.254.186.146
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 10'
+- name: '[D] 🇬🇧 英国 04'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.146
@@ -85,46 +31,37 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 11'
+- name: '[D] 🇬🇧 英国 05'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.213
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 12'
+- name: '[D] 🇬🇧 英国 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.213
   skip-cert-verify: true
-  sni: 128.254.186.163
+  sni: 128.254.186.213
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 13'
+- name: '[D] 🇬🇧 英国 07'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  sni: mother-earth.fyi%23
-  tls: false
-  type: hysteria2
-- name: '[D] 🇬🇧 英国 14'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.213
   skip-cert-verify: true
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 15'
+- name: '[D] 🇬🇧 英国 08'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
   skip-cert-verify: true
-  sni: 127.0.0.1
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 16'
+- name: '[D] 🇬🇧 英国 09'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
@@ -132,7 +69,7 @@ proxies:
   sni: 128.254.186.38
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 17'
+- name: '[D] 🇬🇧 英国 10'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.80
@@ -140,7 +77,7 @@ proxies:
   sni: uk-tube-01.stre4m.net
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 18'
+- name: '[D] 🇬🇧 英国 11'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
@@ -148,14 +85,30 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 19'
+- name: '[D] 🇬🇧 英国 12'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 20'
+- name: '[D] 🇬🇧 英国 13'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 127.0.0.1%23%25f0%259f%2593%25b212%40oneclickvpnkeysss%3A%2F%2Fywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0%4079.127.184.75%3A19999
+  tls: false
+  type: hysteria2
+- name: '[D] 🇬🇧 英国 14'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 128.254.186.82
+  tls: false
+  type: hysteria2
+- name: '[D] 🇬🇧 英国 15'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
@@ -163,7 +116,7 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 21'
+- name: '[D] 🇬🇧 英国 16'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.82
@@ -173,7 +126,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] 🇬🇧 英国 22'
+  name: '[D] 🇬🇧 英国 17'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -181,15 +134,14 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 23'
+- name: '[D] 🇬🇧 英国 18'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
   skip-cert-verify: true
-  sni: 127.0.0.1
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 24'
+- name: '[D] 🇬🇧 英国 19'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -197,7 +149,15 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 25'
+- name: '[D] 🇬🇧 英国 20'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[D] 🇬🇧 英国 21'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -207,7 +167,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[D] 🇬🇧 英国 26'
+  name: '[D] 🇬🇧 英国 22'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -217,21 +177,27 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇬🇧 英国 27'
-  network: ws
-  port: '443'
-  server: uk01a.anyco.vip
-  servername: uk01a.anyco.vip
+  name: '[D] 🇬🇧 英国 23'
+  network: tcp
+  port: '11371'
+  server: 158.173.198.6
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇬🇧 英国 28'
+  name: '[D] 🇬🇧 英国 24'
+  network: tcp
+  port: '1270'
+  server: 158.173.134.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇬🇧 英国 25'
   network: tcp
   port: '1270'
   server: 142.202.51.42
@@ -239,10 +205,26 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[G] 🇬🇧 英国 29'
+- name: '[G] 🇬🇧 英国 26'
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- cipher: aes-256-gcm
+  name: '[H] 🇬🇧 英国 27'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.45
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇬🇧 英国 28'
+  network: tcp
+  port: 1270
+  server: 82.153.62.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

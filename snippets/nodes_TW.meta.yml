@@ -1,34 +1,111 @@
 proxies:
-- insecure: '1'
-  mport: 40000-49999
-  name: '[A] 🇨🇳 台湾 01'
-  obfs: salamander
-  obfs-password: YzgyOTkwNDk4ZTU2NT6iNA==
-  password: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  port: 40000
-  server: tw.9966690.xyz
+- name: '[D] 🇨🇳 台湾 01'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
   skip-cert-verify: true
-  tls:
-    enabled: true
-    insecure: true
-    server_name: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 02'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 103.115.109.49
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 03'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 04'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 05'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 160.187.100.109
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 06'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 07'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 08'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 09'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 10'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: speedtest.tinkoff.ru
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 11'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vk.com
+  tls: false
+  type: hysteria2
+- name: '[D] 🇨🇳 台湾 12'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
+  tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[A] 🇨🇳 台湾 02'
-  network: ws
-  port: 33412
-  server: ct3.ainivp.com
+  name: '[D] 🇨🇳 台湾 13'
+  network: tcp
+  port: '11371'
+  server: 136.176.200.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 9204afcd-026e-781f-1abc-c03efabd1344
-  ws-opts:
-    headers:
-      Host: ct3.ainivp.com
-    path: /ray
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇳 台湾 03'
+  name: '[D] 🇨🇳 台湾 14'
   network: tcp
   port: '11371'
   server: 136.176.200.6
@@ -37,7 +114,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: '[E] 🇨🇳 台湾 04'
+  name: '[E] 🇨🇳 台湾 15'
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -45,7 +122,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: '[E] 🇨🇳 台湾 05'
+- name: '[E] 🇨🇳 台湾 16'
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -54,7 +131,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '[E] 🇨🇳 台湾 06'
+  name: '[E] 🇨🇳 台湾 17'
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -62,7 +139,7 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: '[E] 🇨🇳 台湾 07'
+- name: '[E] 🇨🇳 台湾 18'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -74,7 +151,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: '[E] 🇨🇳 台湾 08'
+  name: '[E] 🇨🇳 台湾 19'
   port: 11371
   server: 136.176.200.6
   servername: xmfhlpy.com
@@ -83,9 +160,3 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[H] 🇨🇳 台湾 09'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss

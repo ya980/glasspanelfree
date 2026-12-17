@@ -18,21 +18,21 @@ proxies:
   name: '[E] 🇨🇳 中国 02'
   network: ws
   port: '10086'
-  server: 120.48.133.162
+  server: 39.108.113.127
   servername: ''
   tls: false
   type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
   ws-opts:
     headers:
       Host: ''
-    path: /
+    path: ''
 - alterId: 0
   cipher: auto
   name: '[E] 🇨🇳 中国 03'
   network: ws
   port: '10086'
-  server: 120.48.133.162
+  server: 39.108.113.127
   servername: ''
   tls: false
   type: vmess
@@ -44,14 +44,10 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇨🇳 中国 04'
-  network: ws
-  port: '10086'
-  server: 39.108.113.127
+  network: tcp
+  port: '22222'
+  server: guangzhou.ednovas.life
   servername: ''
   tls: false
   type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  ws-opts:
-    headers:
-      Host: ''
-    path: ''
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669

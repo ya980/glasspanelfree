@@ -17,16 +17,16 @@ proxies:
   cipher: auto
   name: '[E] 🇯🇵 日本 14'
   network: ws
-  port: '12356'
-  server: 168.110.21.56
+  port: '80'
+  server: 168.138.43.75
   servername: ''
   tls: false
   type: vmess
-  uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   ws-opts:
     headers:
       Host: ''
-    path: /1e13233d-cffb-4674-b691-31e27e9a50b4-vm
+    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
   name: '[E] 🇯🇵 日本 15'
@@ -85,8 +85,36 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
+  name: '[E] 🇯🇵 日本 19'
+  network: ws
+  port: '80'
+  server: 168.138.43.75
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: jp01.a0a.xyz
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 20'
+  network: ws
+  port: '80'
+  server: 168.138.43.75
+  servername: 168.138.43.75
+  tls: false
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: 168.138.43.75
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
   client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 25'
+  name: '[F] 🇯🇵 日本 27'
   port: 1270
   server: 163.8.44.8
   servername: xmfhlpy.com
@@ -97,7 +125,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[G] 🇯🇵 日本 32'
+  name: '[G] 🇯🇵 日本 34'
   network: tcp
   port: '1270'
   server: 163.8.44.8
@@ -106,7 +134,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[I] 🇯🇵 日本 33'
+  name: '[I] 🇯🇵 日本 35'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.176.255.9

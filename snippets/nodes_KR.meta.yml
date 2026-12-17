@@ -1,12 +1,12 @@
 proxies:
-- name: '[D] 🇰🇷 韩国 01'
+- name: '[E] 🇰🇷 韩国 01'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] 🇰🇷 韩国 02'
+- name: '[E] 🇰🇷 韩国 02'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -14,7 +14,7 @@ proxies:
   sni: 132.226.226.189
   tls: false
   type: hysteria2
-- name: '[D] 🇰🇷 韩国 03'
+- name: '[E] 🇰🇷 韩国 03'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -22,7 +22,15 @@ proxies:
   sni: 132.226.226.189%2Ckr
   tls: false
   type: hysteria2
-- name: '[D] 🇰🇷 韩国 04'
+- name: '[E] 🇰🇷 韩国 04'
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189%2Ckr%2Ckr
+  tls: false
+  type: hysteria2
+- name: '[E] 🇰🇷 韩国 05'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -30,7 +38,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[D] 🇰🇷 韩国 05'
+- name: '[E] 🇰🇷 韩国 06'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -40,7 +48,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[D] 🇰🇷 韩国 06'
+  name: '[E] 🇰🇷 韩国 07'
   network: tcp
   port: '1270'
   server: 217.216.246.8
@@ -50,21 +58,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇰🇷 韩国 07'
-  network: ws
-  port: '23620'
-  server: 161.118.136.62
-  servername: 161.118.136.62
-  tls: false
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    headers:
-      Host: 161.118.136.62
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇰🇷 韩国 08'
+  name: '[E] 🇰🇷 韩国 08'
   network: ws
   port: '23620'
   server: 161.118.136.62
@@ -78,7 +72,21 @@ proxies:
     path: ''
 - alterId: 0
   cipher: auto
-  name: '[D] 🇰🇷 韩国 09'
+  name: '[E] 🇰🇷 韩国 09'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: 161.118.136.62
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: 161.118.136.62
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇰🇷 韩国 10'
   network: ws
   port: '23620'
   server: 161.118.136.62

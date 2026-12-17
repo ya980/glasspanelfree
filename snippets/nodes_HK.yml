@@ -22,6 +22,34 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[D] 🇭🇰 香港 03'
+  network: ws
+  port: '35043'
+  server: 156.245.232.239
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇭🇰 香港 04'
+  network: ws
+  port: '35043'
+  server: 156.245.232.239
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers:
+      Host: 156.245.232.239
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇭🇰 香港 05'
   network: tcp
   port: '11371'
   server: 151.247.44.6
@@ -31,7 +59,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇭🇰 香港 04'
+  name: '[D] 🇭🇰 香港 06'
   network: tcp
   port: '1270'
   server: 151.247.44.8
@@ -41,7 +69,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇭🇰 香港 05'
+  name: '[D] 🇭🇰 香港 07'
   network: tcp
   port: '1270'
   server: 151.247.44.17
@@ -51,7 +79,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇭🇰 香港 06'
+  name: '[D] 🇭🇰 香港 08'
+  network: ws
+  port: '35043'
+  server: 156.245.232.239
+  servername: www.pubgmobile.com
+  tls: false
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers:
+      Host: www.pubgmobile.com
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇭🇰 香港 09'
   network: tcp
   port: '11371'
   server: 87.229.48.6
@@ -59,10 +101,25 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[E] 🇭🇰 香港 08'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '[E] 🇭🇰 香港 11'
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[F] 🇭🇰 香港 13'
+  network: tcp
+  port: '1270'
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

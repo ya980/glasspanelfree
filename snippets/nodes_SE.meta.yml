@@ -1,5 +1,12 @@
 proxies:
 - name: '[D] SE 01'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- name: '[D] SE 02'
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -7,7 +14,7 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: '[D] SE 02'
+- name: '[D] SE 03'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -15,7 +22,7 @@ proxies:
   sni: sync.lvregina.top
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[D] SE 04'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -23,20 +30,20 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[D] SE 05'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
+- name: '[D] SE 06'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] SE 06'
+- name: '[D] SE 07'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -46,7 +53,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 07'
+  name: '[D] SE 08'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -56,7 +63,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 08'
+  name: '[H] SE 09'
   network: tcp
   port: '443'
   reality-opts:

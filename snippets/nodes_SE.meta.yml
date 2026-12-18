@@ -1,13 +1,5 @@
 proxies:
-- name: '[C] SE 01'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '[C] SE 02'
+- name: '[D] SE 01'
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -15,7 +7,7 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: '[C] SE 03'
+- name: '[D] SE 02'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -23,29 +15,28 @@ proxies:
   sni: sync.lvregina.top
   tls: false
   type: hysteria2
-- name: '[C] SE 04'
+- name: '[D] SE 03'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[C] SE 05'
+- name: '[D] SE 04'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
-  skip-cert-verify: false
   tls: false
   type: hysteria2
-- name: '[C] SE 06'
+- name: '[D] SE 05'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[C] SE 07'
+- name: '[D] SE 06'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -55,7 +46,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[C] SE 08'
+  name: '[D] SE 07'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -65,7 +56,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: '[G] SE 09'
+  name: '[H] SE 08'
   network: tcp
   port: '443'
   reality-opts:
@@ -78,15 +69,3 @@ proxies:
   udp: true
   uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[I] SE 10'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-  server: 150.241.87.52
-  servername: pl.galacticworld.online
-  tls: false
-  type: vless
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a

@@ -17,18 +17,10 @@ proxies:
 - name: '[D] SE 03'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
-  server: 31.58.118.183
-  skip-cert-verify: false
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '[D] SE 04'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
+- name: '[D] SE 04'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -37,14 +29,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 06'
+  name: '[D] SE 05'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[D] SE 07'
+- name: '[D] SE 06'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -52,35 +44,48 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[H] SE 08'
-  port: 1270
-  server: 151.247.88.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[H] SE 09'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.45
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: '[I] SE 10'
+  name: '[H] SE 07'
   network: tcp
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-  server: 150.241.87.52
-  servername: pl.galacticworld.online
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.88.61
+  servername: cloudflare.com
   tls: false
   type: vless
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- cipher: aes-256-gcm
+  name: '[I] SE 08'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.81
+  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[I] SE 09'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.88.88
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '[I] SE 10'
+  network: tcp
+  port: 11371
+  server: 151.247.88.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

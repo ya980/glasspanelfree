@@ -3,53 +3,42 @@ proxies:
   cipher: auto
   name: '[E] 🇬🇧 英国 01'
   network: ws
-  port: '443'
-  server: uk01a.anyco.vip
-  servername: uk01a.anyco.vip
-  tls: true
+  port: '80'
+  server: 104.16.79.73
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
   ws-opts:
     headers:
-      Host: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
 - cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 02'
+  name: '[H] 🇬🇧 英国 02'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.154
+  server: 158.173.134.9
   type: ss
-- cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 03'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.117
-  type: ss
-- cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 04'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.90
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇬🇧 英国 05'
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇬🇧 英国 03'
   network: tcp
-  port: 11371
-  server: 176.126.194.33
-  servername: xmfhlpy.com
+  port: '5457'
+  reality-opts:
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: '!!str 9da3779ceafd'
+  server: 08027.sdwan.digitaldashcloud.com
+  servername: api.adidas.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 06'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.49
-  type: ss
+  type: vless
+  udp: true
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇬🇧 英国 07'
+  name: '[I] 🇬🇧 英国 04'
   network: tcp
   port: 52014
   reality-opts:
@@ -62,30 +51,68 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '[I] 🇬🇧 英国 08'
+  name: '[I] 🇬🇧 英国 05'
   network: tcp
   port: 11371
-  server: 82.153.233.51
+  server: 176.126.194.42
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '[I] 🇬🇧 英国 06'
+  network: tcp
+  port: 11371
+  server: 188.191.111.46
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '[I] 🇬🇧 英国 07'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '[I] 🇬🇧 英国 08'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: '[I] 🇬🇧 英国 09'
   network: tcp
-  port: 1270
-  server: 82.153.233.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 82.153.62.25
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: '[I] 🇬🇧 英国 10'
   network: tcp
-  port: 11371
-  server: 176.126.194.6
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 176.126.194.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '[I] 🇬🇧 英国 11'
+  network: tcp
+  port: '11371'
+  server: 82.153.62.133
   servername: xmfhlpy.com
   tls: true
   type: vmess

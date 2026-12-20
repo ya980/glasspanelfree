@@ -1,39 +1,60 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[H] CH 01'
-  port: 11371
-  server: 82.153.233.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] CH 02'
-  port: 11371
-  server: 82.153.233.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] CH 03'
-  port: 1270
-  server: 82.153.233.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[H] CH 06'
+  name: '[G] CH 02'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 82.153.233.36
+  port: 19999
+  server: 82.153.233.9
   type: ss
   udp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] CH 03'
+  network: tcp
+  port: '11371'
+  server: 82.153.233.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '[G] CH 04'
+  network: tcp
+  port: 11371
+  server: 82.153.233.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] CH 05'
+  network: tcp
+  port: 1270
+  server: 82.153.233.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] CH 06'
+  network: tcp
+  port: '11371'
+  server: 82.153.233.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true

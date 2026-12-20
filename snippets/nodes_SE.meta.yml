@@ -1,12 +1,12 @@
 proxies:
-- name: '[D] SE 01'
+- name: '[C] SE 01'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '[D] SE 02'
+- name: '[C] SE 02'
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -14,13 +14,13 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[C] SE 03'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[C] SE 04'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -29,14 +29,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[D] SE 05'
+  name: '[C] SE 05'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[D] SE 06'
+- name: '[C] SE 06'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -44,31 +44,52 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
+- cipher: aes-256-gcm
+  name: '[G] SE 07'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.27
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: '[H] SE 07'
+  name: '[G] SE 08'
   network: tcp
-  port: 52014
+  port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 151.247.88.61
+  server: 151.247.88.16
   servername: cloudflare.com
-  tls: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[G] SE 09'
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.88.70
+  servername: cloudflare.com
+  tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
 - cipher: aes-256-gcm
-  name: '[I] SE 08'
+  name: '[I] SE 10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.81
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] SE 09'
+  name: '[I] SE 11'
   network: tcp
   port: 52014
   reality-opts:
@@ -81,7 +102,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '[I] SE 10'
+  name: '[I] SE 12'
   network: tcp
   port: 11371
   server: 151.247.88.60

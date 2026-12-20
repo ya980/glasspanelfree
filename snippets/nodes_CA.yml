@@ -73,30 +73,29 @@ proxies:
   cipher: auto
   name: '[E] 🇨🇦 加拿大 08'
   network: ws
-  port: '7777'
-  server: 62.60.217.179
-  servername: ''
-  tls: false
+  port: '443'
+  server: basis-installing-quotes-perth.trycloudflare.com
+  servername: basis-installing-quotes-perth.trycloudflare.com
+  tls: true
   type: vmess
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
   ws-opts:
     headers:
-      Host: ''
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+      Host: basis-installing-quotes-perth.trycloudflare.com
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇨🇦 加拿大 09'
-  network: ws
-  port: '7777'
-  server: 62.60.217.179
-  servername: ''
-  tls: false
+  name: '[H] 🇨🇦 加拿大 09'
+  port: 11371
+  server: 178.93.212.231
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  ws-opts:
-    headers:
-      Host: 62.60.217.179
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
 - cipher: aes-256-gcm
   name: '[I] 🇨🇦 加拿大 10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

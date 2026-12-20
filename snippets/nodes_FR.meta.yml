@@ -19,13 +19,10 @@ proxies:
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 03'
+- name: '[E] 🇫🇷 法国 03'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.53.166
+  server: 84.32.53.169
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
@@ -35,17 +32,14 @@ proxies:
   name: '[E] 🇫🇷 法国 04'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.53.167
+  server: 84.32.53.169
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 05'
+- name: '[E] 🇫🇷 法国 05'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.54.174
+  server: 84.32.54.150
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
@@ -55,17 +49,31 @@ proxies:
   name: '[E] 🇫🇷 法国 06'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.61.195
+  server: 84.32.54.150
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 07'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.61.204
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: '[H] 🇫🇷 法国 07'
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: '[H] 🇫🇷 法国 08'
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true

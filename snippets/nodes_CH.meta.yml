@@ -2,12 +2,11 @@ proxies:
 - cipher: aes-256-gcm
   name: '[H] CH 01'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.81
+  port: '19999'
+  server: 82.153.233.63
   type: ss
   udp: true
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
   name: '[H] CH 02'
   network: tcp
@@ -15,7 +14,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 82.153.233.16
+  server: 82.153.233.34
   servername: cloudflare.com
   tls: true
   type: vless
@@ -42,8 +41,8 @@ proxies:
   cipher: auto
   name: '[H] CH 04'
   network: tcp
-  port: 1270
-  server: 82.153.233.80
+  port: '11371'
+  server: 82.153.233.15
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -56,7 +55,7 @@ proxies:
   name: '[H] CH 05'
   network: tcp
   port: 1270
-  server: 82.153.233.26
+  server: 82.153.233.17
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -67,11 +66,83 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[H] CH 06'
-  port: 11371
-  server: 82.153.233.60
+  network: tcp
+  port: 1270
+  server: 82.153.233.26
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] CH 07'
+  network: xhttp
+  port: '443'
+  server: 171.22.18.65
+  servername: public.external.exit51.eclipsecore.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  xhttp-opts:
+    host: public.external.exit51.eclipsecore.is
+    mode: packet-up
+    path: /api/v4/media/promo/
+    reuse-settings:
+      c-max-reuse-times: 36-96
+      h-max-request-times: 320-640
+      h-max-reusable-secs: 720-1800
+      max-concurrency: 8-32
+      max-connections: '0'
+    seq-key: part_index
+    seq-placement: cookie
+    session-key: stream_auth
+    session-placement: cookie
+    uplink-data-key: X-Media-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 96-1040
+    x-padding-header: X-Media-Token
+    x-padding-key: _t
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] CH 08'
+  network: xhttp
+  port: '443'
+  server: public.external.exit51.eclipsecore.is
+  servername: public.external.exit51.eclipsecore.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  xhttp-opts:
+    host: public.external.exit51.eclipsecore.is
+    mode: packet-up
+    path: /api/v4/media/promo/
+    reuse-settings:
+      c-max-reuse-times: 36-96
+      h-max-request-times: 320-640
+      h-max-reusable-secs: 720-1800
+      max-concurrency: 8-32
+      max-connections: '0'
+    seq-key: part_index
+    seq-placement: cookie
+    session-key: stream_auth
+    session-placement: cookie
+    uplink-data-key: X-Media-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 96-1040
+    x-padding-header: X-Media-Token
+    x-padding-key: _t
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: queryInHeader
+  xudp: true

@@ -29,15 +29,44 @@ proxies:
   tls: false
   type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+- alterId: 0
+  cipher: auto
+  name: '[F] 🇸🇬 新加坡 04'
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[F] 🇸🇬 新加坡 05'
+  port: 1270
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '[F] 🇸🇬 新加坡 06'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 04'
+  name: '[F] 🇸🇬 新加坡 07'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.114.88
+  server: 178.83.114.43
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
@@ -45,17 +74,33 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: '[H] 🇸🇬 新加坡 05'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
-- name: '[H] 🇸🇬 新加坡 06'
-  port: 443
-  server: 154.26.138.233
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇸🇬 新加坡 08'
+  network: tcp
+  port: '1270'
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇸🇬 新加坡 09'
+  network: tcp
+  port: '1270'
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇸🇬 新加坡 10'
+  password: ''
+  port: 9443
+  server: 149.88.99.209
   skip-cert-verify: true
-  sni: 154.26.138.233
   tls: true
   type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true

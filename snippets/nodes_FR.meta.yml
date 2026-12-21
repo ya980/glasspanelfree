@@ -1,77 +1,21 @@
 proxies:
-- name: '[E] 🇫🇷 法国 01'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.54.150
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 02'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.54.150
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
-- name: '[E] 🇫🇷 法国 03'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.182.3
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 04'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.182.3
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- name: '[E] 🇫🇷 法国 05'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.70.91
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[E] 🇫🇷 法国 06'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.70.91
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: '[H] 🇫🇷 法国 07'
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: '[H] 🇫🇷 法国 08'
-  password: dongtaiwang.com
-  port: 36699
-  server: 163.172.117.163
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇫🇷 法国 01'
+  network: tcp
+  port: '11371'
+  server: 185.176.204.15
+  servername: xmfhlpy.com
   tls: true
-  type: hysteria
-  up: '11'
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇫🇷 法国 02'
+  network: tcp
+  port: '11371'
+  server: 185.176.204.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

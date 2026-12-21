@@ -1,45 +1,37 @@
 proxies:
-- name: '[E] 🇺🇸 美国 01'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.57.137
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
-- name: '[E] 🇺🇸 美国 02'
-  password: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
-  port: 443
-  server: cli3495.de2-vk6.wcloud.su
-  sni: cli3495.de2-vk6.wcloud.su
-  tls: false
-  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 01'
+  network: tcp
+  port: '11371'
+  server: 45.86.51.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 02'
+  network: tcp
+  port: '1270'
+  server: 45.86.51.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 03'
-  network: raw
-  port: '21012'
-  server: dog-us.kunlun01dns.com
-  servername: ''
-  tls: false
+  network: tcp
+  port: '11371'
+  server: 185.215.132.15
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 04'
-  network: ws
-  port: '80'
-  server: 104.21.7.133
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 05'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -53,7 +45,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 06'
+  name: '[E] 🇺🇸 美国 05'
   network: ws
   port: '443'
   server: 172.66.203.67
@@ -67,63 +59,21 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
+  name: '[E] 🇺🇸 美国 06'
+  network: ws
+  port: '443'
+  server: 104.21.7.133
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
   name: '[E] 🇺🇸 美国 07'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 08'
-  network: ws
-  port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 09'
-  network: ws
-  port: '443'
-  server: 104.24.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 10'
-  network: ws
-  port: '80'
-  server: 172.67.187.145
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 11'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -137,7 +87,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 12'
+  name: '[E] 🇺🇸 美国 08'
   network: ws
   port: '443'
   server: 172.64.229.21
@@ -147,14 +97,56 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
+      Host: ''
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 09'
+  network: ws
+  port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 10'
+  network: ws
+  port: '443'
+  server: 104.16.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 13'
+  name: '[E] 🇺🇸 美国 11'
+  network: ws
+  port: '443'
+  server: 104.16.0.1
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 12'
   network: ws
   port: '80'
-  server: 188.114.99.137
+  server: 104.16.0.1
   servername: ''
   tls: false
   type: vmess
@@ -165,10 +157,24 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
+  name: '[E] 🇺🇸 美国 13'
+  network: ws
+  port: '443'
+  server: 104.17.136.198
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
   name: '[E] 🇺🇸 美国 14'
   network: ws
   port: '443'
-  server: 104.16.0.1
+  server: 104.17.136.198
   servername: ''
   tls: true
   type: vmess
@@ -176,52 +182,10 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 15'
-  network: ws
-  port: '443'
-  server: 104.16.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 16'
-  network: ws
-  port: '443'
-  server: 104.17.136.198
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 17'
-  network: ws
-  port: '443'
-  server: 104.17.136.198
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 18'
   network: ws
   port: '443'
   server: 104.24.0.1
@@ -235,7 +199,21 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 19'
+  name: '[E] 🇺🇸 美国 16'
+  network: ws
+  port: '443'
+  server: 104.26.0.1
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 17'
   network: ws
   port: '443'
   server: 104.26.0.1
@@ -249,10 +227,38 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 20'
+  name: '[E] 🇺🇸 美国 18'
   network: ws
   port: '443'
   server: 104.27.0.1
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 19'
+  network: ws
+  port: '443'
+  server: 104.27.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 20'
+  network: ws
+  port: '443'
+  server: 104.21.7.133
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -266,8 +272,8 @@ proxies:
   name: '[E] 🇺🇸 美国 21'
   network: ws
   port: '443'
-  server: 104.27.0.1
-  servername: ''
+  server: 104.21.7.133
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -279,22 +285,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 22'
   network: ws
-  port: '80'
-  server: 104.21.0.1
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 23'
-  network: ws
   port: '443'
-  server: 104.21.7.133
+  server: 172.64.229.21
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -305,10 +297,10 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 24'
+  name: '[E] 🇺🇸 美国 23'
   network: ws
   port: '443'
-  server: 104.21.7.133
+  server: 172.64.229.21
   servername: ''
   tls: true
   type: vmess
@@ -319,10 +311,24 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 25'
+  name: '[E] 🇺🇸 美国 24'
   network: ws
   port: '443'
   server: 172.64.229.21
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 25'
+  network: ws
+  port: '443'
+  server: 172.66.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -336,7 +342,7 @@ proxies:
   name: '[E] 🇺🇸 美国 26'
   network: ws
   port: '443'
-  server: 172.64.229.21
+  server: 172.66.0.1
   servername: ''
   tls: true
   type: vmess
@@ -350,34 +356,6 @@ proxies:
   name: '[E] 🇺🇸 美国 27'
   network: ws
   port: '443'
-  server: 172.66.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 28'
-  network: ws
-  port: '443'
-  server: 172.66.0.1
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 29'
-  network: ws
-  port: '443'
   server: 172.66.203.67
   servername: vmess.lbw666.dpdns.org
   tls: true
@@ -389,10 +367,38 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 30'
+  name: '[E] 🇺🇸 美国 28'
   network: ws
   port: '443'
   server: 172.67.152.183
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 29'
+  network: ws
+  port: '443'
+  server: 188.114.96.3
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 30'
+  network: ws
+  port: '443'
+  server: 188.114.99.137
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -413,15 +419,15 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 32'
   network: ws
   port: '443'
-  server: 188.114.99.137
-  servername: vmess.lbw666.dpdns.org
+  server: cf.090227.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -434,14 +440,14 @@ proxies:
   name: '[E] 🇺🇸 美国 33'
   network: ws
   port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
+  server: cf.090227.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
@@ -456,13 +462,13 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 35'
   network: ws
   port: '443'
-  server: cf.877771.xyz
+  server: cf.0sm.com
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -476,7 +482,7 @@ proxies:
   name: '[E] 🇺🇸 美国 36'
   network: ws
   port: '443'
-  server: 104.21.7.133
+  server: cf.0sm.com
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -490,7 +496,7 @@ proxies:
   name: '[E] 🇺🇸 美国 37'
   network: ws
   port: '443'
-  server: 104.21.80.180
+  server: cf.877771.xyz
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -504,6 +510,48 @@ proxies:
   name: '[E] 🇺🇸 美国 38'
   network: ws
   port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 39'
+  network: ws
+  port: '80'
+  server: 104.21.7.133
+  servername: vmess.lbw666.dpdns.org
+  tls: false
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 40'
+  network: ws
+  port: '443'
+  server: 104.21.80.180
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 41'
+  network: ws
+  port: '443'
   server: 104.21.80.180
   servername: vmess.lbw666.dpdns.org
   tls: true
@@ -515,7 +563,21 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 39'
+  name: '[E] 🇺🇸 美国 42'
+  network: ws
+  port: '443'
+  server: 104.24.0.1
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 43'
   network: ws
   port: '443'
   server: 104.17.0.1
@@ -529,7 +591,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 40'
+  name: '[E] 🇺🇸 美国 44'
   network: ws
   port: '443'
   server: 104.17.0.1
@@ -543,7 +605,21 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 41'
+  name: '[E] 🇺🇸 美国 45'
+  network: ws
+  port: '80'
+  server: 104.17.0.1
+  servername: vmess.lbw666.dpdns.org
+  tls: false
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 46'
   network: ws
   port: '80'
   server: 104.17.147.222
@@ -557,24 +633,10 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 42'
+  name: '[E] 🇺🇸 美国 47'
   network: ws
   port: '80'
-  server: 104.18.0.1
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 43'
-  network: ws
-  port: '80'
-  server: 104.18.0.1
+  server: 104.18.37.116
   servername: ''
   tls: false
   type: vmess
@@ -585,11 +647,11 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 44'
+  name: '[E] 🇺🇸 美国 48'
   network: ws
   port: '80'
   server: 104.16.0.1
-  servername: vmess.lbw666.dpdns.org
+  servername: ''
   tls: false
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -599,21 +661,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 45'
-  network: ws
-  port: '80'
-  server: 172.67.187.145
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 46'
+  name: '[E] 🇺🇸 美国 49'
   network: ws
   port: '443'
   server: 172.67.156.116
@@ -627,7 +675,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 47'
+  name: '[E] 🇺🇸 美国 50'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -641,21 +689,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 48'
-  network: ws
-  port: '443'
-  server: 172.64.229.21
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 49'
+  name: '[E] 🇺🇸 美国 51'
   network: ws
   port: '443'
   server: 172.66.203.67
@@ -669,7 +703,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 50'
+  name: '[E] 🇺🇸 美国 52'
   network: ws
   port: '443'
   server: 188.114.96.3
@@ -683,52 +717,24 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 51'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 52'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
   name: '[E] 🇺🇸 美国 53'
   network: ws
-  port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
-  tls: true
+  port: '80'
+  server: 188.114.97.6
+  servername: ''
+  tls: false
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws
+    path: /ws?ed
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 54'
   network: ws
   port: '443'
-  server: cf.090227.xyz
+  server: cf.877771.xyz
   servername: ''
   tls: true
   type: vmess
@@ -741,30 +747,30 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 55'
   network: ws
-  port: '443'
-  server: cf.090227.xyz
+  port: '80'
+  server: cf.0sm.com
   servername: ''
+  tls: false
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 56'
+  network: ws
+  port: '443'
+  server: cf.0sm.com
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 56'
-  network: ws
-  port: '443'
-  server: openai.com
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  ws-opts:
-    headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 57'
@@ -810,7 +816,7 @@ proxies:
   name: '[E] 🇺🇸 美国 61'
   network: tcp
   port: '1270'
-  server: 173.232.182.17
+  server: 173.232.182.179
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -818,6 +824,16 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 62'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 63'
   network: tcp
   port: 1270
   server: 173.232.182.116
@@ -827,7 +843,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 63'
+  name: '[E] 🇺🇸 美国 64'
   network: tcp
   port: '1270'
   server: 173.232.182.125
@@ -837,647 +853,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 64'
-  network: tcp
-  port: 11371
-  server: 173.232.182.132
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: '[E] 🇺🇸 美国 65'
-  network: tcp
-  port: 11371
-  server: 173.232.182.141
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 66'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.143
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 67'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.159
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 68'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 69'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 70'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.152
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 71'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 72'
-  network: raw
-  port: '1270'
-  server: 173.232.182.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 73'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 74'
-  network: tcp
-  port: 11371
-  server: 173.232.182.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 75'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 76'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 77'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.51
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 78'
-  network: tcp
-  port: '1270'
-  server: 173.232.182.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 79'
-  network: tcp
-  port: 1270
-  server: 173.232.182.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 80'
-  network: tcp
-  port: 11371
-  server: 173.232.182.96
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 81'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 82'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.141
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 83'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 84'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.152
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 85'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 86'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.170
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 87'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.114
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 88'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.123
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 89'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.125
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 90'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 91'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.89
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 92'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: none
-  name: '[E] 🇺🇸 美国 93'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 94'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 95'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 96'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 97'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.51
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 98'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 99'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 100'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 101'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 102'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.141
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 103'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.143
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 104'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 105'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 106'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.170
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 107'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.186
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 108'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.197
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 109'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.240
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 110'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.242
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 111'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.251
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 112'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.213
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 113'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.215
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 114'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.222
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 115'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.224
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 116'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.231
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 117'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 118'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 119'
-  network: raw
-  port: '1270'
-  server: 45.43.206.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 120'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.134
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 121'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.233
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 122'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.177
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 123'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.188
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 124'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.60
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 125'
-  network: tcp
-  port: '11371'
-  server: 68.67.199.51
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 126'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 127'
-  network: tcp
-  port: '11371'
-  server: 173.232.182.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 128'
   network: tcp
   port: 1270
   server: 173.232.182.134
@@ -1487,30 +863,660 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '[E] 🇺🇸 美国 66'
+  network: tcp
+  port: 11371
+  server: 173.232.182.132
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 67'
+  network: tcp
+  port: 11371
+  server: 173.232.182.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 68'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.143
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 69'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.159
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 70'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 71'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.150
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 72'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.152
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 73'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 74'
+  network: raw
+  port: '1270'
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 75'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 76'
+  network: tcp
+  port: 11371
+  server: 173.232.182.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 77'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 78'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 79'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 80'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 81'
+  network: tcp
+  port: '1270'
+  server: 173.232.182.80
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 82'
+  network: tcp
+  port: '11371'
+  server: 173.232.182.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 83'
+  network: tcp
+  port: 1270
+  server: 173.232.182.98
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 84'
+  network: tcp
+  port: 11371
+  server: 173.232.182.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 85'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 86'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.71
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 87'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 88'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 89'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.152
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 90'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 91'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 92'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.170
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 93'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 94'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.114
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 95'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 96'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 97'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.134
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 98'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 99'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.89
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 100'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: none
+  name: '[E] 🇺🇸 美国 101'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.80
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 102'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 103'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 104'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 105'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: none
+  name: '[E] 🇺🇸 美国 106'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 107'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 108'
+  network: tcp
+  port: '11371'
+  server: 45.43.206.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 109'
+  network: tcp
+  port: '1270'
+  server: 45.43.206.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 110'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.71
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 111'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 112'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.143
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 113'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 114'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 115'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.170
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 116'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.186
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 117'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.197
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 118'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.240
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 119'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.242
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 120'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.251
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 121'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.213
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 122'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.215
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 123'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.222
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 124'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.224
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 125'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.231
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 126'
+  network: tcp
+  port: '11371'
+  server: 68.67.199.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 127'
+  network: tcp
+  port: '1270'
+  server: 68.67.199.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 128'
+  network: raw
+  port: '1270'
+  server: 45.43.206.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: '[E] 🇺🇸 美国 129'
   network: tcp
-  port: '21010'
-  server: dog-us.kunlun01dns.com
-  servername: ''
-  tls: false
+  port: '1270'
+  server: 68.67.199.233
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 130'
   network: tcp
-  port: '21009'
-  server: dog-us.kunlun01dns.com
-  servername: ''
-  tls: false
+  port: '11371'
+  server: 68.67.199.177
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 131'
   network: tcp
-  port: '11371'
-  server: 157.254.251.15
+  port: '1270'
+  server: 68.67.199.188
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1520,7 +1526,7 @@ proxies:
   name: '[E] 🇺🇸 美国 132'
   network: tcp
   port: '11371'
-  server: 76.9.109.78
+  server: 68.67.199.60
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1529,8 +1535,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 133'
   network: tcp
-  port: '1270'
-  server: 76.9.109.71
+  port: '11371'
+  server: 68.67.199.51
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1540,7 +1546,7 @@ proxies:
   name: '[E] 🇺🇸 美国 134'
   network: tcp
   port: '11371'
-  server: 76.9.109.15
+  server: 173.232.182.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1548,19 +1554,23 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 135'
-  network: tcp
-  port: '11371'
-  server: 76.9.109.24
-  servername: xmfhlpy.com
+  network: ws
+  port: '443'
+  server: openai.com
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  ws-opts:
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 136'
   network: tcp
-  port: 1270
-  server: 76.9.109.26
+  port: '11371'
+  server: 193.151.160.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1570,7 +1580,7 @@ proxies:
   name: '[E] 🇺🇸 美国 137'
   network: tcp
   port: '11371'
-  server: 76.9.109.33
+  server: 193.151.160.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1579,8 +1589,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 138'
   network: tcp
-  port: 1270
-  server: 76.9.109.53
+  port: '1270'
+  server: 186.241.190.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1590,7 +1600,7 @@ proxies:
   name: '[E] 🇺🇸 美国 139'
   network: tcp
   port: '11371'
-  server: 76.9.109.69
+  server: 193.151.161.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1599,8 +1609,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 140'
   network: tcp
-  port: 11371
-  server: 76.9.109.6
+  port: '11371'
+  server: 193.151.161.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1609,8 +1619,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 141'
   network: tcp
-  port: '1270'
-  server: 76.9.109.62
+  port: '11371'
+  server: 193.151.163.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1620,7 +1630,7 @@ proxies:
   name: '[E] 🇺🇸 美国 142'
   network: tcp
   port: '11371'
-  server: 172.252.128.15
+  server: 157.254.251.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1629,8 +1639,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 143'
   network: tcp
-  port: '1270'
-  server: 172.252.128.44
+  port: '11371'
+  server: 45.86.48.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1639,8 +1649,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 144'
   network: tcp
-  port: '11371'
-  server: 172.252.128.6
+  port: '1270'
+  server: 95.215.201.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1650,7 +1660,7 @@ proxies:
   name: '[E] 🇺🇸 美国 145'
   network: tcp
   port: '11371'
-  server: 178.93.212.213
+  server: 95.215.201.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1660,7 +1670,7 @@ proxies:
   name: '[E] 🇺🇸 美国 146'
   network: tcp
   port: '11371'
-  server: 178.93.212.177
+  server: 45.86.48.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1670,7 +1680,7 @@ proxies:
   name: '[E] 🇺🇸 美国 147'
   network: tcp
   port: '11371'
-  server: 178.93.212.186
+  server: 76.9.109.78
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1680,7 +1690,7 @@ proxies:
   name: '[E] 🇺🇸 美国 148'
   network: tcp
   port: '1270'
-  server: 178.93.212.197
+  server: 76.9.109.71
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1690,7 +1700,7 @@ proxies:
   name: '[E] 🇺🇸 美国 149'
   network: tcp
   port: '11371'
-  server: 178.93.212.15
+  server: 76.9.109.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1700,8 +1710,8 @@ proxies:
   name: '[E] 🇺🇸 美国 150'
   network: tcp
   port: '11371'
-  server: 178.93.212.33
-  servername: xmfhlpy.com
+  server: 76.9.109.24
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1709,8 +1719,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 151'
   network: tcp
-  port: '1270'
-  server: 178.93.212.44
+  port: 1270
+  server: 76.9.109.26
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1720,7 +1730,7 @@ proxies:
   name: '[E] 🇺🇸 美国 152'
   network: tcp
   port: '11371'
-  server: 178.93.212.60
+  server: 76.9.109.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1729,8 +1739,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 153'
   network: tcp
-  port: '11371'
-  server: 178.93.212.87
+  port: 1270
+  server: 76.9.109.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1740,7 +1750,7 @@ proxies:
   name: '[E] 🇺🇸 美国 154'
   network: tcp
   port: '11371'
-  server: 207.210.125.42
+  server: 76.9.109.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1749,8 +1759,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 155'
   network: tcp
-  port: '11371'
-  server: 207.210.125.6
+  port: 11371
+  server: 76.9.109.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1760,7 +1770,7 @@ proxies:
   name: '[E] 🇺🇸 美国 156'
   network: tcp
   port: '11371'
-  server: 178.93.212.42
+  server: 76.9.109.60
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1769,8 +1779,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 157'
   network: tcp
-  port: '11371'
-  server: 207.210.125.15
+  port: '1270'
+  server: 76.9.109.62
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1780,7 +1790,7 @@ proxies:
   name: '[E] 🇺🇸 美国 158'
   network: tcp
   port: '11371'
-  server: 173.232.201.6
+  server: 172.252.128.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1790,7 +1800,7 @@ proxies:
   name: '[E] 🇺🇸 美国 159'
   network: tcp
   port: '1270'
-  server: 173.232.201.8
+  server: 172.252.128.44
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1799,8 +1809,8 @@ proxies:
   cipher: auto
   name: '[E] 🇺🇸 美国 160'
   network: tcp
-  port: '1270'
-  server: 173.232.201.26
+  port: '11371'
+  server: 172.252.128.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1810,7 +1820,7 @@ proxies:
   name: '[E] 🇺🇸 美国 161'
   network: tcp
   port: '11371'
-  server: 173.232.201.15
+  server: 178.93.212.204
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1818,331 +1828,239 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 162'
-  network: ws
-  port: '8443'
-  server: 104.27.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.213
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 163'
-  network: ws
-  port: '8443'
-  server: 104.27.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.177
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 164'
-  network: ws
-  port: '8443'
-  server: 104.21.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '1270'
+  server: 178.93.212.197
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 165'
-  network: ws
-  port: '8443'
-  server: 104.25.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 64
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 166'
-  network: ws
-  port: '8443'
-  server: 104.18.0.1
-  servername: ''
+  network: tcp
+  port: '11371'
+  server: 178.93.212.33
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 167'
-  network: ws
-  port: '8443'
-  server: 104.18.37.116
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '1270'
+  server: 178.93.212.44
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 168'
-  network: ws
-  port: '8443'
-  server: 104.19.250.20
-  servername: ''
+  network: tcp
+  port: '11371'
+  server: 178.93.212.60
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 169'
-  network: ws
-  port: '8443'
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.87
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 170'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: ''
+  network: tcp
+  port: '11371'
+  server: 207.210.125.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 171'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 207.210.125.42
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 172'
-  network: ws
-  port: '8443'
-  server: 172.67.161.144
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 207.210.125.6
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 173'
-  network: ws
-  port: '8443'
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.186
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 174'
-  network: ws
-  port: '8443'
-  server: 188.114.99.137
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 178.93.212.42
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 175'
-  network: ws
-  port: '8443'
-  server: 104.24.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 45.86.49.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 176'
-  network: ws
-  port: '8443'
-  server: 104.25.0.1
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 45.86.49.6
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 177'
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 45.86.50.6
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 178'
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: ''
+  network: tcp
+  port: '1270'
+  server: 45.86.50.17
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 179'
-  network: ws
-  port: '8443'
-  server: 104.18.19.2
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '1270'
+  server: 173.232.201.44
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 180'
-  network: ws
-  port: '8443'
-  server: 104.19.250.20
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 173.232.201.6
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 181'
-  network: ws
-  port: '8443'
-  server: 104.16.0.1
-  servername: ''
+  network: tcp
+  port: '1270'
+  server: 173.232.201.62
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 182'
-  network: ws
-  port: '8443'
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '1270'
+  server: 173.232.201.8
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 183'
-  network: ws
-  port: '8443'
-  server: 172.67.161.144
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '11371'
+  server: 173.232.201.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 184'
-  network: ws
-  port: '8443'
-  server: 172.67.84.174
-  servername: v2ray1.dozapp.xyz
+  network: tcp
+  port: '1270'
+  server: 173.232.201.26
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 185'
   network: ws
   port: '8443'
-  server: 172.64.147.239
+  server: 104.27.0.1
   servername: ''
   tls: true
   type: vmess
@@ -2156,7 +2074,7 @@ proxies:
   name: '[E] 🇺🇸 美国 186'
   network: ws
   port: '8443'
-  server: 172.64.80.1
+  server: 104.27.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -2168,6 +2086,692 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 187'
+  network: ws
+  port: '8443'
+  server: 104.21.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 188'
+  network: ws
+  port: '8443'
+  server: 104.21.57.84
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 189'
+  network: ws
+  port: '8443'
+  server: 104.21.91.53
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 190'
+  network: ws
+  port: '8443'
+  server: 104.21.91.53
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 191'
+  network: ws
+  port: '8443'
+  server: 104.24.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 192'
+  network: ws
+  port: '8443'
+  server: 104.24.200.94
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 193'
+  network: ws
+  port: '8443'
+  server: 104.25.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 194'
+  network: ws
+  port: '8443'
+  server: 104.26.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 195'
+  network: ws
+  port: '8443'
+  server: 104.17.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 196'
+  network: ws
+  port: '8443'
+  server: 104.17.77.77
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 197'
+  network: ws
+  port: '8443'
+  server: 104.17.77.77
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 198'
+  network: ws
+  port: '8443'
+  server: 104.18.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 199'
+  network: ws
+  port: '8443'
+  server: 104.18.0.181
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 200'
+  network: ws
+  port: '8443'
+  server: 104.18.19.2
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 201'
+  network: ws
+  port: '8443'
+  server: 104.18.37.116
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 202'
+  network: ws
+  port: '8443'
+  server: 104.18.37.116
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 203'
+  network: ws
+  port: '8443'
+  server: 104.18.32.47
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 204'
+  network: ws
+  port: '8443'
+  server: 104.19.250.20
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 205'
+  network: ws
+  port: '8443'
+  server: 104.16.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 206'
+  network: ws
+  port: '8443'
+  server: 162.159.140.245
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 207'
+  network: ws
+  port: '8443'
+  server: 172.67.167.78
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 208'
+  network: ws
+  port: '8443'
+  server: 172.67.167.78
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 209'
+  network: ws
+  port: '8443'
+  server: 172.67.161.144
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 210'
+  network: ws
+  port: '8443'
+  server: 172.64.147.239
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 211'
+  network: ws
+  port: '8443'
+  server: 172.64.155.209
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 212'
+  network: ws
+  port: '8443'
+  server: 172.64.80.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 213'
+  network: ws
+  port: '8443'
+  server: 172.66.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 214'
+  network: ws
+  port: '8443'
+  server: 188.114.99.137
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 215'
+  network: ws
+  port: '8443'
+  server: chatgpt.com
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 216'
+  network: ws
+  port: '8443'
+  server: 104.24.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 217'
+  network: ws
+  port: '8443'
+  server: 104.25.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 218'
+  network: ws
+  port: '8443'
+  server: 104.26.0.1
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 219'
+  network: ws
+  port: '8443'
+  server: 104.17.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 220'
+  network: ws
+  port: '8443'
+  server: 104.18.0.181
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 221'
+  network: ws
+  port: '8443'
+  server: 104.18.19.2
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 222'
+  network: ws
+  port: '8443'
+  server: 104.18.32.47
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 223'
+  network: ws
+  port: '8443'
+  server: 104.19.250.20
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 224'
+  network: ws
+  port: '8443'
+  server: 162.159.140.245
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 225'
+  network: ws
+  port: '8443'
+  server: 172.67.161.144
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 226'
+  network: ws
+  port: '8443'
+  server: 172.67.84.174
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 227'
+  network: ws
+  port: '8443'
+  server: 172.67.84.174
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 228'
+  network: ws
+  port: '8443'
+  server: 172.64.155.209
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 229'
+  network: ws
+  port: '8443'
+  server: 172.64.80.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 230'
+  network: ws
+  port: '8443'
+  server: 172.66.0.1
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 231'
+  network: ws
+  port: '8443'
+  server: 188.114.96.3
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 232'
+  network: ws
+  port: '8443'
+  server: 188.114.97.3
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 233'
+  network: ws
+  port: '8443'
+  server: 188.114.97.6
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 234'
+  network: ws
+  port: '8443'
+  server: 188.114.99.137
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 235'
+  network: ws
+  port: '8443'
+  server: chatgpt.com
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: ''
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 236'
   network: tcp
   port: '11371'
   server: 151.242.31.114
@@ -2177,7 +2781,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 188'
+  name: '[E] 🇺🇸 美国 237'
   network: tcp
   port: '11371'
   server: 151.242.31.186
@@ -2187,7 +2791,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 189'
+  name: '[E] 🇺🇸 美国 238'
   network: tcp
   port: '11371'
   server: 151.242.31.195
@@ -2197,7 +2801,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 190'
+  name: '[E] 🇺🇸 美国 239'
   network: tcp
   port: '11371'
   server: 151.242.31.132
@@ -2207,7 +2811,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 191'
+  name: '[E] 🇺🇸 美国 240'
   network: tcp
   port: 11371
   server: 151.242.31.150
@@ -2217,7 +2821,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 192'
+  name: '[E] 🇺🇸 美国 241'
   network: tcp
   port: 11371
   server: 151.242.31.42
@@ -2227,7 +2831,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 193'
+  name: '[E] 🇺🇸 美国 242'
+  network: tcp
+  port: '11371'
+  server: 151.242.31.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 243'
   network: tcp
   port: '11371'
   server: 151.242.31.69
@@ -2237,7 +2851,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 194'
+  name: '[E] 🇺🇸 美国 244'
   network: tcp
   port: '11371'
   server: 151.242.31.51
@@ -2247,7 +2861,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 195'
+  name: '[E] 🇺🇸 美国 245'
   network: tcp
   port: '11371'
   server: 151.242.31.78
@@ -2257,7 +2871,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 196'
+  name: '[E] 🇺🇸 美国 246'
   network: tcp
   port: '11371'
   server: 178.83.209.105
@@ -2267,7 +2881,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 197'
+  name: '[E] 🇺🇸 美国 247'
+  network: tcp
+  port: '11371'
+  server: 178.83.209.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 248'
   network: tcp
   port: '11371'
   server: 178.83.209.15
@@ -2277,7 +2901,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 198'
+  name: '[E] 🇺🇸 美国 249'
   network: tcp
   port: '11371'
   server: 178.83.209.150
@@ -2287,7 +2911,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 199'
+  name: '[E] 🇺🇸 美国 250'
   network: tcp
   port: '11371'
   server: 178.83.209.33
@@ -2297,7 +2921,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 200'
+  name: '[E] 🇺🇸 美国 251'
   network: tcp
   port: '11371'
   server: 178.83.209.78
@@ -2307,17 +2931,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 201'
-  network: tcp
-  port: 11371
-  server: 151.242.31.168
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 202'
+  name: '[E] 🇺🇸 美国 252'
   network: tcp
   port: '11371'
   server: 178.83.209.96
@@ -2325,8 +2939,38 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 253'
+  network: tcp
+  port: '11371'
+  server: 185.230.230.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 254'
+  network: tcp
+  port: '11371'
+  server: 151.242.31.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 255'
+  network: tcp
+  port: 11371
+  server: 151.242.31.168
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: '[F] 🇺🇸 美国 203'
+  name: '[F] 🇺🇸 美国 256'
   network: ws
   port: 443
   reality-opts:
@@ -2346,7 +2990,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇺🇸 美国 204'
+  name: '[F] 🇺🇸 美国 257'
   network: ws
   port: 443
   reality-opts:
@@ -2366,7 +3010,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇺🇸 美国 205'
+  name: '[F] 🇺🇸 美国 258'
   network: ws
   port: 443
   reality-opts:
@@ -2386,7 +3030,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇺🇸 美国 206'
+  name: '[F] 🇺🇸 美国 259'
   network: ws
   port: 443
   reality-opts:
@@ -2407,7 +3051,7 @@ proxies:
     v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
-  name: '[F] 🇺🇸 美国 207'
+  name: '[F] 🇺🇸 美国 260'
   port: 1270
   server: 82.110.49.17
   servername: xmfhlpy.com
@@ -2418,7 +3062,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇺🇸 美国 208'
+  name: '[G] 🇺🇸 美国 261'
   network: ws
   port: 443
   reality-opts:
@@ -2435,7 +3079,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇺🇸 美国 209'
+  name: '[G] 🇺🇸 美国 262'
   network: ws
   port: 443
   reality-opts:
@@ -2452,7 +3096,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇺🇸 美国 210'
+  name: '[G] 🇺🇸 美国 263'
   network: ws
   port: 443
   reality-opts:
@@ -2469,7 +3113,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇺🇸 美国 211'
+  name: '[G] 🇺🇸 美国 264'
   network: ws
   port: 443
   reality-opts:
@@ -2486,7 +3130,7 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: '[G] 🇺🇸 美国 212'
+  name: '[G] 🇺🇸 美国 265'
   network: tcp
   port: '1270'
   server: 82.110.49.17
@@ -2494,64 +3138,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 213'
-  port: 1270
-  server: 185.155.103.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 214'
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇺🇸 美国 215'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.169
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[H] 🇺🇸 美国 216'
-  network: raw
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 173.232.182.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - alterId: '0'
   cipher: auto
-  name: '[H] 🇺🇸 美国 217'
+  name: '[H] 🇺🇸 美国 266'
   network: tcp
-  port: 11371
-  server: 176.126.194.24
+  port: '1270'
+  server: 173.232.182.44
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -2559,193 +3151,23 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[H] 🇺🇸 美国 218'
-  network: tcp
-  port: 1270
-  server: 176.126.194.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+- name: '[H] 🇺🇸 美国 268'
+  password: 1b609740-eec2-11ef-8543-f23c93136cb3
+  port: 443
+  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[H] 🇺🇸 美国 219'
-  network: tcp
-  port: 11371
-  server: 176.126.194.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 220'
-  network: tcp
-  port: 11371
-  server: 176.126.194.42
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 221'
-  network: tcp
-  port: 1270
-  server: 40.27.216.71
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: chrome
-  name: '[H] 🇺🇸 美国 222'
-  network: ws
-  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
-  port: '443'
-  server: 185.18.250.252
-  skip-cert-verify: false
-  sni: unnes.ac.id.r3xxe.eu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.87 Safari/537.36
-    path: /au-mt
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 223'
-  port: 1270
-  server: 173.232.182.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 224'
-  port: 1270
-  server: 173.232.182.98
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 225'
-  port: 11371
-  server: 173.232.182.168
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] 🇺🇸 美国 227'
-  network: xhttp
-  port: '443'
-  server: u6.000000805.kdns.fr
-  servername: u6.000000805.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-  xhttp-opts:
-    host: u6.000000805.kdns.fr
-    mode: auto
-    path: /ZDHKVKJ11njw4WRzm
-  xudp: true
-- alpn:
-  - h3
-  client-fingerprint: unsafe
-  encryption: none
-  name: '[H] 🇺🇸 美国 228'
-  network: xhttp
-  port: '443'
-  server: 188.114.98.0
-  servername: h3.1xu.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-  xhttp-opts:
-    host: h3.1xu.ccwu.cc
-    mode: auto
-    path: /kF81GTyEIKl5kCFh9lbczbn
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇺🇸 美国 229'
-  port: 11371
-  server: 173.232.182.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '[H] 🇺🇸 美国 230'
-  network: ws
-  port: '443'
-  server: 181.36.229.212
-  servername: 1.proxy2.us.ci.
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  ws-opts:
-    headers:
-      Host: 1.proxy2.us.ci.
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.139 Safari/537.36
-    path: /?ed=2560
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[H] 🇺🇸 美国 231'
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 76.9.109.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  type: http
+  username: 1b609740-eec2-11ef-8543-f23c93136cb3
 - cipher: aes-256-gcm
-  name: '[I] 🇺🇸 美国 232'
+  name: '[I] 🇺🇸 美国 269'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 40.27.216.9
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[I] 🇺🇸 美国 233'
+  name: '[I] 🇺🇸 美国 270'
   network: tcp
   port: '11371'
   server: 173.232.182.123
@@ -2755,7 +3177,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 234'
+  name: '[I] 🇺🇸 美国 271'
   network: tcp
   port: 52014
   reality-opts:
@@ -2768,7 +3190,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 235'
+  name: '[I] 🇺🇸 美国 272'
   network: tcp
   port: 52014
   reality-opts:
@@ -2781,7 +3203,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 236'
+  name: '[I] 🇺🇸 美国 273'
   network: tcp
   port: 52014
   reality-opts:
@@ -2794,7 +3216,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 237'
+  name: '[I] 🇺🇸 美国 274'
   network: tcp
   port: 52014
   reality-opts:
@@ -2806,7 +3228,7 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 238'
+  name: '[I] 🇺🇸 美国 275'
   network: tcp
   port: 52014
   reality-opts:
@@ -2817,8 +3239,21 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[I] 🇺🇸 美国 276'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 173.232.182.169
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 239'
+  name: '[I] 🇺🇸 美国 277'
   network: tcp
   port: 52014
   reality-opts:
@@ -2831,7 +3266,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 240'
+  name: '[I] 🇺🇸 美国 278'
   network: tcp
   port: 52014
   reality-opts:
@@ -2848,7 +3283,7 @@ proxies:
     path: '%2F'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 241'
+  name: '[I] 🇺🇸 美国 279'
   network: tcp
   port: 52014
   reality-opts:
@@ -2860,7 +3295,7 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 242'
+  name: '[I] 🇺🇸 美国 280'
   network: tcp
   port: 52014
   reality-opts:
@@ -2873,7 +3308,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[I] 🇺🇸 美国 243'
+  name: '[I] 🇺🇸 美国 281'
   network: tcp
   port: 52014
   reality-opts:

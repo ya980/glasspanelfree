@@ -66,9 +66,20 @@ proxies:
   type: vless
   udp: true
   uuid: 160f4020-4f32-4f6f-9d69-f45cd0089d49
-- name: '[H] 🇭🇰 香港 07'
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  type: socks5
-  username: socks
+- fingerprint: ''
+  name: '[H] 🇭🇰 香港 07'
+  password: 0324fbc29561
+  port: '443'
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+  username: 0324fbc29561
+- name: '[H] 🇭🇰 香港 08'
+  password: ''
+  port: '8080'
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+  username: ''

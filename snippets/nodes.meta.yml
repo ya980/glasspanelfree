@@ -1,4 +1,12 @@
 proxies:
+- name: '[C] 🌍 其它地区 01'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 171.22.183.158
+  skip-cert-verify: false
+  sni: 171.22.183.158
+  tls: false
+  type: hysteria2
 - name: '[C] SE 01'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -13,14 +21,7 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: '[C] SE 02'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  sni: 91.211.27.231
-  tls: false
-  type: hysteria2
-- name: '[C] 🌍 其它地区 01'
+- name: '[C] 🇷🇺 俄罗斯 01'
   obfs: salamander
   obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
   password: '1798449136'
@@ -38,30 +39,16 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: '[C] 🇺🇸 美国 01'
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  sni: hysteria2.local,us
-  tls: false
-  type: hysteria2
-- name: '[C] SE 03'
+- name: '[C] SE 02'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
   sni: sin.wolfrzb.com
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 03'
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  port: 8443
-  server: 104.165.205.42
-  sni: speedtestmark.com
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[C] 🌍 其它地区 04'
+  name: '[C] 🌍 其它地区 03'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -71,7 +58,7 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 05'
+- name: '[C] 🌍 其它地区 04'
   obfs: salamander
   obfs-password: uw9b2qq5rx
   password: 6aab8efdf13945829ae3699c342be406
@@ -81,7 +68,7 @@ proxies:
   sni: fiproxy1.lockdwn.com
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 06'
+- name: '[C] 🌍 其它地区 05'
   obfs: salamander
   obfs-password: ovhugc2itg9w5jyx
   password: 71rv8razg7dylovi
@@ -91,7 +78,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 07'
+- name: '[C] 🌍 其它地区 06'
   password: AJ02ZEa6nTedX4HpVsdk
   port: 8444
   server: 176.122.142.220
@@ -99,7 +86,7 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 08'
+- name: '[C] 🌍 其它地区 07'
   obfs: salamander
   obfs-password: KevinZakarian
   password: KevinZakarian
@@ -109,7 +96,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 09'
+- name: '[C] 🌍 其它地区 08'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -119,12 +106,22 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 10'
+- name: '[C] 🌍 其它地区 09'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJEy
   port: 36264
   server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[C] 🌍 其它地区 10'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -132,9 +129,9 @@ proxies:
 - name: '[C] 🌍 其它地区 11'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VPNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: VpNJEy
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -142,44 +139,14 @@ proxies:
 - name: '[C] 🌍 其它地区 12'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VPNJey
-  port: 36264
-  server: 179.61.138.145
+  password: VpNJEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
 - name: '[C] 🌍 其它地区 13'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VPNJey
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[C] 🌍 其它地区 14'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VpNJEy
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[C] 🌍 其它地区 15'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VpNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[C] 🌍 其它地区 16'
   obfs: salamander
   obfs-password: 4c4140ccb4e89dafc64f531869838f1c
   password: Vpndanger
@@ -189,7 +156,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 17'
+- name: '[C] 🌍 其它地区 14'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
   password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -199,7 +166,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 18'
+- name: '[C] 🌍 其它地区 15'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
   password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -209,15 +176,40 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
+- name: '[C] 🌍 其它地区 16'
+  obfs: salamander
+  obfs-password: fe48bbe32a51b1d698dcd26fda33dcb3
+  password: cust-2530ca
+  port: 443
+  server: 193.24.105.201
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '[C] SE 03'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: 50.7.38.243
+  sni: promo.betust.net
+  tls: false
+  type: hysteria2
 - name: '[C] SE 04'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
-  skip-cert-verify: false
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 19'
+- name: '[C] 🌍 其它地区 17'
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+  password: kimvkvwo4gmzidpy
+  port: 27822
+  server: dl.shayanshopsoftnew.ir
+  sni: dl.shayanshopsoftnew.ir
+  tls: false
+  type: hysteria2
+- name: '[C] 🌍 其它地区 18'
   obfs: salamander
   obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
   password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
@@ -227,7 +219,7 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 20'
+- name: '[C] 🌍 其它地区 19'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEY
@@ -237,12 +229,22 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '[C] 🌍 其它地区 21'
+- name: '[C] 🌍 其它地区 20'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[C] 🌍 其它地区 21'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJEy
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -251,8 +253,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEy
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -260,9 +262,9 @@ proxies:
 - name: '[C] 🌍 其它地区 23'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vPNJey
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -271,8 +273,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJey
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -280,9 +282,9 @@ proxies:
 - name: '[C] 🌍 其它地区 25'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJey
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vPNjEy
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -291,8 +293,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNjEy
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -300,9 +302,9 @@ proxies:
 - name: '[C] 🌍 其它地区 27'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNjEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpNJEY
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -311,8 +313,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJEY
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -320,9 +322,9 @@ proxies:
 - name: '[C] 🌍 其它地区 29'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpNJEy
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -331,8 +333,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJEy
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -340,9 +342,9 @@ proxies:
 - name: '[C] 🌍 其它地区 31'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpNJey
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -351,8 +353,8 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
-  port: 36264
-  server: 179.61.138.145
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -360,7 +362,17 @@ proxies:
 - name: '[C] 🌍 其它地区 33'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJey
+  password: vpnJEY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[C] 🌍 其它地区 34'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnJEY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -368,25 +380,21 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] 🇭🇰 香港 01'
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
+  password: 40639730-e027-11ea-87ad-f23c913c8d2b
   port: 443
-  server: 19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com
+  server: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
   skip-cert-verify: true
-  sni: 19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com
+  sni: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
   tls: false
   type: hysteria2
 - name: '[D] 🇭🇰 香港 02'
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
+  password: 40639730-e027-11ea-87ad-f23c913c8d2b
   port: 443
-  server: f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com
+  server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
+  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: chrome
-  name: '[D] 🌍 其它地区 34'
+- name: '[D] 🇺🇸 美国 01'
   password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   port: 25005
   server: daa92e0e9a3f276b529e6a07.excloud.fun
@@ -398,13 +406,12 @@ proxies:
   name: '[D] 🇺🇸 美国 02'
   password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   port: 25002
-  server: 48.103.175.134
+  server: dad711b3142c029c8dafed1a.excloud.fun
+  skip-cert-verify: true
   sni: dad711b3142c029c8dafed1a.excloud.fun
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '[D] 🇺🇸 美国 03'
+- name: '[D] 🇺🇸 美国 03'
   password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   port: 25002
   server: dad711b3142c029c8dafed1a.excloud.fun
@@ -416,121 +423,81 @@ proxies:
   cipher: auto
   name: '[D] 🌍 其它地区 35'
   network: tcp
-  port: '1270'
-  server: 164.37.216.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🌍 其它地区 36'
-  network: tcp
-  port: '1270'
-  server: 95.134.118.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🌍 其它地区 37'
-  network: tcp
   port: '11371'
-  server: 95.134.118.6
+  server: 202.50.253.96
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🌍 其它地区 38'
-  network: tcp
-  port: '11371'
-  server: 202.50.253.51
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🌍 其它地区 39'
-  network: tcp
-  port: '443'
-  server: 176.53.17.122
-  servername: free.ertebatgoostar.ir
-  tls: true
-  type: vmess
-  uuid: 673a94f7-504e-43cc-8e4e-6c38086e696e
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 04'
   network: ws
   port: '443'
-  server: 104.27.0.1
-  servername: ''
+  server: 104.16.0.1
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 05'
   network: ws
   port: '443'
   server: 104.17.136.198
-  servername: ''
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 06'
   network: ws
   port: '443'
   server: 172.64.229.21
-  servername: ''
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
+      Host: ''
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 07'
   network: ws
   port: '443'
-  server: 188.114.99.137
-  servername: ''
+  server: 172.64.229.21
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 08'
   network: ws
   port: '443'
-  server: 104.16.0.1
-  servername: ''
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
@@ -573,7 +540,7 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 12'
@@ -635,14 +602,14 @@ proxies:
   name: '[D] 🇺🇸 美国 16'
   network: ws
   port: '443'
-  server: 104.21.7.133
-  servername: vmess.lbw666.dpdns.org
+  server: 104.27.0.1
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
@@ -656,21 +623,21 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 18'
   network: ws
   port: '443'
-  server: 172.64.229.21
+  server: 104.21.7.133
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
@@ -684,11 +651,25 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+      Host: ''
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 20'
+  network: ws
+  port: '443'
+  server: 172.64.229.21
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇺🇸 美国 21'
   network: ws
   port: '443'
   server: 172.66.0.1
@@ -702,24 +683,10 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 21'
-  network: ws
-  port: '443'
-  server: 172.66.0.1
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
   name: '[D] 🇺🇸 美国 22'
   network: ws
   port: '443'
-  server: 172.66.203.67
+  server: 172.66.0.1
   servername: ''
   tls: true
   type: vmess
@@ -741,21 +708,21 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 24'
   network: ws
   port: '443'
-  server: 172.67.152.183
-  servername: vmess.lbw666.dpdns.org
+  server: 172.66.203.67
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
-    path: /ws
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 25'
@@ -769,10 +736,24 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 26'
+  network: ws
+  port: '443'
+  server: 172.67.152.183
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇺🇸 美国 27'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -786,7 +767,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 27'
+  name: '[D] 🇺🇸 美国 28'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -800,24 +781,10 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 28'
-  network: ws
-  port: '443'
-  server: 188.114.96.3
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
   name: '[D] 🇺🇸 美国 29'
   network: ws
   port: '443'
-  server: 188.114.99.137
+  server: 188.114.96.3
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -831,7 +798,7 @@ proxies:
   name: '[D] 🇺🇸 美国 30'
   network: ws
   port: '443'
-  server: cf.090227.xyz
+  server: 188.114.99.137
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -839,27 +806,27 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 31'
   network: ws
   port: '443'
-  server: cf.090227.xyz
-  servername: ''
+  server: 188.114.99.137
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 32'
   network: ws
   port: '443'
-  server: cf.0sm.com
+  server: cf.090227.xyz
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -873,15 +840,15 @@ proxies:
   name: '[D] 🇺🇸 美国 33'
   network: ws
   port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
+  server: cf.090227.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
-    path: /ws
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 34'
@@ -894,14 +861,14 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 35'
   network: ws
   port: '443'
-  server: cf.877771.xyz
+  server: cf.0sm.com
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -915,7 +882,7 @@ proxies:
   name: '[D] 🇺🇸 美国 36'
   network: ws
   port: '443'
-  server: cf.877771.xyz
+  server: cf.0sm.com
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -929,6 +896,34 @@ proxies:
   name: '[D] 🇺🇸 美国 37'
   network: ws
   port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇺🇸 美国 38'
+  network: ws
+  port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇺🇸 美国 39'
+  network: ws
+  port: '443'
   server: 104.21.7.133
   servername: vmess.lbw666.dpdns.org
   tls: true
@@ -940,7 +935,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 38'
+  name: '[D] 🇺🇸 美国 40'
   network: ws
   port: '443'
   server: 104.21.80.180
@@ -954,7 +949,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 39'
+  name: '[D] 🇺🇸 美国 41'
   network: ws
   port: '443'
   server: 104.21.80.180
@@ -968,7 +963,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 40'
+  name: '[D] 🇺🇸 美国 42'
   network: ws
   port: '443'
   server: 104.24.0.1
@@ -982,7 +977,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 41'
+  name: '[D] 🇺🇸 美国 43'
   network: ws
   port: '443'
   server: 104.17.0.1
@@ -996,7 +991,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 42'
+  name: '[D] 🇺🇸 美国 44'
   network: ws
   port: '443'
   server: 104.17.0.1
@@ -1010,7 +1005,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 43'
+  name: '[D] 🇺🇸 美国 45'
   network: ws
   port: '443'
   server: 172.67.156.116
@@ -1024,21 +1019,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 44'
-  network: ws
-  port: '443'
-  server: 172.64.229.21
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 45'
+  name: '[D] 🇺🇸 美国 46'
   network: ws
   port: '443'
   server: 172.66.203.67
@@ -1052,7 +1033,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 46'
+  name: '[D] 🇺🇸 美国 47'
   network: ws
   port: '443'
   server: 188.114.96.3
@@ -1066,7 +1047,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 47'
+  name: '[D] 🇺🇸 美国 48'
   network: ws
   port: '443'
   server: cf.877771.xyz
@@ -1078,20 +1059,6 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 48'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[D] 🇺🇸 美国 49'
@@ -1124,8 +1091,8 @@ proxies:
   cipher: auto
   name: '[D] 🇺🇸 美国 51'
   network: tcp
-  port: '11371'
-  server: 173.232.182.114
+  port: '1270'
+  server: 173.232.182.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1134,56 +1101,6 @@ proxies:
   cipher: auto
   name: '[D] 🇺🇸 美国 52'
   network: tcp
-  port: '1270'
-  server: 173.232.182.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 53'
-  network: tcp
-  port: 1270
-  server: 173.232.182.89
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 54'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.159
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 55'
-  network: tcp
-  port: '11371'
-  server: 45.43.206.132
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 56'
-  network: tcp
-  port: '1270'
-  server: 45.43.206.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 57'
-  network: tcp
   port: '11371'
   server: 68.67.199.24
   servername: xmfhlpy.com
@@ -1191,28 +1108,8 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 58'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.206
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 59'
-  network: tcp
-  port: '1270'
-  server: 68.67.199.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
   cipher: aes-128-gcm
-  name: '[D] 🇺🇸 美国 60'
+  name: '[D] 🇺🇸 美国 53'
   network: ws
   port: '443'
   server: openai.com
@@ -1225,113 +1122,33 @@ proxies:
       Host: raising-brunette-pointing-orbit.trycloudflare.com
     path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
 - alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 61'
-  network: tcp
-  port: '1270'
-  server: 76.9.109.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 62'
-  network: tcp
-  port: 1270
-  server: 76.9.109.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 63'
-  network: tcp
-  port: '1270'
-  server: 76.9.109.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 64'
-  network: tcp
-  port: 11371
-  server: 76.9.109.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 65'
-  network: tcp
-  port: '11371'
-  server: 76.9.109.51
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 66'
-  network: tcp
-  port: '11371'
-  server: 173.232.201.60
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 67'
-  network: tcp
-  port: '11371'
-  server: 151.242.31.105
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇺🇸 美国 68'
-  network: tcp
-  port: '11371'
-  server: 151.242.31.159
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇨🇦 加拿大 01'
+  cipher: aes-128-gcm
+  name: '[D] 🇺🇸 美国 54'
   network: ws
   port: '443'
-  server: proud-serves-broadband-covering.trycloudflare.com
+  server: 172.64.154.211
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  ws-opts:
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇺🇸 美国 55'
+  network: ws
+  port: '8443'
+  server: 172.64.80.1
   servername: ''
   tls: true
   type: vmess
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: proud-serves-broadband-covering.trycloudflare.com
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇨🇦 加拿大 02'
-  network: ws
-  port: '443'
-  server: proud-serves-broadband-covering.trycloudflare.com
-  servername: proud-serves-broadband-covering.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
   name: '[D] 🇭🇰 香港 03'
@@ -1373,7 +1190,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: '[E] 🇺🇸 美国 69'
+- name: '[E] 🇺🇸 美国 56'
   network: ws
   port: 443
   reality-opts:
@@ -1427,7 +1244,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[E] 🇺🇸 美国 70'
+- name: '[E] 🇺🇸 美国 57'
   network: ws
   port: 443
   reality-opts:
@@ -1474,7 +1291,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[E] 🇺🇸 美国 71'
+- name: '[E] 🇺🇸 美国 58'
   network: ws
   port: 443
   reality-opts:
@@ -1493,7 +1310,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[E] 🇺🇸 美国 72'
+- name: '[E] 🇺🇸 美国 59'
   network: ws
   port: 443
   reality-opts:
@@ -1632,7 +1449,7 @@ proxies:
   udp: true
   uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
 - flow: xtls-rprx-vision
-  name: '[E] 🌍 其它地区 40'
+  name: '[E] 🌍 其它地区 36'
   network: tcp
   port: 443
   reality-opts:
@@ -1648,7 +1465,7 @@ proxies:
   uuid: f5c27034-2bb1-4ed4-852f-807376286b78
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 73'
+  name: '[E] 🇺🇸 美国 60'
   port: 1270
   server: 176.116.35.17
   servername: xmfhlpy.com
@@ -1658,7 +1475,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[E] 🇺🇸 美国 74'
+  name: '[E] 🇺🇸 美国 61'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.122.186.45
@@ -1681,7 +1498,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[F] 🇺🇸 美国 75'
+  name: '[F] 🇺🇸 美国 62'
   network: ws
   port: 443
   reality-opts:
@@ -1713,7 +1530,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[F] 🇺🇸 美国 76'
+  name: '[F] 🇺🇸 美国 63'
   network: ws
   port: 443
   reality-opts:
@@ -1745,7 +1562,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[F] 🇺🇸 美国 77'
+  name: '[F] 🇺🇸 美国 64'
   network: ws
   port: 443
   reality-opts:
@@ -1761,7 +1578,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[F] 🇺🇸 美国 78'
+  name: '[F] 🇺🇸 美国 65'
   network: ws
   port: 443
   reality-opts:
@@ -1826,7 +1643,7 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: '[F] 🇺🇸 美国 79'
+  name: '[F] 🇺🇸 美国 66'
   network: tcp
   port: '1270'
   server: 176.116.35.17
@@ -1834,200 +1651,65 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: '[G] 🌍 其它地区 41'
-  port: 1270
-  server: 188.191.111.58
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇩🇪 德国 01'
-  port: 1270
-  server: 151.242.31.179
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇩🇪 德国 02'
-  port: 11371
-  server: 64.204.147.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇩🇪 德国 03'
-  port: 1270
-  server: 151.242.31.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[G] 🇺🇸 美国 80'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.27
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🌍 其它地区 42'
-  port: 11371
-  server: 202.50.253.141
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[G] 🌍 其它地区 43'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.27
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  name: '[G] 🇷🇺 俄罗斯 01'
-  network: xhttp
-  port: 443
-  server: 82.147.74.6
-  servername: cdn-3.musicboss.eu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
-  xhttp-opts:
-    host: cdn-3.musicboss.eu
-    mode: packet-up
-    path: /api/media/8f2945f2e3ff
-    sc-max-each-post-bytes: 8193
-    uplink-data-key: x-edge-data
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 100-1000
-    x-padding-header: X-Cache
-    x-padding-key: _dc
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 81'
-  port: 1270
-  server: 76.9.109.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[G] 🌍 其它地区 44'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 202.50.253.137
-  type: ss
-  udp: true
-- encryption: none
-  name: '[G] 🌍 其它地区 45'
+  name: '[G] 🌍 其它地区 37'
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: 'e1fe01eaac657173'
-  server: 164.5.225.125
-  servername: 55661dt.nl9.hopnode.icu
+  port: '1270'
+  server: 151.242.20.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: '[G] 🌍 其它地区 38'
+  password: None
+  port: 9443
+  server: 185.164.35.16
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
   x-toolall-mihomo: true
-  xudp: true
+- name: '[G] 🌍 其它地区 39'
+  port: 443
+  server: 37.120.156.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[G] 🇨🇳 台湾 05'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - alpn:
-  - http/1.1
-  encryption: none
-  name: '[G] 🌍 其它地区 46'
-  network: ws
-  port: '2096'
-  server: moadab-bash-lashi.dunnexa.ir
-  servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: '[G] 🇺🇸 美国 67'
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+- name: '[G] 🇺🇸 美国 68'
+  port: 443
+  server: 68.235.56.59
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 76603821-674f-4381-9cac-6c1d69d01d76
-  ws-opts:
-    headers:
-      Host: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-- encryption: none
-  name: '[G] 🇩🇪 德国 04'
-  network: xhttp
-  port: '443'
-  server: rsvnor.oi6nyeiv51.h1cloud.lol
-  servername: rsvnor.oi6nyeiv51.h1cloud.lol
-  tls: true
-  type: vless
-  udp: true
-  uuid: ac070cea-12f5-418b-8f13-c373835f83f0
-  xhttp-opts:
-    host: rsvnor.oi6nyeiv51.h1cloud.lol
-    mode: packet-up
-    path: /api/v1/bs188248/sync/
-    reuse-settings:
-      c-max-reuse-times: 36-96
-      h-keep-alive-period: 15
-      h-max-request-times: 320-640
-      h-max-reusable-secs: 720-1800
-      max-concurrency: '0'
-      max-connections: '8'
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 15
-    uplink-chunk-size: 4096
-    uplink-data-key: X-Media-Chunk
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 96-1040
-    x-padding-header: X-Media-Token
-    x-padding-key: _t
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-  xudp: true
-- grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  name: '[G] 🌍 其它地区 47'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: '50a749f0eccb628c'
-  server: 15b171g.nl7.h1clayd.click
-  servername: 15b171g.nl7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xudp: true
-- encryption: none
-  flow: xtls-rprx-vision
-  name: '[G] 🇩🇪 德国 05'
+  type: http
+- flow: xtls-rprx-vision
+  name: '[H] 🇯🇵 日本 13'
   network: tcp
   port: 443
   reality-opts:
@@ -2038,889 +1720,10 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: vless
-  udp: true
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  xudp: true
-- encryption: none
-  flow: xtls-rprx-vision
-  name: '[G] 🇩🇪 德国 06'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: 'eb3f70d5c2adb308'
-  server: 170.62.194.103
-  servername: anytype.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  xudp: true
-- encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
-  name: '[G] 🇩🇪 德国 07'
-  network: ws
-  port: '443'
-  server: bsay.de
-  servername: bsay.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
-  ws-opts:
-    headers:
-      Host: botw.ircloud.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /ss
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: '[G] 🇩🇪 德国 08'
-  network: xhttp
-  port: '443'
-  server: fastly2.mobilekiyani.ir
-  servername: cdn.akamai.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ff0c673b-fffc-4c11-bfbb-76c17ae8b5f6
-  xhttp-opts:
-    host: gage.global.ssl.fastly.net
-    mode: auto
-    path: /
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[G] 🇩🇪 德国 09'
-  network: tcp
-  port: '1270'
-  server: 64.204.147.197
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[G] 🇩🇪 德国 10'
-  network: tcp
-  port: '11371'
-  server: 151.242.31.141
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - alterId: 0
   cipher: auto
-  name: '[G] 🇩🇪 德国 11'
-  network: tcp
-  port: 11371
-  server: 151.242.31.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 82'
-  network: tcp
-  port: '11371'
-  server: 185.122.130.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[G] 🇺🇸 美国 83'
-  network: tcp
-  port: 1270
-  server: 40.27.216.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: '[G] 🇺🇸 美国 84'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.18
-  type: ss
-- cipher: aes-256-gcm
-  name: '[G] 🌍 其它地区 48'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.9
-  type: ss
-- cipher: aes-256-gcm
-  name: '[G] 🇩🇪 德国 12'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.81
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇩🇪 德国 13'
-  port: 11371
-  server: 64.204.147.249
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 85'
-  port: 11371
-  server: 185.122.130.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[G] 🇩🇪 德国 14'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.18
-  type: ss
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: '[G] 🇫🇷 法国 02'
-  port: 33221
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: '[G] 🇭🇰 香港 07'
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- name: '[G] 🌍 其它地区 49'
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[G] 🇩🇪 德国 15'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: '[G] 🇫🇷 法国 03'
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: '[G] 🇸🇬 新加坡 02'
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 86'
-  port: 11371
-  server: 173.232.182.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[G] 🇩🇪 德国 16'
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[G] 🌍 其它地区 50'
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[G] 🌍 其它地区 51'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[G] 🌍 其它地区 52'
-  password: None
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[G] 🇩🇪 德国 17'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🌍 其它地区 53'
-  port: 11371
-  server: 185.164.175.133
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[G] 🌍 其它地区 54'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 202.50.253.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - h2
-  - http/1.1
-  name: '[G] 🇯🇵 日本 13'
-  password: 1aec6745-e793-4326-9b0a-486175a8adb8
-  port: 51299
-  server: taiji.lol
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: '[G] 🌍 其它地区 55'
-  password: ''
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: '[G] 🇺🇸 美国 87'
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- name: '[G] 🇺🇸 美国 88'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 56'
-  password: ''
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 57'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[G] 🇺🇸 美国 89'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[G] 🇺🇸 美国 90'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[G] 🇺🇸 美国 91'
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 58'
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[G] 🇺🇸 美国 92'
-  password: ''
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🇺🇸 美国 93'
-  password: ''
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 59'
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 60'
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: '[G] 🇺🇸 美国 94'
-  password: ''
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 61'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[G] 🇺🇸 美国 95'
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-- name: '[G] 🌍 其它地区 62'
-  password: ''
-  port: 9443
-  server: 38.165.231.71
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 63'
-  port: 443
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: '361d0dd59c70516f'
-  server: 5d0319t.nl7.h1clayd.click
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  sni: 5d0319t.nl7.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: '[G] 🇺🇸 美国 96'
-  port: 20022
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 64'
-  port: 443
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: 'e1fe01eaac657173'
-  server: 164.5.225.144
-  servername: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: false
-  sni: 55661dt.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  x-toolall-mihomo: true
-- name: '[G] 🌍 其它地区 65'
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.140
-  type: socks5
-  username: ks878449260d
-- name: '[G] 🌍 其它地区 66'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: '[G] 🇯🇵 日本 14'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-- name: '[G] 🌍 其它地区 67'
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  type: socks5
-  username: UBXich0K
-- name: '[G] 🇯🇵 日本 15'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-- name: '[G] 🌍 其它地区 68'
-  password: KzL82W3E
-  port: 62000
-  server: 198.87.102.86
-  type: socks5
-  username: Q7rN4d2S
-- fingerprint: ''
-  name: '[G] 🇭🇰 香港 08'
-  password: 0324fbc29561
-  port: '443'
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: 0324fbc29561
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  encryption: none
-  name: '[G] 🇺🇸 美国 97'
-  network: xhttp
-  port: '443'
-  server: rrrrrrrr.260920-006.ccwu.cc
-  servername: rrrrrrrr.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[G] 🇺🇸 美国 98'
-  network: xhttp
-  port: '443'
-  server: r.r0-4.cc.cd
-  servername: r.r0-4.cc.cd
-  tls: true
-  type: vless
-  udp: true
-  uuid: da988d4c-540f-4719-896e-a878812bad69
-  xhttp-opts:
-    host: r.r0-4.cc.cd
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '[G] 🇺🇸 美国 100'
-  network: xhttp
-  port: '443'
-  server: 104.21.62.185
-  servername: bb.1111-08.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-  xudp: true
-- name: '[G] 🇯🇵 日本 16'
-  password: J5rM2xL9
-  port: '42000'
-  server: 103.248.150.238
-  skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
-- client-fingerprint: firefox
-  encryption: none
-  name: '[G] 🌍 其它地区 69'
-  network: xhttp
-  port: '443'
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: '316b961d2852d759'
-  server: 164.5.225.144
-  servername: ba59b8x.nl9.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  xhttp-opts:
-    path: /62dd00a41072
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 101'
-  network: tcp
-  port: 1270
-  server: 176.126.194.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: '[G] 🇺🇸 美国 102'
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: '[G] 🇨🇳 中国 01'
-  port: 928
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.23
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
-  mtu: 1420
-  name: '[G] 🇨🇳 中国 02'
-  port: 878
-  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  server: 8.6.112.100
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: '[G] 🇨🇳 中国 03'
-  port: 955
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.100
-  type: wireguard
-  udp: true
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: '[G] 🇨🇳 中国 04'
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: AF2nx4tmsO5yJFZHnTkUxGAcnWMhKUWrhfCgJJ79Ylg=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 4
-  - 150
-  - 196
-  server: 162.159.192.3
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: '[G] 🇨🇳 中国 05'
-  persistent-keepalive: '5'
-  port: 2408
-  private-key: GGdi0j+S7ypUOCm+Rj/h5R3ifRHRyQHcKkK8rZeE+Ho=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 247
-  - 153
-  - 203
-  server: 162.159.192.6
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: '[G] 🇨🇳 中国 06'
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 125
-  - 168
-  - 120
-  server: 162.159.192.7
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: '[G] 🌍 其它地区 70'
-  persistent-keepalive: '5'
-  port: 2408
-  private-key: QA9tXp3mpp1GVAmE1wF/KAI4vT/pj6QaLaY4Lt1sXV0=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 149
-  - 115
-  - 173
-  server: 162.159.192.5
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- name: '[G] 🌍 其它地区 71'
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- alpn:
-  - h2
-  encryption: none
-  name: '[G] 🇺🇸 美国 103'
-  network: xhttp
-  port: '443'
-  server: sssssss.qw14.kdns.fr
-  servername: sssssss.qw14.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  xhttp-opts:
-    host: sssssss.qw14.kdns.fr
-    mode: auto
-    path: /0eKnWgE6daSzKsF8HiqLbm
-  xudp: true
-- encryption: none
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-  name: '[G] 🌍 其它地区 72'
-  network: grpc
-  port: '443'
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: '5bdc33e6167b1475'
-  server: ec5a2bg.es2.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  xudp: true
-- name: '[G] 🇭🇰 香港 09'
-  password: ''
-  port: '8080'
-  server: 34.96.238.40
-  skip-cert-verify: true
-  type: http
-  username: ''
-- alpn:
-  - h2
-  encryption: none
-  name: '[G] 🇺🇸 美国 104'
-  network: xhttp
-  port: '443'
-  server: sssss.qw14.kdns.fr
-  servername: sssss.qw14.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  xhttp-opts:
-    host: sssss.qw14.kdns.fr
-    mode: auto
-    path: /lvKbz0Hvz8bNnHQaCDd
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[G] 🇨🇦 加拿大 03'
-  network: tcp
-  port: '1270'
-  server: 178.93.212.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[G] 🇺🇸 美国 105'
-  network: tcp
-  port: '11371'
-  server: 185.122.130.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: '[G] 🌍 其它地区 73'
-  password: ''
-  port: '443'
-  server: 37.120.156.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '[G] 🌍 其它地区 74'
-  password: ''
-  port: '443'
-  server: 149.22.86.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '[G] 🌍 其它地区 75'
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: '[G] 🌍 其它地区 76'
-  password: ''
-  port: '9443'
-  server: 185.165.170.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇨🇦 加拿大 04'
+  name: '[H] 🇨🇦 加拿大 01'
   network: tcp
   port: 1270
   server: 178.93.212.206
@@ -2930,7 +1733,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[I] 🇩🇪 德国 18'
+  name: '[H] 🇩🇪 德国 01'
   network: tcp
   port: 11371
   server: 64.204.147.42
@@ -2939,14 +1742,14 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[I] 🇩🇪 德国 19'
+  name: '[H] 🇩🇪 德国 02'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.108
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[I] 🇬🇧 英国 02'
+  name: '[H] 🇬🇧 英国 02'
   network: tcp
   port: 1270
   server: 176.126.194.35
@@ -2956,7 +1759,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[I] 🇬🇧 英国 03'
+  name: '[H] 🇬🇧 英国 03'
   network: tcp
   port: 1270
   server: 185.122.130.17
@@ -2966,7 +1769,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[I] 🌍 其它地区 77'
+  name: '[H] 🌍 其它地区 40'
   network: tcp
   port: 1270
   server: 82.47.142.17
@@ -2975,17 +1778,47 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[I] 🇺🇸 美国 106'
+  name: '[H] 🇺🇸 美国 69'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.4.9
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[I] 🇺🇸 美国 107'
+  name: '[H] 🇺🇸 美国 70'
   network: tcp
   port: 1270
   server: 40.27.216.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇺🇸 美国 71'
+  network: tcp
+  port: 1270
+  server: 76.9.109.80
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇺🇸 美国 72'
+  network: tcp
+  port: 11371
+  server: 76.9.109.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇺🇸 美国 73'
+  network: tcp
+  port: 1270
+  server: 173.232.182.89
   servername: xmfhlpy.com
   tls: true
   type: vmess

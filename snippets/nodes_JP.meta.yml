@@ -221,32 +221,17 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alpn:
-  - h2
-  - http/1.1
-  name: '[G] 🇯🇵 日本 13'
-  password: 1aec6745-e793-4326-9b0a-486175a8adb8
-  port: 51299
-  server: taiji.lol
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[H] 🇯🇵 日本 13'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: '!!str eb3f70d5c2adb308'
+  server: 170.62.194.102
+  servername: anytype.io
   skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: '[G] 🇯🇵 日本 14'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-- name: '[G] 🇯🇵 日本 15'
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
-- name: '[G] 🇯🇵 日本 16'
-  password: J5rM2xL9
-  port: '42000'
-  server: 103.248.150.238
-  skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
+  tls: false
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac

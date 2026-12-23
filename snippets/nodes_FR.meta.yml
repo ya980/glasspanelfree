@@ -1,9 +1,16 @@
 proxies:
+- name: '[E] 🇫🇷 法国 01'
+  password: a2685b4e2d5255fa9e0badc996ec8fbc
+  port: 8443
+  server: 5.187.3.230
+  sni: de1.allgoodvpn.su
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: '[H] 🇫🇷 法国 01'
+  name: '[H] 🇫🇷 法国 02'
   port: 33221
   protocol: udp
   server: 62.210.70.191
@@ -15,7 +22,7 @@ proxies:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
-  name: '[H] 🇫🇷 法国 02'
+  name: '[H] 🇫🇷 法国 03'
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true

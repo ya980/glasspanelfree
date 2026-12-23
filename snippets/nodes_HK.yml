@@ -14,7 +14,6 @@ proxies:
       Host: chicago-political-hawaii-enjoy.trycloudflare.com
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - name: '[F] 🇭🇰 香港 03'
-  network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
   server: f01.fzvip1.com
@@ -22,3 +21,11 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- name: '[G] 🇭🇰 香港 07'
+  network: tcp
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
+  port: 36778
+  server: 177.2.20.83
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: trojan

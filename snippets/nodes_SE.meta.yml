@@ -1,91 +1,28 @@
 proxies:
-- name: '[D] SE 01'
+- name: '[C] SE 01'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '[D] SE 02'
+- name: '[C] SE 02'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
   sni: sin.wolfrzb.com
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[C] SE 03'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[C] SE 04'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- client-fingerprint: edge
-  encryption: none
-  name: '[H] SE 05'
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str 40a4b9403abe554c'
-  server: r7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
-- client-fingerprint: safari
-  encryption: none
-  name: '[H] SE 06'
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str 40a4b9403abe554c'
-  server: kx7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true
-- client-fingerprint: safari
-  encryption: none
-  name: '[H] SE 07'
-  network: xhttp
-  port: '8443'
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: '!!str '
-  server: r8.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
-    reuse-settings:
-      max-connections: '3'
-    x-padding-bytes: 100-500
-  xudp: true

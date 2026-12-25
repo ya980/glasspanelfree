@@ -1,6 +1,14 @@
 proxies:
+- name: '[C] 🇰🇷 韩国 01'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 52.79.200.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: random
-  name: '[F] 🇰🇷 韩国 01'
+  name: '[E] 🇰🇷 韩国 02'
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
   port: 36779
   server: 177.2.20.245
@@ -8,18 +16,3 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[H] 🇰🇷 韩国 02'
-  network: tcp
-  port: '15774'
-  reality-opts:
-    public-key: Mp9JHwGWY_pc1NZFVBjheFRvObh55VDh5Lv-vIEAPSs
-    short-id: '!!str ff9fae48e4ad279c'
-  server: lb7.yqlink.top
-  servername: www.taobao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8485a09c-9f3b-4aa7-b006-59c555f44ba5
-  xudp: true

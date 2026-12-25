@@ -1,29 +1,15 @@
 proxies:
-- name: '[E] 🇸🇬 新加坡 01'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: hy0.kipfel.dev
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 02'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: hy0.kipfel.dev
-  skip-cert-verify: true
-  sni: hy0.kipfel.dev
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 03'
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  port: 16435
-  server: 168.138.161.153
+- name: '[C] 🇸🇬 新加坡 01'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.229.94.83
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 04'
+  name: '[E] 🇸🇬 新加坡 02'
   network: tcp
   port: 443
   reality-opts:
@@ -39,7 +25,7 @@ proxies:
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - alterId: 0
   cipher: auto
-  name: '[F] 🇸🇬 新加坡 05'
+  name: '[E] 🇸🇬 新加坡 03'
   port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
@@ -49,7 +35,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[F] 🇸🇬 新加坡 06'
+  name: '[E] 🇸🇬 新加坡 04'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
@@ -57,7 +43,7 @@ proxies:
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 07'
+  name: '[E] 🇸🇬 新加坡 05'
   network: tcp
   port: 52014
   reality-opts:
@@ -67,13 +53,13 @@ proxies:
   servername: cloudflare.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '[G] 🇸🇬 新加坡 08'
+  name: '[F] 🇸🇬 新加坡 06'
   network: tcp
   port: '11371'
   server: 91.124.168.6
@@ -81,11 +67,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- multiplexing: MULTIPLEXING_LOW
-  name: '[H] 🇸🇬 新加坡 09'
-  password: f90461e2-72e5-475c-8271-0b87d98697ae
-  port: 41000
-  server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
-  transport: TCP
-  type: mieru
-  username: f90461e2-72e5-475c-8271-0b87d98697ae

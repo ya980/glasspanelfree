@@ -1,1 +1,27 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '[H] EE 01'
+  network: xhttp
+  port: '8443'
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+- name: '[H] EE 02'
+  password: ''
+  port: '9443'
+  server: 192.159.101.178
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''

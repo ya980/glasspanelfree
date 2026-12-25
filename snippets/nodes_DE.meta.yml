@@ -2,16 +2,146 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[H] 🇩🇪 德国 01'
-  network: tcp
   port: 1270
-  server: 64.204.147.53
+  server: 64.204.147.161
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[H] 🇩🇪 德国 02'
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇩🇪 德国 03'
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇩🇪 德国 04'
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇩🇪 德国 05'
+  network: tcp
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '[H] 🇩🇪 德国 06'
+  network: tcp
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: '[H] 🇩🇪 德国 07'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  tls: true
+  type: trojan
+  udp: true
+- name: '[H] 🇩🇪 德国 08'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 09'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 10'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alterId: '0'
+  cipher: auto
+  name: '[H] 🇩🇪 德国 11'
+  network: tcp
+  port: '1270'
+  server: 64.204.147.251
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 12'
+  network: xhttp
+  port: '443'
+  server: tunin.nexavps.ir
+  servername: tunin.nexavps.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d839b52-2080-4f5b-b88a-465f9d3e1fe5
+  xhttp-opts:
+    host: tunin.nexavps.ir
+    mode: packet-up
+    path: /xh
+    reuse-settings:
+      c-max-reuse-times: '0'
+      h-max-request-times: 600-900
+      max-concurrency: 16-32
+      max-connections: '0'
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '[I] 🇩🇪 德国 13'
   network: tcp
   port: 11371
   server: 64.204.147.69
@@ -21,7 +151,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[H] 🇩🇪 德国 03'
+  name: '[I] 🇩🇪 德国 14'
   network: tcp
   port: 1270
   server: 64.204.147.89
@@ -31,7 +161,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[H] 🇩🇪 德国 04'
+  name: '[I] 🇩🇪 德国 15'
   network: tcp
   port: 1270
   server: 64.204.147.161

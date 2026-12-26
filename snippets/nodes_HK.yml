@@ -9,3 +9,24 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇭🇰 香港 02'
+  network: ws
+  port: '443'
+  server: songs-assume-slide-explain.trycloudflare.com
+  servername: songs-assume-slide-explain.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: songs-assume-slide-explain.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- cipher: chacha20-ietf-poly1305
+  name: '[H] 🇭🇰 香港 07'
+  password: aqfNMqGyxRTHwXOy
+  port: '26899'
+  server: e.node001.download
+  type: ss
+  udp: true

@@ -1,28 +1,7 @@
 proxies:
-- name: '[E] 🇸🇬 新加坡 01'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: 43.160.210.232
-  sni: hy0.kipfel.dev
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 02'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: hy0.kipfel.dev
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 03'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: hy0.kipfel.dev
-  skip-cert-verify: true
-  sni: hy0.kipfel.dev
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 04'
+  name: '[F] 🇸🇬 新加坡 01'
   network: tcp
   port: 443
   reality-opts:
@@ -38,7 +17,7 @@ proxies:
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - alterId: 0
   cipher: auto
-  name: '[F] 🇸🇬 新加坡 05'
+  name: '[F] 🇸🇬 新加坡 02'
   port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
@@ -48,7 +27,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[F] 🇸🇬 新加坡 06'
+  name: '[F] 🇸🇬 新加坡 03'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
@@ -56,7 +35,7 @@ proxies:
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 07'
+  name: '[F] 🇸🇬 新加坡 04'
   network: tcp
   port: 52014
   reality-opts:
@@ -72,7 +51,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '[G] 🇸🇬 新加坡 08'
+  name: '[G] 🇸🇬 新加坡 05'
   network: tcp
   port: '11371'
   server: 91.124.168.6
@@ -80,3 +59,24 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[H] 🇸🇬 新加坡 06'
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇸🇬 新加坡 07'
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇸🇬 新加坡 08'
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

@@ -2,12 +2,13 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+  encryption: none
   name: '[H] EE 01'
   network: xhttp
   port: '8443'
-  server: 132.243.65.36
-  servername: ee1.relayhub.icu
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
   tls: true
   type: vless
   udp: true

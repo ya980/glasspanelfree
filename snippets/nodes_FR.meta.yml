@@ -7,14 +7,25 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
+- name: '[H] 🇫🇷 法国 02'
+  port: 9443
+  server: 213.139.9.142
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[H] 🇫🇷 法国 03'
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
   down: '55'
-  name: '[H] 🇫🇷 法国 02'
+  name: '[H] 🇫🇷 法国 04'
   port: 36699
-  protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
   sni: bing.com
@@ -23,26 +34,13 @@ proxies:
   x-toolall-mihomo: true
 - alpn:
   - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: '[H] 🇫🇷 法国 03'
-  port: 55668
-  server: 195.154.44.227
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: '[H] 🇫🇷 法国 05'
+  port: 33221
+  protocol: udp
+  server: 62.210.70.191
   skip-cert-verify: true
   type: hysteria
-  up: 20
-- name: '[H] 🇫🇷 法国 04'
-  port: 9443
-  server: 213.139.9.142
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[H] 🇫🇷 法国 05'
-  password: ''
-  port: '443'
-  server: 149.102.245.65
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
+  up: '11'
+  x-toolall-mihomo: true

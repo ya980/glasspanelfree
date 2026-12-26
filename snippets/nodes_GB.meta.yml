@@ -1,26 +1,32 @@
 proxies:
-- name: '[H] 🇬🇧 英国 01'
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇬🇧 英国 02'
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇬🇧 英国 03'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[H] 🇬🇧 英国 01'
   network: tcp
-  port: 11371
-  server: 82.110.60.6
-  servername: xmfhlpy.com
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 38.114.120.97
+  servername: cloudflare.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇬🇧 英国 02'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
+    short-id: '!!str '
+  server: smart-api28.maxcdn.cx
+  servername: smart-api28.maxcdn.cx
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2407da5e-ab70-47d2-89f6-faf2fc285d00
+  xudp: true

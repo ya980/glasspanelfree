@@ -1,6 +1,14 @@
 proxies:
+- name: '[H] 🇬🇧 英国 01'
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 01'
+  name: '[I] 🇬🇧 英国 02'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.145

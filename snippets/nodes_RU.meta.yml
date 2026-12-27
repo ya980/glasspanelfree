@@ -1,6 +1,18 @@
 proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[H] 🇷🇺 俄罗斯 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+  server: 138.16.185.27
+  servername: ya.ru
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
 - cipher: chacha20-ietf-poly1305
-  name: '[I] 🇷🇺 俄罗斯 01'
+  name: '[H] 🇷🇺 俄罗斯 02'
   password: YxcLKKJQXxQYojaF
   port: 22
   server: 185.184.128.1

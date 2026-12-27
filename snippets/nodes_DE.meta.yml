@@ -1,5 +1,5 @@
 proxies:
-- name: '[D] 🇩🇪 德国 01'
+- name: '[C] 🇩🇪 德国 01'
   obfs: salamander
   obfs-password: 141bykif4148rtll
   password: 5wnfo81jw35128k0
@@ -10,7 +10,7 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[G] 🇩🇪 德国 02'
+  name: '[F] 🇩🇪 德国 02'
   network: tcp
   port: 443
   reality-opts:
@@ -23,9 +23,10 @@ proxies:
   uuid: f129b529-b45c-4c42-887f-9c311e157b5d
 - alterId: 0
   cipher: auto
-  name: '[H] 🇩🇪 德国 03'
+  name: '[G] 🇩🇪 德国 03'
   port: 1270
-  server: 64.204.147.89
+  server: 82.153.62.44
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -33,43 +34,173 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[I] 🇩🇪 德国 04'
-  network: tcp
-  port: 1270
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇩🇪 德国 05'
-  network: tcp
+  name: '[G] 🇩🇪 德国 04'
   port: 1270
   server: 64.204.147.161
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '[G] 🇩🇪 德国 05'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.216
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: '[I] 🇩🇪 德国 06'
-  network: tcp
-  port: '1270'
-  server: 64.204.147.251
+  name: '[G] 🇩🇪 德国 06'
+  port: 1270
+  server: 136.176.125.8
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  name: '[I] 🇩🇪 德国 07'
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[G] 🇩🇪 德国 07'
   network: tcp
-  port: 443
+  port: '443'
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 153.56.231.178
-  servername: 6d0d3ct.se5.h1clayd.shop
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: '!!str c44bcdb731f12c41'
+  server: 31.70.206.203
+  servername: storage.yandexcloud.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] 🇩🇪 德国 08'
+  network: tcp
+  port: '1270'
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] 🇩🇪 德国 09'
+  network: tcp
+  port: '1270'
+  server: 151.242.31.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[G] 🇩🇪 德国 10'
+  network: tcp
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: '[G] 🇩🇪 德国 11'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[G] 🇩🇪 德国 12'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇩🇪 德国 13'
+  network: tcp
+  port: 1270
+  server: 136.176.125.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '[G] 🇩🇪 德国 14'
+  network: tcp
+  port: 1270
+  server: 151.242.31.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[G] 🇩🇪 德国 15'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 82.153.62.97
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[G] 🇩🇪 德国 16'
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.242.31.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 17'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 64.204.147.25
+  servername: cloudflare.com
   tls: false
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: '[H] 🇩🇪 德国 18'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  type: ss

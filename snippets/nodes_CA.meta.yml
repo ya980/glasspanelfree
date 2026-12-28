@@ -1,18 +1,14 @@
 proxies:
-- alterId: 0
-  cipher: auto
+- alpn:
+  - h3
+  fingerprint: firefox
   name: '[E] 🇨🇦 加拿大 01'
-  network: ws
-  port: '443'
-  server: florida-secret-amazing-roll.trycloudflare.com
-  servername: florida-secret-amazing-roll.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  ws-opts:
-    headers:
-      Host: florida-secret-amazing-roll.trycloudflare.com
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+  password: 57da3021-0e66-4f97-b774-c0c21ccd47e3
+  port: 443
+  server: 82.148.234.35
+  sni: nl-298-ev1x.tunel-to-russia.site
+  tls: false
+  type: hysteria2
 - name: '[H] 🇨🇦 加拿大 02'
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
@@ -23,9 +19,22 @@ proxies:
   sni: vpn.local
   type: hysteria2
   x-toolall-mihomo: true
+- client-fingerprint: chrome
+  name: '[I] 🇨🇦 加拿大 03'
+  network: ws
+  port: 443
+  server: imaginary-warren.video-streams.org
+  servername: imaginary-warren.video-streams.org
+  tls: true
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: imaginary-warren.video-streams.org
+    path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 03'
+  name: '[I] 🇨🇦 加拿大 04'
   network: ws
   port: '80'
   server: 188.114.97.6

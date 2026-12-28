@@ -178,13 +178,16 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- alterId: 0
-  cipher: auto
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: '[I] 🇯🇵 日本 12'
   network: tcp
-  port: '1270'
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 9443
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: '!!str 4de271fe8843f745'
+  server: 45.194.66.117
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: 16390237-db45-4698-989e-51c12d9327ad

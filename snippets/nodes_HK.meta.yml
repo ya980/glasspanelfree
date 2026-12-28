@@ -4,14 +4,14 @@ proxies:
   name: '[E] 🇭🇰 香港 01'
   network: ws
   port: '443'
-  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
+  server: deserve-treatments-rejected-kits.trycloudflare.com
+  servername: deserve-treatments-rejected-kits.trycloudflare.com
   tls: true
   type: vmess
   uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
+      Host: deserve-treatments-rejected-kits.trycloudflare.com
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -29,17 +29,10 @@ proxies:
   type: vless
   udp: true
   uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-- client-fingerprint: chrome
-  name: '[H] 🇭🇰 香港 03'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: q-T660owqukbjNQ7Jo53DOupmowMRN85gn6I53uMwB4
-    short-id: '!!str 62a8437a122fed'
-  server: 187.53.85.68
-  servername: www.bing.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 02c08d5c-cbf3-425e-a37f-845b9345862d
-  xudp: true
+- name: '[H] 🇭🇰 香港 03'
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: '31003'
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks

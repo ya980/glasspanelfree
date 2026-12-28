@@ -1,23 +1,7 @@
 proxies:
-- name: '[E] 🇸🇬 新加坡 01'
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  port: 16435
-  server: 168.138.161.153
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 02'
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  port: 16435
-  server: zaobasg.890718.xyz
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 03'
+  name: '[F] 🇸🇬 新加坡 01'
   network: tcp
   port: 443
   reality-opts:
@@ -32,7 +16,7 @@ proxies:
   udp: true
   uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
 - client-fingerprint: chrome
-  name: '[F] 🇸🇬 新加坡 04'
+  name: '[F] 🇸🇬 新加坡 02'
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24200
   server: hk-1.fzvip1.com
@@ -40,11 +24,3 @@ proxies:
   sni: www.lamer.com.sg
   type: anytls
   udp: true
-- name: '[H] 🇸🇬 新加坡 05'
-  password: ''
-  port: '8443'
-  server: 66.42.49.247
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''

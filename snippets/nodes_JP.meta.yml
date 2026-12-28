@@ -1,34 +1,6 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 01'
-  network: ws
-  port: '80'
-  server: 8.211.163.140
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇯🇵 日本 02'
-  network: ws
-  port: '8080'
-  server: 8.211.163.140
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 03'
+  name: '[F] 🇯🇵 日本 01'
   network: ws
   port: 443
   reality-opts:
@@ -48,7 +20,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 04'
+  name: '[F] 🇯🇵 日本 02'
   network: ws
   port: 443
   reality-opts:
@@ -68,7 +40,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 05'
+  name: '[F] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -89,7 +61,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 06'
+  name: '[F] 🇯🇵 日本 04'
   network: tcp
   port: 443
   reality-opts:
@@ -104,7 +76,7 @@ proxies:
   udp: true
   uuid: e44d8223-c60d-46bc-a883-582d46c10901
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 07'
+  name: '[F] 🇯🇵 日本 05'
   network: ws
   port: 443
   reality-opts:
@@ -124,7 +96,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 08'
+  name: '[F] 🇯🇵 日本 06'
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24160
   server: jp-1.fzvip1.com
@@ -134,7 +106,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 09'
+  name: '[G] 🇯🇵 日本 07'
   network: ws
   port: 443
   reality-opts:
@@ -151,7 +123,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 10'
+  name: '[G] 🇯🇵 日本 08'
   network: ws
   port: 443
   reality-opts:
@@ -168,7 +140,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 11'
+  name: '[G] 🇯🇵 日本 09'
   network: ws
   port: 443
   reality-opts:
@@ -185,7 +157,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 12'
+  name: '[G] 🇯🇵 日本 10'
   network: ws
   port: 443
   reality-opts:
@@ -200,19 +172,19 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇯🇵 日本 13'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
-    short-id: '!!str 9b1813e63f474741'
-  server: 103.204.174.80
-  servername: gateway.icloud.com
+- name: '[H] 🇯🇵 日本 11'
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
-  xudp: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: '[I] 🇯🇵 日本 12'
+  network: tcp
+  port: '1270'
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

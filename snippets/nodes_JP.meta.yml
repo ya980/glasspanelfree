@@ -1,6 +1,34 @@
 proxies:
-- client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
   name: '[E] 🇯🇵 日本 01'
+  network: ws
+  port: '80'
+  server: 8.211.163.140
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 02'
+  network: ws
+  port: '8080'
+  server: 8.211.163.140
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -20,47 +48,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[E] 🇯🇵 日本 02'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: '!!str 772bef67'
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: '[E] 🇯🇵 日本 03'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: '!!str 9dde1fdb'
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: '[E] 🇯🇵 日本 04'
+  name: '[F] 🇯🇵 日本 04'
   network: ws
   port: 443
   reality-opts:
@@ -80,40 +68,20 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[E] 🇯🇵 日本 05'
+  name: '[F] 🇯🇵 日本 05'
   network: ws
   port: 443
   reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: '!!str 83fcd6d1'
-  server: 139.162.91.209
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: '!!str b68f7194'
+  server: 45.63.127.213
   servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: '[E] 🇯🇵 日本 06'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: '!!str 04bc2d25'
-  server: 139.162.91.235
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -121,23 +89,52 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[E] 🇯🇵 日本 07'
+  name: '[F] 🇯🇵 日本 06'
   network: tcp
   port: 443
   reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.29
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '!!str 8cba9f8699227340'
+  server: 107.148.1.50
   servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e44d8223-c60d-46bc-a883-582d46c10901
+- client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 07'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
+    short-id: '!!str a7b8e87d'
+  server: 172.105.239.77
+  servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '[F] 🇯🇵 日本 08'
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 24160
+  server: jp-1.fzvip1.com
+  skip-cert-verify: true
+  sni: www.mihoyo.com
+  type: anytls
+  udp: true
 - client-fingerprint: chrome
   flow: ''
-  name: '[F] 🇯🇵 日本 08'
+  name: '[G] 🇯🇵 日本 09'
   network: ws
   port: 443
   reality-opts:
@@ -154,24 +151,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[F] 🇯🇵 日本 09'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: '!!str 9dde1fdb'
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: '[F] 🇯🇵 日本 10'
+  name: '[G] 🇯🇵 日本 10'
   network: ws
   port: 443
   reality-opts:
@@ -188,7 +168,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[F] 🇯🇵 日本 11'
+  name: '[G] 🇯🇵 日本 11'
   network: ws
   port: 443
   reality-opts:
@@ -204,44 +184,35 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 12'
-  network: tcp
+  flow: ''
+  name: '[G] 🇯🇵 日本 12'
+  network: ws
   port: 443
   reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: '!!str 8cba9f8699227340'
-  server: 107.148.1.49
-  servername: www.17173.com
+    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
+    short-id: '!!str a7b8e87d'
+  server: 172.105.239.77
+  servername: itunes.apple.com
   tls: false
   type: vless
-  uuid: 339189b1-fb91-471d-b868-04e26d5e6906
-- client-fingerprint: chrome
+  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 13'
+  name: '[H] 🇯🇵 日本 13'
   network: tcp
-  port: 443
+  port: '443'
   reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.32
-  servername: www.17173.com
-  tls: false
-  type: vless
-  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
-- name: '[G] 🇯🇵 日本 14'
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  type: socks5
-  username: tB4vN7qP
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇯🇵 日本 15'
-  network: tcp
-  port: '1270'
-  server: 64.204.147.53
-  servername: xmfhlpy.com
+    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+    short-id: '!!str 9b1813e63f474741'
+  server: 103.204.174.80
+  servername: gateway.icloud.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  udp: true
+  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
+  xudp: true

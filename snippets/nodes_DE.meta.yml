@@ -1,17 +1,7 @@
 proxies:
-- name: '[D] 🇩🇪 德国 01'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjeY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇩🇪 德国 02'
+  name: '[F] 🇩🇪 德国 01'
   network: tcp
   port: 443
   reality-opts:
@@ -27,7 +17,7 @@ proxies:
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇩🇪 德国 03'
+  name: '[F] 🇩🇪 德国 02'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -40,31 +30,59 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
 - alterId: 0
   cipher: auto
-  name: '[I] 🇩🇪 德国 04'
-  network: tcp
+  name: '[H] 🇩🇪 德国 03'
   port: 1270
-  server: 64.204.147.98
+  server: 151.242.31.35
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇩🇪 德国 05'
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 04'
   network: tcp
-  port: 1270
-  server: 151.242.31.125
-  servername: xmfhlpy.com
+  port: '443'
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: '!!str 569eb4ca6edbd45f'
+  server: de2.lalibobi.online
+  servername: rheinmode.rtxownerez.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇩🇪 德国 06'
-  network: tcp
-  port: 1270
-  server: 64.204.147.80
-  servername: xmfhlpy.com
+  type: vless
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  xudp: true
+- name: '[H] 🇩🇪 德国 05'
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[H] 🇩🇪 德国 06'
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '[H] 🇩🇪 德国 07'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 08'
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

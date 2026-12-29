@@ -7,13 +7,20 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 02'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[D] SE 03'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
   sni: sin.wolfrzb.com
   tls: false
   type: hysteria2
-- name: '[D] SE 03'
+- name: '[D] SE 04'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -21,7 +28,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[D] SE 05'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -29,7 +36,7 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
+- name: '[D] SE 06'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
@@ -37,7 +44,25 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
-  name: '[H] SE 06'
+  name: '[H] SE 07'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: kx7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] SE 08'
   network: xhttp
   port: '443'
   server: 52.84.150.167
@@ -51,12 +76,54 @@ proxies:
     mode: packet-up
     path: /api/sync/v3
   xudp: true
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: '[I] SE 07'
-  port: 8443
-  server: sw3.abyssguard.online
-  servername: sw3.abyssguard.online
+- client-fingerprint: edge
+  encryption: none
+  name: '[H] SE 09'
+  network: xhttp
+  port: '8443'
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str 40a4b9403abe554c'
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] SE 10'
+  network: xhttp
+  port: '8443'
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: '!!str '
+  server: r8.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: r8.pythonmakemigreat.wiki
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- name: '[H] SE 11'
+  password: ''
+  port: '443'
+  server: 149.50.216.65
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''

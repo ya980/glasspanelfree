@@ -1,6 +1,20 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 01'
+  network: ws
+  port: '9443'
+  server: jp1.spread-dev.com
+  servername: jp1.spread-dev.com
+  tls: true
+  type: vmess
+  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
+  ws-opts:
+    headers:
+      Host: jp1.spread-dev.com
+    path: /18dbbfa4a/
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 01'
+  name: '[F] 🇯🇵 日本 02'
   network: ws
   port: 443
   reality-opts:
@@ -20,7 +34,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 02'
+  name: '[F] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -41,7 +55,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 03'
+  name: '[F] 🇯🇵 日本 04'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -54,7 +68,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 04'
+  name: '[F] 🇯🇵 日本 05'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -66,7 +80,7 @@ proxies:
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
 - client-fingerprint: chrome
-  name: '[F] 🇯🇵 日本 05'
+  name: '[F] 🇯🇵 日本 06'
   network: ws
   port: 443
   reality-opts:
@@ -87,7 +101,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇯🇵 日本 06'
+  name: '[F] 🇯🇵 日本 07'
   network: tcp
   port: 443
   reality-opts:
@@ -103,7 +117,7 @@ proxies:
   uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 07'
+  name: '[G] 🇯🇵 日本 08'
   network: ws
   port: 443
   reality-opts:
@@ -120,7 +134,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 08'
+  name: '[G] 🇯🇵 日本 09'
   network: ws
   port: 443
   reality-opts:
@@ -137,7 +151,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[G] 🇯🇵 日本 09'
+  name: '[G] 🇯🇵 日本 10'
   network: ws
   port: 443
   reality-opts:
@@ -152,22 +166,44 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: '[H] 🇯🇵 日本 10'
+- name: '[H] 🇯🇵 日本 11'
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
+- name: '[H] 🇯🇵 日本 12'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: '[H] 🇯🇵 日本 13'
+  password: ZWCdC3C1
+  port: '42000'
+  server: 103.248.150.166
+  skip-cert-verify: true
+  type: socks5
+  username: x0dM1dTw
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[I] 🇯🇵 日本 11'
-  network: tcp
-  port: 9443
+  name: '[I] 🇯🇵 日本 14'
+  network: xhttp
+  port: 443
   reality-opts:
-    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
-    short-id: '!!str 4de271fe8843f745'
-  server: 45.194.66.117
-  servername: sirnichki.online
+    public-key: pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0
+    short-id: '!!str 6789f9d3'
+  server: 78.40.209.238
+  servername: sempre.moscow
   tls: false
   type: vless
-  uuid: 16390237-db45-4698-989e-51c12d9327ad
+  uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
+  ws-opts:
+    headers:
+      Host: sempre.moscow
+    path: '%2F'
+- cipher: aes-256-gcm
+  name: '[I] 🇯🇵 日本 15'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.7.48
+  type: ss

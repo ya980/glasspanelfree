@@ -1,7 +1,23 @@
 proxies:
+- name: '[D] 🇬🇧 英国 01'
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: '[D] 🇬🇧 英国 02'
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇬🇧 英国 01'
+  name: '[F] 🇬🇧 英国 03'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -12,13 +28,26 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇬🇧 英国 02'
-  network: tcp
-  port: 1270
-  server: 82.153.62.171
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: '[H] 🇬🇧 英国 04'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc
+    short-id: '!!str f441b1afebbdf5bc'
+  server: 109.107.190.45
+  servername: cloudflarestatus.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  udp: true
+  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
+  xhttp-opts:
+    host: cloudflarestatus.com
+    path: /data/import
+- name: '[H] 🇬🇧 英国 05'
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

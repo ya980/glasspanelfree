@@ -1,1 +1,21 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇯🇵 日本 01'
+  network: ws
+  port: '9443'
+  server: jp1.spread-dev.com
+  servername: jp1.spread-dev.com
+  tls: true
+  type: vmess
+  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
+  ws-opts:
+    headers:
+      Host: jp1.spread-dev.com
+    path: /18dbbfa4a/
+- cipher: aes-256-gcm
+  name: '[I] 🇯🇵 日本 15'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.7.48
+  type: ss

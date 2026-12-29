@@ -1,15 +1,27 @@
 proxies:
 - alpn:
   - h3
-  fingerprint: firefox
   name: '[E] 🇨🇦 加拿大 01'
-  password: 57da3021-0e66-4f97-b774-c0c21ccd47e3
-  port: 443
-  server: 82.148.234.35
-  sni: nl-298-ev1x.tunel-to-russia.site
+  password: 1Bao3iudBk7TXRea
+  port: 8443
+  server: 45.92.160.85
+  sni: ru4-selfsni-node.nekopass.ru
   tls: false
   type: hysteria2
-- name: '[H] 🇨🇦 加拿大 02'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[F] 🇨🇦 加拿大 02'
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
+- name: '[H] 🇨🇦 加拿大 03'
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
   password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -19,8 +31,16 @@ proxies:
   sni: vpn.local
   type: hysteria2
   x-toolall-mihomo: true
+- name: '[H] 🇨🇦 加拿大 04'
+  password: ''
+  port: '9443'
+  server: 181.215.52.6
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - client-fingerprint: chrome
-  name: '[I] 🇨🇦 加拿大 03'
+  name: '[I] 🇨🇦 加拿大 05'
   network: ws
   port: 443
   server: imaginary-warren.video-streams.org
@@ -34,7 +54,7 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 04'
+  name: '[I] 🇨🇦 加拿大 06'
   network: ws
   port: '80'
   server: 188.114.97.6

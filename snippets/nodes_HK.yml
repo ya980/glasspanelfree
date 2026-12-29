@@ -1,1 +1,30 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇭🇰 香港 01'
+  network: ws
+  port: '443'
+  server: boots-sunny-advisors-coordination.trycloudflare.com
+  servername: boots-sunny-advisors-coordination.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: boots-sunny-advisors-coordination.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- client-fingerprint: chrome
+  name: '[H] 🇭🇰 香港 05'
+  network: ws
+  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
+  port: '443'
+  server: hk3.wuotanz.xyz
+  skip-cert-verify: false
+  sni: hk3.wuotanz.xyz
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: ''

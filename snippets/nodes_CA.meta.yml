@@ -1,16 +1,7 @@
 proxies:
-- alpn:
-  - h3
-  name: '[E] 🇨🇦 加拿大 01'
-  password: 1Bao3iudBk7TXRea
-  port: 8443
-  server: 45.92.160.85
-  sni: ru4-selfsni-node.nekopass.ru
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇨🇦 加拿大 02'
+  name: '[F] 🇨🇦 加拿大 01'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -21,7 +12,7 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-- name: '[H] 🇨🇦 加拿大 03'
+- name: '[H] 🇨🇦 加拿大 02'
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
   password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -31,16 +22,8 @@ proxies:
   sni: vpn.local
   type: hysteria2
   x-toolall-mihomo: true
-- name: '[H] 🇨🇦 加拿大 04'
-  password: ''
-  port: '9443'
-  server: 181.215.52.6
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - client-fingerprint: chrome
-  name: '[I] 🇨🇦 加拿大 05'
+  name: '[I] 🇨🇦 加拿大 03'
   network: ws
   port: 443
   server: imaginary-warren.video-streams.org
@@ -54,7 +37,7 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: '[I] 🇨🇦 加拿大 06'
+  name: '[I] 🇨🇦 加拿大 04'
   network: ws
   port: '80'
   server: 188.114.97.6

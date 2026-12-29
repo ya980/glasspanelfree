@@ -1,13 +1,5 @@
 proxies:
-- name: '[D] 🇸🇬 新加坡 01'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.212.57.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇸🇬 新加坡 02'
+- name: '[E] 🇸🇬 新加坡 01'
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   port: 16435
   server: 168.138.161.153
@@ -15,7 +7,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[E] 🇸🇬 新加坡 03'
+- name: '[E] 🇸🇬 新加坡 02'
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   port: 16435
   server: zaobasg.890718.xyz
@@ -25,7 +17,7 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 04'
+  name: '[F] 🇸🇬 新加坡 03'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -38,7 +30,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 05'
+  name: '[F] 🇸🇬 新加坡 04'
   network: tcp
   port: 443
   reality-opts:
@@ -52,7 +44,7 @@ proxies:
   type: vless
   udp: true
   uuid: ecf94f91-d273-44d6-aa61-b57b67668141
-- name: '[F] 🇸🇬 新加坡 06'
+- name: '[F] 🇸🇬 新加坡 05'
   network: ws
   port: 20499
   server: 129.150.32.12
@@ -68,7 +60,7 @@ proxies:
     path: /
     v2ray-http-upgrade: false
 - flow: ''
-  name: '[G] 🇸🇬 新加坡 07'
+  name: '[G] 🇸🇬 新加坡 06'
   network: ws
   port: 20499
   server: 129.150.32.12

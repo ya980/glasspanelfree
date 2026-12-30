@@ -1,38 +1,5 @@
 proxies:
-- name: '[B] 🇫🇷 法国 01'
-  network: ws
-  port: 8880
-  server: 45.85.119.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime56.workers.dev
-- name: '[B] 🇫🇷 法国 02'
-  network: ws
-  port: 8880
-  server: 66.81.247.40
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime44.workers.dev
-    path: /?ed=2560&https://t.me/youtube@ZYFXS🇨🇳
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[B] 🇫🇷 法国 03'
-  network: tcp
-  port: 7443
-  reality-opts:
-    public-key: 5QAO98ot2U7TcGs_f6EEaQjCzNOJLNHqPf6smYsdFVI
-  security: reality
-  server: 152.89.253.239
-  servername: ya.ru
-  tls: true
-  type: vless
-  uuid: 54a54ea0-4409-4030-ad9b-44c45849c05a
-- name: '[D] 🇫🇷 法国 04'
+- name: '[D] 🇫🇷 法国 01'
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
   password: frRpTvTxsCwm4vWGz88LMgoe
@@ -42,7 +9,7 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: '[D] 🇫🇷 法国 05'
+- name: '[D] 🇫🇷 法国 02'
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
   password: frRpTvTxsCwm4vWGz88LMgoe
@@ -52,57 +19,3 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇫🇷 法国 06'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: '[H] 🇫🇷 法国 07'
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] 🇫🇷 法国 08'
-  network: xhttp
-  port: '443'
-  server: catalog.ekbmoeskline.ru
-  servername: catalog.ekbmoeskline.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d63fd50-052b-4ac3-81a9-c2e391e068e2
-  xhttp-opts:
-    host: catalog.ekbmoeskline.ru
-    mode: packet-up
-    path: /api/uploadFile/
-    reuse-settings:
-      c-max-reuse-times: '100'
-      h-keep-alive-period: 30
-      h-max-reusable-secs: '300'
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 4096
-    uplink-data-key: X-Payload
-    uplink-data-placement: header
-    uplink-http-method: GET
-  xudp: true

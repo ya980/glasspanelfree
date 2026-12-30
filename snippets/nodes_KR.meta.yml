@@ -1,38 +1,7 @@
 proxies:
-- name: '[B] 🇰🇷 韩国 01'
-  network: ws
-  port: 8880
-  server: 108.162.196.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime59.workers.dev
-- name: '[B] 🇰🇷 韩国 02'
-  network: ws
-  port: 8880
-  server: 72.167.230.30
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime51.workers.dev
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 03'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[F] 🇰🇷 韩国 04'
+  name: '[F] 🇰🇷 韩国 01'
   network: tcp
   port: 443
   reality-opts:
@@ -42,20 +11,7 @@ proxies:
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[G] 🇰🇷 韩国 05'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: '!!str bd4d01addd9e9d51'
-  server: 107.149.126.51
-  servername: www.17173.com
   tls: false
   type: vless
+  udp: true
   uuid: e13ff430-227d-4a6b-b890-20a0851699b9

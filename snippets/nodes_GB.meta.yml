@@ -1,5 +1,52 @@
 proxies:
-- name: '[D] 🇬🇧 英国 01'
+- name: '[B] 🇬🇧 英国 01'
+  network: ws
+  port: 8880
+  server: 185.193.30.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime09.workers.dev
+- name: '[B] 🇬🇧 英国 02'
+  network: ws
+  port: 8880
+  server: 45.40.146.50
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime36.workers.dev
+    path: /?ed=2560
+- name: '[B] 🇬🇧 英国 03'
+  network: ws
+  port: 8880
+  server: 45.80.110.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime51.workers.dev
+- name: '[B] 🇬🇧 英国 04'
+  network: ws
+  port: 8880
+  server: 185.159.247.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime59.workers.dev
+    path: /
+- name: '[B] 🇬🇧 英国 05'
+  network: ws
+  port: 8880
+  server: 77.75.199.30
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: vms.lifetime59.workers.dev
+- name: '[D] 🇬🇧 英国 06'
   password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
   port: 8443
   server: 205.237.109.162
@@ -7,7 +54,7 @@ proxies:
   sni: hopp-netherland-new.dynuddns.net
   tls: false
   type: hysteria2
-- name: '[D] 🇬🇧 英国 02'
+- name: '[D] 🇬🇧 英国 07'
   password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
   port: 8443
   server: 205.237.109.163
@@ -17,7 +64,7 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇬🇧 英国 03'
+  name: '[F] 🇬🇧 英国 08'
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -28,26 +75,11 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-- client-fingerprint: chrome
-  name: '[H] 🇬🇧 英国 04'
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc
-    short-id: '!!str f441b1afebbdf5bc'
-  server: 109.107.190.45
-  servername: cloudflarestatus.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
-  xhttp-opts:
-    host: cloudflarestatus.com
-    path: /data/import
-- name: '[H] 🇬🇧 英国 05'
-  port: 8443
-  server: 77.221.136.60
+- name: '[H] 🇬🇧 英国 09'
+  password: ''
+  port: '9443'
+  server: 37.221.113.162
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
+  username: ''

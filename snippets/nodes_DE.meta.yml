@@ -29,32 +29,25 @@ proxies:
     headers:
       Host:
       - tgju.org
-    method: GET
     path:
     - /api/v1/stream
   name: '[H] 🇩🇪 德国 04'
   network: http
+  packet-encoding: none
   port: 80
   server: grs3.camellora1.ir
+  servername: grs3.camellora1.ir
   tls: false
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- encryption: mlkem768x25519plus.random.0rtt.100-200-2000.75-0-150.50-0-3333.hdjYClzHrPOHVDpgExHfFCi8hTbAPC_pVqCBiEytQ1U
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /
-  name: '[H] 🇩🇪 德国 05'
-  network: http
-  port: '8080'
-  server: sv8.speedur.ir
-  type: vless
+- name: '[H] 🇩🇪 德国 05'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
-  xudp: true
 - name: '[H] 🇩🇪 德国 06'
   password: 'null'
   port: 443
@@ -63,60 +56,3 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: '[H] 🇩🇪 德国 07'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 08'
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 09'
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 10'
-  password: None
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 11'
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇩🇪 德国 12'
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 13'
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true

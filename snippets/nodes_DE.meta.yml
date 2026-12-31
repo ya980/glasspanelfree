@@ -1,12 +1,22 @@
 proxies:
+- name: '[D] 🇩🇪 德国 01'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: '[F] 🇩🇪 德国 01'
+  name: '[F] 🇩🇪 德国 02'
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- name: '[F] 🇩🇪 德国 02'
+- name: '[F] 🇩🇪 德国 03'
   network: tcp
   port: 2080
   server: 2a01:4f8:1c1b:1635::1
@@ -17,42 +27,31 @@ proxies:
   udp: true
   uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
 - flow: ''
-  name: '[G] 🇩🇪 德国 03'
+  name: '[G] 🇩🇪 德国 04'
   network: tcp
   port: 2080
   server: 2a01:4f8:1c1b:1635::1
   tls: false
   type: vless
   uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: '[H] 🇩🇪 德国 04'
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - name: '[H] 🇩🇪 德国 05'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 06'
   password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
   username: 'null'
+  x-toolall-mihomo: true
+- name: '[H] 🇩🇪 德国 06'
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true

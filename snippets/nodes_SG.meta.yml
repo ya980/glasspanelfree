@@ -1,14 +1,23 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: '[F] 🇸🇬 新加坡 01'
-  password: '!!str 428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
+- name: '[D] 🇸🇬 新加坡 01'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 46.137.197.140
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇸🇬 新加坡 02'
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: zaobasg.890718.xyz
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[F] 🇸🇬 新加坡 02'
+  name: '[F] 🇸🇬 新加坡 03'
   network: tcp
   port: 443
   reality-opts:
@@ -21,18 +30,40 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- name: '[H] 🇸🇬 新加坡 03'
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- name: '[H] 🇸🇬 新加坡 04'
   port: 443
-  server: 154.26.139.29
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: '[H] 🇸🇬 新加坡 04'
+- name: '[H] 🇸🇬 新加坡 05'
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇸🇬 新加坡 06'
   port: 443
   server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: '[H] 🇸🇬 新加坡 07'
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇸🇬 新加坡 08'
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true

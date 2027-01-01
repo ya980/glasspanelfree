@@ -6,3 +6,46 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
+- name: '[H] 🇩🇪 德国 03'
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /api/v1/stream
+  name: '[H] 🇩🇪 德国 04'
+  network: http
+  packet-encoding: none
+  port: 80
+  server: grs3.camellora1.ir
+  servername: grs3.camellora1.ir
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- alpn:
+  - http/1.1
+  client-fingerprint: hellochrome_120
+  encryption: none
+  name: '[H] 🇩🇪 德国 05'
+  network: ws
+  port: '443'
+  server: cdn.id.supercell.com
+  servername: dm7i0711dbuto.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
+  ws-opts:
+    headers:
+      Host: dm7i0711dbuto.cloudfront.net
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /f245f1863fca206ceacb5895?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  xudp: true

@@ -1,14 +1,10 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[I] 🇨🇦 加拿大 01'
-  network: ws
-  port: '80'
-  server: 188.114.97.6
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed
+- name: '[H] 🇨🇦 加拿大 01'
+  port: 9443
+  server: 181.215.52.6
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true

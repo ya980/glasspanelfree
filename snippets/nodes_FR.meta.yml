@@ -19,15 +19,63 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
+- alterId: 0
+  cipher: auto
   name: '[H] 🇫🇷 法国 03'
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  type: hysteria
-  up: 11
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: '[H] 🇫🇷 法国 04'
+  network: xhttp
+  port: '443'
+  server: ipv44.zedmodeonfu.cyou
+  servername: api.starlink.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  xhttp-opts:
+    host: janice.global.ssl.fastly.net
+    mode: packet-up
+    path: /TELEGRAM--MiTiVPN--MiTiVPN--MiTiVPN--JOIN--MiTiVPN--MiTiVPN-CHANNEL--MiTiVPN=2048
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇫🇷 法国 05'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
+    short-id: '!!str 66b0cc1f14a27ff9'
+  server: 45.8.147.155
+  servername: www.asus.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[H] 🇫🇷 法国 06'
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 38.109.228.106
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true

@@ -1,1 +1,72 @@
-proxies: []
+proxies:
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '[H] 🇬🇧 英国 01'
+  network: xhttp
+  port: 443
+  server: 18.239.83.186
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+- name: '[H] 🇬🇧 英国 02'
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[H] 🇬🇧 英国 03'
+  network: xhttp
+  port: '18443'
+  server: yc-usa.usel.pro
+  servername: yc-origin-usa.usel.pro
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45539bdd-e3d4-4104-b9f1-e46019c91615
+  xhttp-opts:
+    host: yc-origin-usa.usel.pro
+    mode: packet-up
+    no-grpc-header: true
+    path: /media/library/objects/
+    sc-max-each-post-bytes: 3000000
+    seq-key: chunk_id
+    seq-placement: query
+    session-key: auth
+    session-length: 16-32
+    session-placement: query
+    uplink-data-placement: body
+    uplink-http-method: GET
+    x-padding-bytes: 50-150
+    x-padding-header: X-Padding
+    x-padding-key: x_padding
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: header
+  xudp: true
+- client-fingerprint: chrome
+  name: '[H] 🇬🇧 英国 04'
+  network: ws
+  port: '443'
+  server: 87.106.65.110
+  servername: vp58.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp58.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: ''
+  xudp: true

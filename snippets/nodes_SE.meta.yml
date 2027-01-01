@@ -38,13 +38,6 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] SE 06'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
-- name: '[D] SE 07'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -52,6 +45,22 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] SE 07'
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: '!!str 227f99523234d6c5'
+  server: 212.2.36.103
+  servername: aa4de5t.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[I] SE 08'

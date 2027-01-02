@@ -1,1 +1,29 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: '[I] 🇷🇺 俄罗斯 01'
+  network: xhttp
+  port: 9471
+  reality-opts:
+    public-key: FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik
+    short-id: '!!str 7062de7476118c96'
+  server: 179.254.174.154
+  servername: dzen.ru
+  tls: false
+  type: vless
+  uuid: e619af60-043e-4636-878e-0add35e36791
+  ws-opts:
+    path: '%2Fapi%2Fv3%2Flv'
+- alpn:
+  - http/1.1
+  name: '[I] 🇷🇺 俄罗斯 02'
+  network: ws
+  port: 8443
+  server: sub2.veylr.org
+  servername: sub2.veylr.org
+  tls: true
+  type: vless
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+  ws-opts:
+    headers:
+      Host: veylr.org
+    path: /api/v2/updates?ed=2560fp=chrome

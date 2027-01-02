@@ -1,19 +1,37 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇨🇦 加拿大 01'
+- client-fingerprint: chrome
+  name: '[F] 🇨🇦 加拿大 01'
   network: ws
-  port: '443'
-  server: authority-thirty-follow-been.trycloudflare.com
-  servername: authority-thirty-follow-been.trycloudflare.com
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tfo: false
   tls: true
-  type: vmess
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   ws-opts:
     headers:
-      Host: authority-thirty-follow-been.trycloudflare.com
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-- name: '[H] 🇨🇦 加拿大 02'
+      Host: anecdotal-part.video-streams.org
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇨🇦 加拿大 02'
+  network: ws
+  port: 443
+  server: anecdotal-part.video-streams.org
+  servername: anecdotal-part.video-streams.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+    path: '%2Fws'
+- name: '[H] 🇨🇦 加拿大 03'
   port: 9443
   server: 181.215.52.6
   skip-cert-verify: true

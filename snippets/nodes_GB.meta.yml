@@ -1,42 +1,46 @@
 proxies:
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '[H] 🇬🇧 英国 01'
+- client-fingerprint: chrome
+  name: '[F] 🇬🇧 英国 01'
   network: ws
-  port: '443'
-  server: www.speedtest.net
-  servername: viip.abbaas.net
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 741d7d35-e349-4760-9f80-a54de667fe14
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   ws-opts:
     headers:
-      Host: viip.abbaas.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.67 Safari/537.36
-    path: /ed
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '[H] 🇬🇧 英国 02'
-  network: tcp
-  port: 1270
-  server: 136.176.68.252
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+      Host: rockdash113.argonaft2.online
+    path: /api
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: '[G] 🇬🇧 英国 02'
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: '%2Fapi'
 - name: '[H] 🇬🇧 英国 03'
-  password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
-  port: '443'
-  server: 4152686e-t9zts0-t9x9zr-1lkt0.uk.oshuawei.com
+  port: 8443
+  server: 77.221.136.60
   skip-cert-verify: true
   tls: true
   type: http
-  username: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
+  udp: true
+- cipher: aes-256-gcm
+  name: '[I] 🇬🇧 英国 04'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.83
+  type: ss

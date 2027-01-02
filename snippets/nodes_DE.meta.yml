@@ -1,51 +1,123 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: '[F] 🇩🇪 德国 01'
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇩🇪 德国 01'
+  network: tcp
+  port: '8080'
+  server: 94.184.39.180
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: d60bc6a6-83f8-4ca2-921d-25c03150f34a
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '[F] 🇩🇪 德国 02'
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
   udp: true
-- name: '[H] 🇩🇪 德国 03'
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: /pilot-ws
+    v2ray-http-upgrade: false
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  flow: ''
+  name: '[G] 🇩🇪 德国 03'
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-ws'
+- name: '[H] 🇩🇪 德国 04'
   port: 9002
-  server: 158.173.154.2
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: '[H] 🇩🇪 德国 04'
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  type: vless
+- name: '[H] 🇩🇪 德国 05'
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- alpn:
-  - http/1.1
-  client-fingerprint: hellochrome_120
+- name: '[H] 🇩🇪 德国 06'
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[H] 🇩🇪 德国 07'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
   encryption: none
-  name: '[H] 🇩🇪 德国 05'
-  network: ws
-  port: '443'
-  server: cdn.id.supercell.com
-  servername: dm7i0711dbuto.cloudfront.net
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 08'
+  network: tcp
+  port: '24443'
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: '!!str 630ef6ed156efe69'
+  server: 140.225.209.136
+  servername: cdn.onecloudstream.com
   tls: true
   type: vless
   udp: true
-  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
-  ws-opts:
-    headers:
-      Host: dm7i0711dbuto.cloudfront.net
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /f245f1863fca206ceacb5895?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 09'
+  network: tcp
+  port: '24443'
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: '!!str 630ef6ed156efe69'
+  server: 140.225.209.136
+  servername: cdn.onecloudstream.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 17d461d2-2f7f-475c-95f0-668bc4ac4a9e
+  xudp: true
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[H] 🇩🇪 德国 10'
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 87.86.210.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true

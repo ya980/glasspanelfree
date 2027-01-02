@@ -13,17 +13,9 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[D] 🌍 其它地区 01'
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  port: 443
-  server: 108.181.9.242
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[D] 🌍 其它地区 02'
+  name: '[D] 🌍 其它地区 01'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -31,6 +23,18 @@ proxies:
   server: dl.shayanshopsoftnew.ir
   skip-cert-verify: false
   sni: dl.shayanshopsoftnew.ir
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: chrome
+  name: '[D] 🌍 其它地区 02'
+  obfs: salamander
+  obfs-password: 5wlcn3lho0wm4vvo
+  password: 5msde2j7ysoafgee
+  port: 52029
+  server: matchmaking.metsima.com
+  sni: matchmaking.metsima.com
   tls: false
   type: hysteria2
 - name: '[D] 🌍 其它地区 03'
@@ -64,14 +68,6 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[D] 🌍 其它地区 06'
-  password: AJ02ZEa6nTedX4HpVsdk
-  port: 8444
-  server: 176.122.142.220
-  skip-cert-verify: true
-  sni: www.lovelive-anime.jp
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 07'
   obfs: salamander
   obfs-password: KevinZakarian
   password: KevinZakarian
@@ -81,7 +77,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: '[D] 🌍 其它地区 08'
+- name: '[D] 🌍 其它地区 07'
   obfs: salamander
   obfs-password: SalamanderNL2026
   password: NL2026hy
@@ -90,20 +86,30 @@ proxies:
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
+- name: '[D] 🌍 其它地区 08'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpnjEY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - name: '[D] 🌍 其它地区 09'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: Telegram
-  port: 443
-  server: 179.61.138.145
-  skip-cert-verify: false
+  password: VpnjEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
 - name: '[D] 🌍 其它地区 10'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VpnjEY
+  password: VpnjeY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -113,51 +119,11 @@ proxies:
 - name: '[D] 🌍 其它地区 11'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VpnjEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 12'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VpnjeY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 13'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
   password: VpnjeY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 14'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 181.214.99.162
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 15'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 5.175.249.174
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
   tls: false
   type: hysteria2
 - name: '[D] SE 03'
@@ -168,7 +134,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '[D] SE 04'
+- name: '[D] 🌍 其它地区 12'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 209.50.228.248
@@ -176,15 +142,17 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '[D] SE 05'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 23.82.99.162
+- name: '[D] 🌍 其它地区 13'
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a
+  port: 443
+  server: 66.70.179.198
   skip-cert-verify: true
-  sni: dal3.freeguard.org
+  sni: vpn.local
   tls: false
   type: hysteria2
-- name: '[D] SE 06'
+- name: '[D] SE 04'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -192,24 +160,13 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '[D] 🌍 其它地区 16'
+- name: '[D] 🌍 其它地区 14'
   obfs: salamander
   obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
   password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
   port: 443
   server: cn2-1.biuioi.eu.org
   sni: cn2-1.biuioi.eu.org
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[D] 🌍 其它地区 17'
-  obfs: salamander
-  obfs-password: pv89kly46rg8hhfu
-  password: e99789c6898d4203bcd49ffa4f1aa6c4
-  port: 59591
-  server: 88.210.10.197
-  sni: ''
   tls: false
   type: hysteria2
 - name: '[D] 🇫🇷 法国 01'
@@ -232,7 +189,7 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: '[D] 🌍 其它地区 18'
+- name: '[D] 🌍 其它地区 15'
   obfs: salamander
   obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
   password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
@@ -242,12 +199,42 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: '[D] 🌍 其它地区 19'
+- name: '[D] 🌍 其它地区 16'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEY
   port: 36264
   server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[D] 🌍 其它地区 17'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[D] 🌍 其它地区 18'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '[D] 🌍 其它地区 19'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -255,9 +242,9 @@ proxies:
 - name: '[D] 🌍 其它地区 20'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpNJEY
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -265,9 +252,9 @@ proxies:
 - name: '[D] 🌍 其它地区 21'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNjEy
-  port: 36264
-  server: 179.61.138.145
+  password: vpNJEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -275,9 +262,9 @@ proxies:
 - name: '[D] 🌍 其它地区 22'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNjEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpnJEY
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -285,9 +272,9 @@ proxies:
 - name: '[D] 🌍 其它地区 23'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEY
-  port: 36264
-  server: 179.61.138.145
+  password: vpnJEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -295,9 +282,9 @@ proxies:
 - name: '[D] 🌍 其它地区 24'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpnjEY
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -305,9 +292,9 @@ proxies:
 - name: '[D] 🌍 其它地区 25'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnJEY
-  port: 36264
-  server: 179.61.138.145
+  password: vpnjEY
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -315,9 +302,9 @@ proxies:
 - name: '[D] 🌍 其它地区 26'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnJEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
+  password: vpnjeY
+  port: 36264
+  server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
   tls: false
@@ -325,36 +312,6 @@ proxies:
 - name: '[D] 🌍 其它地区 27'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnjEY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 28'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjEY
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 29'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjeY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '[D] 🌍 其它地区 30'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
   password: vpnjeY
   port: 5707
   server: 2a0f:5707:aaf1:11a6::1
@@ -362,86 +319,15 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '[E] 🌍 其它地区 31'
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+- name: '[E] 🌍 其它地区 28'
+  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
   port: 443
-  server: 95358662-tmm5c0-tphvvu-gacy.hk3.hyhuawei.com
+  server: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
   skip-cert-verify: true
-  sni: 95358662-tmm5c0-tphvvu-gacy.hk3.hyhuawei.com
+  sni: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🌍 其它地区 32'
-  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 33'
-  password: 3fed19ea-1671-11f0-bd2e-f23c9164ca5d
-  port: 443
-  server: 2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 34'
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  port: 443
-  server: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 35'
-  password: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  port: 443
-  server: 4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 36'
-  password: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
-  port: 443
-  server: 12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 37'
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
-  sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 38'
-  password: bb85e074-b0c2-11ea-ad28-f23c913c8d2b
-  port: 443
-  server: 29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 39'
-  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
-  port: 443
-  server: b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 40'
-  password: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
-  port: 443
-  server: ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🌍 其它地区 41'
+- name: '[E] 🌍 其它地区 29'
   password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   port: 25268
   server: fi21.h1cloud.net
@@ -474,6 +360,14 @@ proxies:
   tls: false
   type: hysteria2
 - name: '[E] 🇭🇰 香港 04'
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  port: 443
+  server: 95358662-tmm5c0-tphvvu-gacy.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 95358662-tmm5c0-tphvvu-gacy.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 05'
   password: 28213b50-7ed5-11ee-add6-f23c91369f2d
   port: 443
   server: f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com
@@ -481,14 +375,22 @@ proxies:
   sni: f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 05'
+- name: '[E] 🇭🇰 香港 06'
   password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
   port: 443
   server: fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com
   sni: fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 06'
+- name: '[E] 🇭🇰 香港 07'
+  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
+  port: 443
+  server: a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 08'
   password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
   port: 443
   server: 755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com
@@ -496,14 +398,14 @@ proxies:
   sni: 755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 07'
+- name: '[E] 🇭🇰 香港 09'
   password: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
   port: 443
   server: 39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com
   sni: 39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 08'
+- name: '[E] 🇭🇰 香港 10'
   password: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
   port: 443
   server: 4d216440-tmm5c0-u4ai7k-z7a1.hk3.hyhuawei.com
@@ -511,14 +413,14 @@ proxies:
   sni: 4d216440-tmm5c0-u4ai7k-z7a1.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 09'
+- name: '[E] 🇭🇰 香港 11'
   password: 3be8cba8-b721-11ec-8b04-f23c91cfbbc9
   port: 443
   server: 9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com
   sni: 9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 10'
+- name: '[E] 🇭🇰 香港 12'
   password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
   port: 443
   server: 50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com
@@ -526,9 +428,17 @@ proxies:
   sni: 50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com
   tls: false
   type: hysteria2
+- name: '[E] 🇭🇰 香港 13'
+  password: 3fed19ea-1671-11f0-bd2e-f23c9164ca5d
+  port: 443
+  server: 2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 11'
+  name: '[E] 🇭🇰 香港 14'
   password: 3fed19ea-1671-11f0-bd2e-f23c9164ca5d
   port: 443
   server: a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com
@@ -536,14 +446,14 @@ proxies:
   sni: a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 12'
+- name: '[E] 🇭🇰 香港 15'
   password: 3fed19ea-1671-11f0-bd2e-f23c9164ca5d
   port: 443
   server: a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com
   sni: a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 13'
+- name: '[E] 🇭🇰 香港 16'
   password: 40639730-e027-11ea-87ad-f23c913c8d2b
   port: 443
   server: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
@@ -551,14 +461,14 @@ proxies:
   sni: e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 14'
+- name: '[E] 🇭🇰 香港 17'
   password: 40639730-e027-11ea-87ad-f23c913c8d2b
   port: 443
   server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
   sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 15'
+- name: '[E] 🇭🇰 香港 18'
   password: 40e084d6-0316-11f0-90e2-f23c913c8d2b
   port: 443
   server: 78bc7982-tmm5c0-u0aht1-1rz5s.hk3.hyhuawei.com
@@ -566,35 +476,7 @@ proxies:
   sni: 78bc7982-tmm5c0-u0aht1-1rz5s.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 16'
-  password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
-  port: 443
-  server: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
-  sni: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇭🇰 香港 17'
-  password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
-  port: 443
-  server: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇭🇰 香港 18'
-  password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
-  port: 443
-  server: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
-  sni: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
 - name: '[E] 🇭🇰 香港 19'
-  password: 44e76f8c-7362-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: 8c05abce-tnhmo0-tohhws-zn8y.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 8c05abce-tnhmo0-tohhws-zn8y.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇭🇰 香港 20'
   password: 4eedcde6-d16a-11ef-973a-f23c913c8d2b
   port: 443
   server: e6b91583-tm96o0-tnhquc-1j0a4.hk3.hyhuawei.com
@@ -604,7 +486,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 21'
+  name: '[E] 🇭🇰 香港 20'
   password: 55cce5a4-56b7-11ee-af82-f23c9164ca5d
   port: 443
   server: 2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com
@@ -612,14 +494,14 @@ proxies:
   sni: 2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 22'
+- name: '[E] 🇭🇰 香港 21'
   password: 55cce5a4-56b7-11ee-af82-f23c9164ca5d
   port: 443
   server: 2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com
   sni: 2b5baf6a-tlsio0-typ01r-1p0be.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 23'
+- name: '[E] 🇭🇰 香港 22'
   password: 55cce5a4-56b7-11ee-af82-f23c9164ca5d
   port: 443
   server: 5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com
@@ -627,7 +509,7 @@ proxies:
   sni: 5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 24'
+- name: '[E] 🇭🇰 香港 23'
   password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
   port: 443
   server: e81f77b9-tmm5c0-tpda83-1lkbs.hk3.hyhuawei.com
@@ -635,7 +517,7 @@ proxies:
   sni: e81f77b9-tmm5c0-tpda83-1lkbs.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 25'
+- name: '[E] 🇭🇰 香港 24'
   password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
   port: 443
   server: 20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com
@@ -645,7 +527,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 26'
+  name: '[E] 🇭🇰 香港 25'
   password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
   port: 443
   server: 007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com
@@ -653,14 +535,14 @@ proxies:
   sni: 007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 27'
+- name: '[E] 🇭🇰 香港 26'
   password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
   port: 443
   server: 007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com
   sni: 007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 28'
+- name: '[E] 🇭🇰 香港 27'
   password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
   port: 443
   server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
@@ -668,7 +550,7 @@ proxies:
   sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 29'
+- name: '[E] 🇭🇰 香港 28'
   password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
   port: 443
   server: 2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com
@@ -676,7 +558,7 @@ proxies:
   sni: 2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 30'
+- name: '[E] 🇭🇰 香港 29'
   password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
   port: 443
   server: d280a266-tmm5c0-tzxeoy-hns7.hk3.hyhuawei.com
@@ -684,7 +566,21 @@ proxies:
   sni: d280a266-tmm5c0-tzxeoy-hns7.hk3.hyhuawei.com
   tls: false
   type: hysteria2
+- name: '[E] 🇭🇰 香港 30'
+  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
+  port: 443
+  server: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
 - name: '[E] 🇭🇰 香港 31'
+  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
+  port: 443
+  server: bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 32'
   password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
   port: 443
   server: bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com
@@ -692,7 +588,7 @@ proxies:
   sni: bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 32'
+- name: '[E] 🇭🇰 香港 33'
   password: 861726bb-c61a-b0e0-99fa-5ddfdcf21902
   port: 443
   server: 117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com
@@ -700,14 +596,14 @@ proxies:
   sni: 117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 33'
+- name: '[E] 🇭🇰 香港 34'
   password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
   port: 443
   server: 39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com
   sni: 39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 34'
+- name: '[E] 🇭🇰 香港 35'
   password: 88f6e3c4-1d01-11ef-812c-f23c91cfbbc9
   port: 443
   server: f60ef7cf-tmm5c0-trdynx-1rk9y.hk3.hyhuawei.com
@@ -715,7 +611,7 @@ proxies:
   sni: f60ef7cf-tmm5c0-trdynx-1rk9y.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 35'
+- name: '[E] 🇭🇰 香港 36'
   password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
   port: 443
   server: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
@@ -723,7 +619,7 @@ proxies:
   sni: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 36'
+- name: '[E] 🇭🇰 香港 37'
   password: 8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
   port: 443
   server: b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com
@@ -731,42 +627,15 @@ proxies:
   sni: b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇭🇰 香港 37'
-  password: 91df5a86-fcdd-11ef-94aa-f23c913c8d2b
-  port: 443
-  server: 2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
 - name: '[E] 🇭🇰 香港 38'
-  password: 91df5a86-fcdd-11ef-94aa-f23c913c8d2b
+  password: 8f99107c-f091-11ee-9935-f23c9164ca5d
   port: 443
-  server: 2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com
-  sni: 2d9b04d5-tlsio0-tuklme-ueq.hk3.hyhuawei.com
+  server: 4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com
   tls: false
   type: hysteria2
 - name: '[E] 🇭🇰 香港 39'
-  password: 91df5a86-fcdd-11ef-94aa-f23c913c8d2b
-  port: 443
-  server: 50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[E] 🇭🇰 香港 40'
-  password: 91df5a86-fcdd-11ef-94aa-f23c913c8d2b
-  port: 443
-  server: 50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇭🇰 香港 41'
   password: 92bd8c68-6434-11ee-b644-f23c91cfbbc9
   port: 443
   server: 3de2432e-tmm5c0-tonrqx-1khwf.hk3.hyhuawei.com
@@ -774,7 +643,7 @@ proxies:
   sni: 3de2432e-tmm5c0-tonrqx-1khwf.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 42'
+- name: '[E] 🇭🇰 香港 40'
   password: 96c798f6-4645-11ee-b8a1-f23c9164ca5d
   port: 443
   server: 3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com
@@ -782,7 +651,15 @@ proxies:
   sni: 3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 43'
+- name: '[E] 🇭🇰 香港 41'
+  password: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
+  port: 443
+  server: 12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 42'
   password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
   port: 443
   server: 879c2f71-tmm5c0-ttyyk7-1h0r9.hk3.hyhuawei.com
@@ -790,14 +667,14 @@ proxies:
   sni: 879c2f71-tmm5c0-ttyyk7-1h0r9.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 44'
+- name: '[E] 🇭🇰 香港 43'
   password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
   port: 443
   server: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
   sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 45'
+- name: '[E] 🇭🇰 香港 44'
   password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
   port: 443
   server: 92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com
@@ -805,13 +682,13 @@ proxies:
   sni: 92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 46'
+- name: '[E] 🇭🇰 香港 45'
   password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
   port: 443
   server: 09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 47'
+- name: '[E] 🇭🇰 香港 46'
   password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
   port: 443
   server: 09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com
@@ -819,7 +696,7 @@ proxies:
   sni: 09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 48'
+- name: '[E] 🇭🇰 香港 47'
   password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
   port: 443
   server: 7b0450c8-tmm5c0-trg4wh-z65w.hk3.hyhuawei.com
@@ -829,7 +706,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 49'
+  name: '[E] 🇭🇰 香港 48'
   password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
   port: 443
   server: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
@@ -837,14 +714,14 @@ proxies:
   sni: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 50'
+- name: '[E] 🇭🇰 香港 49'
   password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
   port: 443
   server: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
   sni: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 51'
+- name: '[E] 🇭🇰 香港 50'
   password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
   port: 443
   server: 5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com
@@ -852,14 +729,14 @@ proxies:
   sni: 5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 52'
+- name: '[E] 🇭🇰 香港 51'
   password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
   port: 443
   server: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
   sni: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 53'
+- name: '[E] 🇭🇰 香港 52'
   password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
   port: 443
   server: bd8d18d7-tmm5c0-tny186-4lg6.hk3.hyhuawei.com
@@ -867,22 +744,14 @@ proxies:
   sni: bd8d18d7-tmm5c0-tny186-4lg6.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 54'
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  port: 443
-  server: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: '[E] 🇭🇰 香港 55'
+- name: '[E] 🇭🇰 香港 53'
   password: ae5338ae-9a70-58c9-3d47-7d54a5675715
   port: 443
   server: bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com
   sni: bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 56'
+- name: '[E] 🇭🇰 香港 54'
   password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
   server: 311648fa-tm3mo0-0-1rfon.hk3.hyhuawei.com
@@ -890,7 +759,7 @@ proxies:
   sni: 311648fa-tm3mo0-0-1rfon.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 57'
+- name: '[E] 🇭🇰 香港 55'
   password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
   port: 443
   server: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
@@ -898,7 +767,7 @@ proxies:
   sni: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 58'
+- name: '[E] 🇭🇰 香港 56'
   password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
   port: 443
   server: 61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com
@@ -908,7 +777,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 59'
+  name: '[E] 🇭🇰 香港 57'
   password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
   port: 443
   server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
@@ -916,7 +785,14 @@ proxies:
   sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 60'
+- name: '[E] 🇭🇰 香港 58'
+  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
+  port: 443
+  server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
+  sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 59'
   password: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
   port: 443
   server: 1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com
@@ -924,14 +800,14 @@ proxies:
   sni: 1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 61'
+- name: '[E] 🇭🇰 香港 60'
   password: ba64cdc5-c79a-326d-8e63-6903be8183a1
   port: 443
   server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
   sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 62'
+- name: '[E] 🇭🇰 香港 61'
   password: ba64cdc5-c79a-326d-8e63-6903be8183a1
   port: 443
   server: 7b131eea-tq9ovy-tqc4dn-2rrb.hk3.hyhuawei.com
@@ -939,7 +815,23 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: '[E] 🇭🇰 香港 62'
+  password: bb85e074-b0c2-11ea-ad28-f23c913c8d2b
+  port: 443
+  server: 29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: 29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
 - name: '[E] 🇭🇰 香港 63'
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  port: 443
+  server: b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 64'
   password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
   port: 443
   server: 66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com
@@ -947,7 +839,7 @@ proxies:
   sni: 66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 64'
+- name: '[E] 🇭🇰 香港 65'
   password: c1785de0-212f-11ef-92aa-f23c9164ca5d
   port: 443
   server: b0ae2b60-tmm5c0-tyn7s3-1q3dm.hk3.hyhuawei.com
@@ -955,14 +847,22 @@ proxies:
   sni: b0ae2b60-tmm5c0-tyn7s3-1q3dm.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 65'
+- name: '[E] 🇭🇰 香港 66'
+  password: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
+  port: 443
+  server: ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[E] 🇭🇰 香港 67'
   password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
   port: 443
   server: aac08668-tmm5c0-tw661e-1isea.hk3.hyhuawei.com
   sni: aac08668-tmm5c0-tw661e-1isea.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 66'
+- name: '[E] 🇭🇰 香港 68'
   password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
   port: 443
   server: 05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com
@@ -970,7 +870,7 @@ proxies:
   sni: 05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 67'
+- name: '[E] 🇭🇰 香港 69'
   password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
   port: 443
   server: e3a0c73a-tlsio0-tpftcp-13x18.hk3.hyhuawei.com
@@ -979,7 +879,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[E] 🇭🇰 香港 68'
+  name: '[E] 🇭🇰 香港 70'
   password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
   port: 443
   server: e3a0c73a-tlsio0-tpftcp-13x18.hk3.hyhuawei.com
@@ -987,7 +887,7 @@ proxies:
   sni: e3a0c73a-tlsio0-tpftcp-13x18.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 69'
+- name: '[E] 🇭🇰 香港 71'
   password: f13f964e-f06c-11ec-a858-f23c91cfbbc9
   port: 443
   server: ef105858-tmm5c0-tt2yf5-1j61y.hk3.hyhuawei.com
@@ -995,7 +895,7 @@ proxies:
   sni: ef105858-tmm5c0-tt2yf5-1j61y.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 70'
+- name: '[E] 🇭🇰 香港 72'
   password: f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b
   port: 443
   server: 5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com
@@ -1003,7 +903,7 @@ proxies:
   sni: 5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 71'
+- name: '[E] 🇭🇰 香港 73'
   password: f609abb4-ed17-11ee-9fa2-f23c9164ca5d
   port: 443
   server: a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com
@@ -1011,7 +911,7 @@ proxies:
   sni: a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 72'
+- name: '[E] 🇭🇰 香港 74'
   password: f7d95364-607b-11ee-93af-f23c91369f2d
   port: 443
   server: e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com
@@ -1019,7 +919,7 @@ proxies:
   sni: e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 73'
+- name: '[E] 🇭🇰 香港 75'
   password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
   port: 443
   server: a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com
@@ -1027,7 +927,7 @@ proxies:
   sni: a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 74'
+- name: '[E] 🇭🇰 香港 76'
   password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
   port: 443
   server: b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com
@@ -1035,7 +935,7 @@ proxies:
   sni: b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com
   tls: false
   type: hysteria2
-- name: '[E] 🇭🇰 香港 75'
+- name: '[E] 🇭🇰 香港 77'
   password: fcd39788-ca23-11ed-86e2-f23c913c8d2b
   port: 443
   server: eadd8612-tmm5c0-u2e9xs-2b2n.hk3.hyhuawei.com
@@ -1051,36 +951,56 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇩🇪 德国 01'
-  network: tcp
-  port: '8080'
-  server: 94.184.39.180
-  servername: ''
+- name: '[E] 🇩🇪 德国 01'
+  password: 2dee9739-8ed3-46ad-a297-8caee626e629
+  port: 8443
+  server: 95.85.241.221
+  sni: va.stream-room.com
   tls: false
-  type: vmess
-  uuid: d60bc6a6-83f8-4ca2-921d-25c03150f34a
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[E] 🌍 其它地区 30'
+  password: hy-20261230113541-c9563d11:mVlNYGivkKPiss72j7OsNLu-PUU3DCBxoz7aJ49bnzA
+  port: 1935
+  server: 94.183.177.211
+  sni: n.tofreedom.online
+  tls: false
+  type: hysteria2
+- name: '[E] 🌍 其它地区 31'
+  password: hy-20261230113541-c9563d11
+  port: 443
+  server: 94.183.177.211
+  sni: n.tofreedom.online
+  tls: false
+  type: hysteria2
+- name: '[E] 🌍 其它地区 32'
+  password: hy-20261230113541-c9563d11
+  port: 443
+  server: n.tofreedom.online
+  sni: n.tofreedom.online
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 01'
   network: ws
   port: '443'
-  server: 104.17.136.198
-  servername: vmess.lbw666.dpdns.org
+  server: 104.27.0.1
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
-    path: /ws?ed=2048
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 02'
   network: ws
   port: '443'
-  server: 104.16.0.1
+  server: 104.21.80.180
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -1094,7 +1014,7 @@ proxies:
   name: '[E] 🇺🇸 美国 03'
   network: ws
   port: '443'
-  server: 172.64.229.21
+  server: 104.17.136.198
   servername: ''
   tls: true
   type: vmess
@@ -1108,21 +1028,21 @@ proxies:
   name: '[E] 🇺🇸 美国 04'
   network: ws
   port: '443'
-  server: cf.090227.xyz
-  servername: vmess.lbw666.dpdns.org
+  server: 104.16.0.1
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 05'
   network: ws
   port: '443'
-  server: cf.090227.xyz
+  server: 172.64.229.21
   servername: ''
   tls: true
   type: vmess
@@ -1136,8 +1056,8 @@ proxies:
   name: '[E] 🇺🇸 美国 06'
   network: ws
   port: '443'
-  server: 172.67.152.183
-  servername: ''
+  server: cf.0sm.com
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -1150,7 +1070,7 @@ proxies:
   name: '[E] 🇺🇸 美国 07'
   network: ws
   port: '443'
-  server: 172.66.203.67
+  server: 104.17.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -1164,22 +1084,22 @@ proxies:
   name: '[E] 🇺🇸 美国 08'
   network: ws
   port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
+  server: 172.67.152.183
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 09'
   network: ws
   port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
+  server: cf.877771.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -1192,7 +1112,7 @@ proxies:
   name: '[E] 🇺🇸 美国 10'
   network: ws
   port: '443'
-  server: www.npmjs.com
+  server: cf.090227.xyz
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -1200,7 +1120,7 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 11'
@@ -1213,21 +1133,21 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 12'
   network: ws
   port: '443'
-  server: 104.16.0.1
+  server: www.npmjs.com
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
@@ -1241,28 +1161,28 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 14'
   network: ws
   port: '443'
-  server: 104.17.0.1
+  server: 104.16.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 15'
   network: ws
   port: '443'
-  server: 104.17.134.117
+  server: 104.17.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -1283,25 +1203,39 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 17'
   network: ws
   port: '443'
-  server: 104.17.136.198
-  servername: ''
+  server: 104.17.134.117
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 18'
+  network: ws
+  port: '443'
+  server: 104.17.136.198
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 19'
   network: ws
   port: '443'
   server: 104.17.136.198
@@ -1315,7 +1249,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 19'
+  name: '[E] 🇺🇸 美国 20'
   network: ws
   port: '443'
   server: 104.17.135.117
@@ -1329,25 +1263,11 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 20'
+  name: '[E] 🇺🇸 美国 21'
   network: ws
   port: '443'
   server: 104.17.135.117
   servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 21'
-  network: ws
-  port: '443'
-  server: 104.24.0.1
-  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -1367,14 +1287,14 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 23'
   network: ws
   port: '443'
-  server: 104.26.0.1
+  server: 104.24.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -1395,15 +1315,15 @@ proxies:
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 25'
   network: ws
   port: '443'
-  server: 104.27.0.1
-  servername: ''
+  server: 104.26.0.1
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
@@ -1458,20 +1378,6 @@ proxies:
   name: '[E] 🇺🇸 美国 29'
   network: ws
   port: '443'
-  server: 104.21.80.180
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 30'
-  network: ws
-  port: '443'
   server: 172.64.229.21
   servername: ''
   tls: true
@@ -1483,7 +1389,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 31'
+  name: '[E] 🇺🇸 美国 30'
   network: ws
   port: '443'
   server: 172.66.0.1
@@ -1497,7 +1403,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 32'
+  name: '[E] 🇺🇸 美国 31'
   network: ws
   port: '443'
   server: 172.66.0.1
@@ -1511,7 +1417,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 33'
+  name: '[E] 🇺🇸 美国 32'
   network: ws
   port: '443'
   server: 172.66.203.67
@@ -1523,6 +1429,20 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 33'
+  network: ws
+  port: '443'
+  server: 172.66.203.67
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 34'
@@ -1612,14 +1532,14 @@ proxies:
   name: '[E] 🇺🇸 美国 40'
   network: ws
   port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
+  server: cf.090227.xyz
+  servername: ''
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: ''
+      Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
@@ -1634,10 +1554,24 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 42'
+  network: ws
+  port: '443'
+  server: cf.0sm.com
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 43'
   network: ws
   port: '443'
   server: cf.0sm.com
@@ -1651,7 +1585,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 43'
+  name: '[E] 🇺🇸 美国 44'
   network: ws
   port: '443'
   server: cf.877771.xyz
@@ -1663,20 +1597,6 @@ proxies:
     headers:
       Host: ''
     path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 44'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 45'
@@ -1732,24 +1652,10 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 49'
-  network: ws
-  port: '443'
-  server: 104.17.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 50'
+  name: '[E] 🇺🇸 美国 49'
   network: ws
   port: '443'
   server: 172.67.172.155
@@ -1763,7 +1669,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 51'
+  name: '[E] 🇺🇸 美国 50'
   network: ws
   port: '443'
   server: 172.67.187.145
@@ -1777,7 +1683,7 @@ proxies:
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 52'
+  name: '[E] 🇺🇸 美国 51'
   network: ws
   port: '443'
   server: 172.67.187.145
@@ -1791,7 +1697,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 53'
+  name: '[E] 🇺🇸 美国 52'
   network: ws
   port: '443'
   server: 172.67.152.183
@@ -1802,6 +1708,20 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 53'
+  network: ws
+  port: '443'
+  server: 172.64.229.21
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
     path: /ws
 - alterId: 0
   cipher: auto
@@ -1816,24 +1736,10 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 55'
-  network: ws
-  port: '443'
-  server: 172.64.229.21
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
     path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 56'
+  name: '[E] 🇺🇸 美国 55'
   network: ws
   port: '443'
   server: 172.66.203.67
@@ -1847,7 +1753,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 57'
+  name: '[E] 🇺🇸 美国 56'
   network: ws
   port: '443'
   server: 188.114.96.3
@@ -1859,6 +1765,20 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[E] 🇺🇸 美国 57'
+  network: ws
+  port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 58'
@@ -1892,7 +1812,7 @@ proxies:
   name: '[E] 🇺🇸 美国 60'
   network: ws
   port: '8443'
-  server: 104.18.0.181
+  server: 104.21.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1906,340 +1826,18 @@ proxies:
   name: '[E] 🇺🇸 美国 61'
   network: ws
   port: '8443'
-  server: 104.27.0.1
+  server: 104.18.19.2
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ''
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
   name: '[E] 🇺🇸 美国 62'
-  network: ws
-  port: '8443'
-  server: 104.27.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 63'
-  network: ws
-  port: '8443'
-  server: 104.21.57.84
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 64'
-  network: ws
-  port: '8443'
-  server: 104.24.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 65'
-  network: ws
-  port: '8443'
-  server: 104.24.0.1
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 66'
-  network: ws
-  port: '8443'
-  server: 104.24.200.94
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 67'
-  network: ws
-  port: '8443'
-  server: 104.25.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: none
-  name: '[E] 🇺🇸 美国 68'
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 69'
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 70'
-  network: ws
-  port: '8443'
-  server: 104.18.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 71'
-  network: ws
-  port: '8443'
-  server: 104.18.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 72'
-  network: ws
-  port: '8443'
-  server: 104.18.0.181
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 73'
-  network: ws
-  port: '8443'
-  server: 104.18.37.116
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 74'
-  network: ws
-  port: '8443'
-  server: 104.19.250.20
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 75'
-  network: ws
-  port: '8443'
-  server: 104.19.190.154
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 76'
-  network: ws
-  port: '8443'
-  server: 104.16.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 77'
-  network: ws
-  port: '8443'
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 78'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 79'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 80'
-  network: ws
-  port: '8443'
-  server: 172.64.147.239
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 81'
-  network: ws
-  port: '8443'
-  server: 172.64.155.209
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 82'
-  network: ws
-  port: '8443'
-  server: 172.64.80.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 83'
-  network: ws
-  port: '8443'
-  server: 172.66.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 84'
-  network: ws
-  port: '8443'
-  server: 188.114.96.3
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 85'
   network: ws
   port: '8443'
   server: chatgpt.com
@@ -2253,24 +1851,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 86'
+  name: '[E] 🇺🇸 美国 63'
   network: ws
   port: '8443'
-  server: 104.21.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 64
-  cipher: auto
-  name: '[E] 🇺🇸 美国 87'
-  network: ws
-  port: '8443'
-  server: 104.21.91.53
+  server: 104.24.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -2281,24 +1865,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 88'
+  name: '[E] 🇺🇸 美国 64'
   network: ws
   port: '8443'
-  server: 104.26.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 89'
-  network: ws
-  port: '8443'
-  server: 104.26.0.1
+  server: 104.25.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -2309,133 +1879,21 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 90'
+  name: '[E] 🇨🇦 加拿大 01'
   network: ws
-  port: '8443'
-  server: 104.17.204.19
-  servername: v2ray1.dozapp.xyz
+  port: '443'
+  server: decreased-evaluate-dry-extends.trycloudflare.com
+  servername: decreased-evaluate-dry-extends.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+      Host: decreased-evaluate-dry-extends.trycloudflare.com
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 91'
-  network: ws
-  port: '8443'
-  server: 104.17.142.122
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 92'
-  network: ws
-  port: '8443'
-  server: 104.16.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 93'
-  network: ws
-  port: '8443'
-  server: 172.67.161.144
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 94'
-  network: ws
-  port: '8443'
-  server: 172.64.155.209
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 95'
-  network: ws
-  port: '8443'
-  server: 172.66.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 96'
-  network: ws
-  port: '8443'
-  server: 188.114.97.3
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 97'
-  network: ws
-  port: '8443'
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 98'
-  network: ws
-  port: '8443'
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[E] 🇺🇸 美国 99'
+  name: '[E] 🇺🇸 美国 65'
   network: ws
   port: '443'
   server: 188.114.99.137
@@ -2449,7 +1907,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 100'
+  name: '[E] 🇺🇸 美国 66'
   network: ws
   port: '443'
   server: 188.114.99.137
@@ -2463,7 +1921,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 101'
+  name: '[E] 🇺🇸 美国 67'
   network: ws
   port: '8443'
   server: 188.114.99.137
@@ -2473,22 +1931,22 @@ proxies:
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: ''
+      Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[E] 🇺🇸 美国 102'
+  name: '[E] 🇭🇰 香港 78'
   network: ws
-  port: '8443'
-  server: 188.114.99.137
-  servername: ''
+  port: '443'
+  server: stretch-nevertheless-still-negotiations.trycloudflare.com
+  servername: stretch-nevertheless-still-negotiations.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+      Host: stretch-nevertheless-still-negotiations.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - name: '[F] 🇯🇵 日本 02'
   network: ws
   port: 443
@@ -2603,7 +2061,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[F] 🇺🇸 美国 103'
+- name: '[F] 🇺🇸 美国 68'
   network: ws
   port: 443
   reality-opts:
@@ -2641,7 +2099,7 @@ proxies:
     v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
-  name: '[F] 🇺🇸 美国 104'
+  name: '[F] 🇺🇸 美国 69'
   network: ws
   port: 443
   server: guanwang.awsno.com
@@ -2657,7 +2115,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[F] 🇺🇸 美国 105'
+  name: '[F] 🇺🇸 美国 70'
   network: ws
   port: 443
   server: 172.67.190.164
@@ -2690,7 +2148,7 @@ proxies:
       Host: cascade-va304.axolab.org
     path: /pilot-ws
     v2ray-http-upgrade: false
-- name: '[F] 🇨🇦 加拿大 01'
+- name: '[F] 🇨🇦 加拿大 02'
   network: ws
   port: 443
   server: anecdotal-part.video-streams.org
@@ -2722,7 +2180,7 @@ proxies:
       Host: rockdash113.argonaft2.online
     path: /api
     v2ray-http-upgrade: false
-- name: '[F] 🌍 其它地区 42'
+- name: '[F] 🌍 其它地区 33'
   network: ws
   port: 443
   server: barbered-mattocks.video-streams.org
@@ -2835,7 +2293,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[G] 🇺🇸 美国 106'
+  name: '[G] 🇺🇸 美国 71'
   network: ws
   port: 443
   reality-opts:
@@ -2883,7 +2341,7 @@ proxies:
       Host: cascade-va304.axolab.org
     path: '%2Fpilot-ws'
 - flow: ''
-  name: '[G] 🇨🇦 加拿大 02'
+  name: '[G] 🇨🇦 加拿大 03'
   network: ws
   port: 443
   server: anecdotal-part.video-streams.org
@@ -2911,7 +2369,7 @@ proxies:
       Host: rockdash113.argonaft2.online
     path: '%2Fapi'
 - flow: ''
-  name: '[G] 🌍 其它地区 43'
+  name: '[G] 🌍 其它地区 34'
   network: ws
   port: 443
   server: barbered-mattocks.video-streams.org
@@ -2925,145 +2383,26 @@ proxies:
       Host: barbered-mattocks.video-streams.org
     path: '%2Fws'
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 50
-  name: '[H] 🇺🇸 美国 107'
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 10
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 100
-  name: '[H] 🇺🇸 美国 108'
-  port: 35678
-  protocol: udp
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 100
-- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-  http-opts:
-    headers:
-      Host:
-      - ajax.googleapis.com
-    path:
-    - /
-  name: '[H] 🌍 其它地区 44'
-  network: http
-  port: '8880'
-  server: swe4.mlbaz.ir
-  type: vless
-  udp: true
-  uuid: 3925387f-a3d3-4509-984e-f7afe3adea59
-  xudp: true
-- flow: xtls-rprx-vision
-  name: '[H] SE 07'
-  network: tcp
-  port: '2053'
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: 'cc981b746a300649'
-  server: 144.31.179.135
-  servername: www.samsung.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  xudp: true
-- encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🌍 其它地区 45'
-  network: tcp
-  port: '24443'
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: '630ef6ed156efe69'
-  server: 144.31.172.12
-  servername: cdn.onecloudstream.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
-  xudp: true
-- alpn:
   - http/1.1
+  client-fingerprint: hellochrome_120
   encryption: none
-  name: '[H] 🇺🇸 美国 109'
+  name: '[H] 🇩🇪 德国 04'
   network: ws
   port: '443'
-  server: adheres-scruple.quick-cdn.net
-  servername: adheres-scruple.quick-cdn.net
+  server: cdn.id.supercell.com
+  servername: dm7i0711dbuto.cloudfront.net
   tls: true
   type: vless
   udp: true
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
   ws-opts:
     headers:
-      Host: adheres-scruple.quick-cdn.net
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/52.0.2743.116 Safari/537.36
-    path: /ws
-  xudp: true
-- encryption: none
-  name: '[H] 🇺🇸 美国 110'
-  network: ws
-  port: '8443'
-  server: x9f2.guiming.net
-  servername: x9f2.guiming.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
-  ws-opts:
-    headers:
-      Host: x9f2.guiming.net
+      Host: dm7i0711dbuto.cloudfront.net
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/66.0.3359.181 Safari/537.36
-    path: /d8f3k2m9
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /f245f1863fca206ceacb5895
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: '[H] 🇺🇸 美国 111'
-  network: http
-  port: '52080'
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: '[H] 🌍 其它地区 46'
-  network: tcp
-  port: '1270'
-  server: 185.222.203.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: '[H] 🇺🇸 美国 112'
+- name: '[H] 🇺🇸 美国 72'
   port: 443
   server: 104.168.83.114
   skip-cert-verify: true
@@ -3071,804 +2410,49 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: '[H] 🇺🇸 美国 113'
-  port: 35678
-  server: 204.202.24.22
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: '[H] 🇩🇪 德国 04'
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 47'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 114'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: '[H] 🇺🇸 美国 115'
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 116'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 117'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 118'
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[H] 🌍 其它地区 48'
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇨🇦 加拿大 03'
-  port: 9443
-  server: 181.215.52.6
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 119'
-  port: 443
-  server: 149.34.248.65
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-  type: http
-- name: '[H] 🇩🇪 德国 05'
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 06'
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇩🇪 德国 07'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 49'
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 50'
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 51'
-  password: 'null'
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 52'
-  password: 'null'
-  port: 443
-  server: 103.97.88.154
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 53'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 54'
-  password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 55'
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 56'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 57'
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 58'
-  password: None
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 59'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 60'
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 61'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 62'
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 63'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 64'
-  password: None
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 65'
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 66'
-  password: None
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 67'
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 68'
-  password: None
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 69'
-  password: None
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🌍 其它地区 70'
-  password: 'null'
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🌍 其它地区 71'
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇬🇧 英国 03'
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇺🇸 美国 120'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 121'
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇺🇸 美国 122'
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇺🇸 美国 123'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 124'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 125'
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇺🇸 美国 126'
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 127'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 128'
-  password: None
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '[H] 🇺🇸 美国 129'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 130'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 131'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: '[H] 🇺🇸 美国 132'
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: '[H] 🇫🇷 法国 03'
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: '[H] 🇺🇸 美国 133'
-  port: 25672
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 134'
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sni: 138.199.35.206
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 135'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🌍 其它地区 72'
-  password: ''
-  port: 443
-  server: 149.22.85.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 136'
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 137'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  sni: 138.199.35.220
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 138'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  sni: 138.199.35.196
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 139'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[H] 🇺🇸 美国 140'
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: '[H] 🌍 其它地区 73'
-  port: 443
-  server: 51.15.24.45
-  skip-cert-verify: true
-  sni: 51.15.24.45
-  tls: true
-  type: http
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: '[H] 🇺🇸 美国 141'
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: '[H] 🌍 其它地区 74'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: '[H] 🌍 其它地区 75'
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.126
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: '[H] 🌍 其它地区 76'
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  type: socks5
-  username: KUs4xRXd
-- encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇺🇸 美国 142'
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 68.67.199.70
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20 Mbps
-  name: '[H] 🇺🇸 美国 145'
-  port: 20022
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 20 Mbps
-- name: '[H] 🌍 其它地区 77'
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇺🇸 美国 146'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: '0fce982486ad9e62'
-  server: 82.24.145.119
-  servername: 8cc3e3t.us14.garnetvale.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: '[H] 🇺🇸 美国 147'
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: 'db04ce8bdb8900f1'
-  server: 2.27.197.1
-  servername: 1.1.1.1
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 08'
-  network: tcp
-  port: '24443'
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: '630ef6ed156efe69'
-  server: 140.225.209.136
-  servername: cdn.onecloudstream.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 09'
-  network: tcp
-  port: '24443'
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: '630ef6ed156efe69'
-  server: 140.225.209.136
-  servername: cdn.onecloudstream.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17d461d2-2f7f-475c-95f0-668bc4ac4a9e
-  xudp: true
-- alpn:
-  - h3
-  - h2
-  encryption: none
-  name: '[H] 🇭🇰 香港 76'
+- name: '[H] 🌍 其它地区 35'
   network: xhttp
-  port: '8443'
-  server: 162.159.141.236
-  servername: hktk.210z.dev
+  port: '2053'
+  server: 179.253.95.172
+  servername: streamlive.portal-guard.com
   tls: true
   type: vless
   udp: true
-  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  uuid: f1e1ac72-7611-4438-acd3-e33454773620
   xhttp-opts:
-    host: hktk.210z.dev
+    host: streamlive.portal-guard.com
     mode: auto
-    path: /tiktok
+    path: /assets/stream-7e92c4/
   xudp: true
-- name: '[H] 🇯🇵 日本 14'
-  password: J5rM2xL9
-  port: '42000'
-  server: 103.248.150.238
+- name: '[H] 🇺🇸 美国 73'
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  port: '5443'
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
   skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🇩🇪 德国 10'
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 87.86.210.7
-  servername: cloudflare.com
   tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alpn:
-  - http/1.1
-  encryption: none
-  name: '[H] SE 08'
-  network: ws
-  port: '443'
-  server: sub.veylr.org
-  servername: sub.veylr.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
-  ws-opts:
-    headers:
-      Host: veylr.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /api/v2/live?ed=2560
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '[H] 🌍 其它地区 78'
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 95.155.131.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  type: http
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
 - encryption: none
-  flow: xtls-rprx-vision
-  name: '[H] 🌍 其它地区 79'
-  network: tcp
-  port: '8443'
+  name: '[H] 🌍 其它地区 36'
+  network: xhttp
+  port: '443'
   reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: 'f28145401b4f633a'
-  server: 144.31.173.194
-  servername: ligastavok.ru
+    public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
+    short-id: 'dcbb9788acdda38b'
+  server: 82.24.154.171
+  servername: b99f90x.es2.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  xhttp-opts:
+    mode: auto
+    path: /1ea3c31d6df9
   xudp: true
-- name: '[H] 🌍 其它地区 80'
-  password: 'null'
-  port: '9002'
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[H] 🇺🇸 美国 148'
-  password: ''
-  port: '9443'
-  server: 38.95.111.194
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: '[H] 🇺🇸 美国 149'
-  password: 'null'
-  port: '9002'
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: '[H] 🌍 其它地区 81'
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: '[H] 🇨🇳 台湾 01'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - alpn:
   - h2
   - http/1.1
-  name: '[I] 🇯🇵 日本 15'
+  name: '[I] 🇯🇵 日本 14'
   network: xhttp
   port: 8443
   server: 132.243.65.220
@@ -3879,14 +2463,14 @@ proxies:
   ws-opts:
     path: '%2Fconnect'
 - cipher: aes-256-gcm
-  name: '[I] 🇬🇧 英国 04'
+  name: '[I] 🇬🇧 英国 03'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.83
   type: ss
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🌍 其它地区 82'
+  name: '[I] 🌍 其它地区 37'
   network: tcp
   port: 443
   reality-opts:
@@ -3898,7 +2482,7 @@ proxies:
   type: vless
   uuid: 991a2857-4944-42d7-b5da-cd62e102efee
 - client-fingerprint: firefox
-  name: '[I] 🌍 其它地区 83'
+  name: '[I] 🌍 其它地区 38'
   network: xhttp
   port: 10443
   reality-opts:
@@ -3913,7 +2497,7 @@ proxies:
     path: '%2F5c38d3715a329fcb'
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[I] 🌍 其它地区 84'
+  name: '[I] 🌍 其它地区 39'
   network: tcp
   port: 443
   reality-opts:
@@ -3944,7 +2528,7 @@ proxies:
     path: '%2Fapi%2Fv3%2Flv'
 - alterId: 0
   cipher: auto
-  name: '[I] 🇺🇸 美国 150'
+  name: '[I] 🇺🇸 美国 74'
   network: tcp
   port: 1270
   server: 38.91.100.217
@@ -3952,7 +2536,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[I] 🇺🇸 美国 151'
+- name: '[I] 🇺🇸 美国 75'
   network: ws
   port: 443
   server: relieved-alexia-voice-google-7eb68f94.koyeb.app
@@ -3963,7 +2547,7 @@ proxies:
   ws-opts:
     path: '%2Fvless'
 - flow: xtls-rprx-vision
-  name: '[I] 🌍 其它地区 85'
+  name: '[I] 🌍 其它地区 40'
   network: tcp
   port: 8443
   reality-opts:
